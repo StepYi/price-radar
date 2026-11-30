@@ -1,163 +1,10 @@
-# 价格研究日报 · 2026-11-29
+# 价格研究日报 · 2026-11-30
 
-> 覆盖 17 本顶刊 ｜ 抓取 360 篇 ｜ 新候选 62 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-11-29 07:46:17
+> 覆盖 17 本顶刊 ｜ 抓取 360 篇 ｜ 新候选 52 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-11-30 08:47:55
 
-## 1. The rise of anti-activist poison pills
+## 1. Advancing sustainable food systems cooperation in trade agreements: Lessons from Chile
 
-**Journal of Financial Economics** · 上线 2026-11-28（1 天前） · 期号 2027-01 · T1 · Ofer Eldar、Tanja Kirmse、Michael D. Wittry · 综合分 **30.6** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 83/100（Journal of Financial Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.jfineco.2026.104406)
-
----
-
-## 2. Improving the simple average combined forecast via factor-adjusted regularization
-
-**International Journal of Forecasting** · 上线 2026-11-29（0 天前） · T2 · Saerom Lee、Tae-Hwy Lee · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecast）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026000828)
-
----
-
-## 3. Modeling uncertainty in the covariance matrix for probabilistic forecast reconciliation
-
-**International Journal of Forecasting** · 上线 2026-11-29（0 天前） · T2 · Chiara Carrara、Dario Azzimonti、Giorgio Corani、Lorenzo Zambon · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecast）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026000634)
-
----
-
-## 4. On the use of flexible rolling-window estimation for macroeconomic forecasting
-
-**International Journal of Forecasting** · 上线 2026-11-29（0 天前） · T2 · M. Artemova、F. Blasques、S.J. Koopman、Z. Zhang · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecasting）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026000658)
-
----
-
-## 5. Unravelling interconnected pathways of national energy security across diverse energy systems
-
-**Energy Economics** · 上线 2026-11-25（4 天前） · 在线 2026-11-24 · 期号 2027-01 · T2 · Shan Zhang、Benjamin K. Sovacool、Chu Wei · 综合分 **25.7** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 71/100（上线 4 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109737)
-
----
-
-## 6. Judgment in managerial decision making, 7th ed., Max H. Bazerman, Don A. Moore. John Wiley & Sons (2009)
-
-**International Journal of Forecasting** · 上线 2026-11-29（0 天前） · 在线 2026-11-25 · T2 · Mahdi Abolghasemi · 综合分 **25.0** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 0/100
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S016920702600035X)
-
----
-
-## 7. Long short-term memory network with adapted attention mechanism for credit risk modeling
-
-**International Journal of Forecasting** · 上线 2026-11-29（0 天前） · T2 · Hao Wang、Anthony Bellotti · 综合分 **25.0** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 0/100
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026000622)
-
----
-
-## 8. Displacement or extinction? The biodiversity effects of large-scale photovoltaic expansion in China
-
-**Energy Economics** · 上线 2026-11-24（5 天前） · 在线 2027-01-01 · T2 · Tingting Tang、Jianlan Mo、Xu Wei · 综合分 **24.6** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 64/100（上线 5 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109736)
-
----
-
-## 9. Strategic spillovers of time inconsistency risk in climate commitment
-
-**Journal of Environmental Economics and Management** · 上线 2026-11-26（3 天前） · T2 · Xi Ming、Hongbo Duan、Yongyang Cai · 综合分 **23.4** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 58/100（Journal of Environmental Economics and Management）
-- 时效 79/100（上线 3 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.jeem.2026.103447)
-
----
-
-## 10. Advancing sustainability in food and drink supply chains through additive manufacturing: A systematic literature review
-
-**Food Policy** · 上线 2026-11-29（0 天前） · 在线 2026-11-01 · T3 · Wenqi Li、Banu Y. Ekren、Emel Aktas · 综合分 **20.0** · 强相关
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-12-01 · T3 · Paz Cavada-Robert、Kelly Garton、Dori Patay、Camila Corvalan 等 5 人 · 综合分 **20.0** · 强相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
@@ -168,7 +15,160 @@
 - 时效 100/100（上线 0 天前）
 - 方法匹配 0/100
 
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001673)
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001545)
+
+---
+
+## 2. Are farmers algorithm-averse? The case of decision support tools in crop management
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Anna Massfeller、Daniel Hermann、Alexa Leyens、Hugo Storm · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001624)
+
+---
+
+## 3. Digital governance of cropland: a critical lever for food security in the age of algorithms
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Li Fei、Ren Jingfei · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001570)
+
+---
+
+## 4. Drought-index insurance, advisory services and farm productivity in Ghana
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Angela Boakye Afriyie、Awudu Abdulai · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001764)
+
+---
+
+## 5. Employment effects of the Farmers to Families Food Box program on small businesses
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Mackenzie Gill、Lauren Chenarides、D. Adeline Yeh、Becca B.R. Jablonski · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001739)
+
+---
+
+## 6. Food security at the crossroads of conflict and economic priorities: the case of Bukavu, DRC
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Bossissi Nkuba、Liliane Nabintu Kabagale、Emmanuel Ayagirwelarha Cishibanji、Ivan Lizaga 等 5 人 · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001776)
+
+---
+
+## 7. Fragmented urban food governance and impacts on the marginalisation of indigenous crops in Ghana
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Gideon Baffoe、Selorm Yaotse Dorvlo、Abena Boakye、Eleanor Jew 等 6 人 · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001399)
+
+---
+
+## 8. From factories to farms: The impact of industrial environmental regulation on land quality
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Lingran Yuan、Zesen Qian · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001363)
+
+---
+
+## 9. Implementing multisectoral food systems governance: lessons from Mexico’s GISAMAC
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-11-01 · T3 · Paola Abril Campos-Rivera、Michelle Ramírez-Pérez、Berenice Alfaro-Ponce、Fiorella Espinosa · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001727)
+
+---
+
+## 10. Informality in food environments: a systematic scoping review of nutrition, livelihood, and sociopolitical outcomes and implications for food policy
+
+**Food Policy** · 上线 2026-11-30（0 天前） · 在线 2026-12-01 · T3 · Ramya Ambikapathi、Elizabeth Fox、Swetha Manohar、Erick Muriungi 等 16 人 · 综合分 **20.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 25/100（Food Policy）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[原文页面](https://www.sciencedirect.com/science/article/pii/S0306919226001661)
 
 ---
 
@@ -176,13 +176,13 @@
 
 | 期刊 | 方向 | 窗口内新文 | 本期入选 |
 | --- | --- | --- | --- |
-| Energy Economics | 能源资源 | 80 | 2 |
-| International Journal of Forecasting | 计量预测 | 62 | 5 |
-| Food Policy | 农业商品 | 46 | 1 |
+| Energy Economics | 能源资源 | 80 | 0 |
+| International Journal of Forecasting | 计量预测 | 62 | 0 |
+| Food Policy | 农业商品 | 46 | 10 |
 | Management Science | 金融经济 | 31 | 0 |
 | Journal of Econometrics | 计量预测 | 31 | 0 |
-| Journal of Environmental Economics and Management | 能源资源 | 28 | 1 |
-| Journal of Financial Economics | 金融经济 | 19 | 1 |
+| Journal of Environmental Economics and Management | 能源资源 | 28 | 0 |
+| Journal of Financial Economics | 金融经济 | 19 | 0 |
 | Econometrica | 金融经济 | 17 | 0 |
 | Resource and Energy Economics | 能源资源 | 14 | 0 |
 | Journal of Commodity Markets | 农业商品 | 14 | 0 |
@@ -194,4 +194,4 @@
 | The Journal of Finance | 金融经济 | 0 | 0 |
 | American Economic Review | 金融经济 | 0 | 0 |
 
-数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-11-29 07:46:17。
+数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-11-30 08:47:55。
