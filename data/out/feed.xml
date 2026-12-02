@@ -6,7 +6,71 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:23:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:48:27 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Market-based storage dispatch and capacity accreditation in electricity markets]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109739</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109739</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 47.9 ｜ 上线 2026-12-02（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Who predicts whom? A lead-lag analysis of industry stocks and commodities]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109747</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109747</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 41.4 ｜ 上线 2026-12-02（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?]]></title>
+      <link>https://doi.org/10.1287/mnsc.2023.04262</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.04262</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.08402</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08402</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 41.9 ｜ 上线 2026-12-01（1 天前）</p><p>Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .</p><p><a href="https://doi.org/10.2139/ssrn.5009572">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation]]></title>
+      <link>https://doi.org/10.1257/aer.20230586</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20230586</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.2 ｜ 上线 2026-12-01（1 天前）</p><p>Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)</p><p><a href="https://documents.worldbank.org/curated/en/589171637156811373/pdf/Becoming-Legible-to-the-State-The-Role-of-Identification-and-Collection-Capacity-in-Taxation.pdf">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures]]></title>
+      <link>https://doi.org/10.1257/aer.20231366</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20231366</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 37.4 ｜ 上线 2026-12-01（1 天前）</p><p>We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.03138</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03138</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.2 ｜ 上线 2026-12-01（1 天前）</p><p>Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The economics and psychology of carbon tax acceptance: Evidence from a randomized survey experiment]]></title>
+      <link>https://doi.org/10.1016/j.jeem.2026.103454</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103454</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 35.3 ｜ 上线 2026-12-01（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0095069626001749/pdf">开放获取全文</a></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Investment, Emissions, and Reliability in Electricity Markets]]></title>
       <link>https://doi.org/10.1257/aer.20240168</link>
@@ -62,6 +126,22 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[American Economic Review]]></category>
       <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.9 ｜ 上线 2026-12-01（0 天前）</p><p>Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Higher education expansion and regional carbon intensity in China: Evidence on local educational capacity]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109742</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109742</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.5 ｜ 上线 2026-11-30（2 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.7123268">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel]]></title>
+      <link>https://doi.org/10.1111/jofi.70102</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70102</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 35.3 ｜ 上线 2026-11-30（2 天前）</p><p>ABSTRACT We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can stimulate borrower consumption even when policy rates are constrained by a lower bound or set in a monetary union.</p><p><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.70102">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Factor Analysis for Large Nonstationary Panels with Endogenous Missingness and Applications to Causal Inference]]></title>
@@ -1504,70 +1584,6 @@
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-12（1 天前）</p><p>We construct novel network-based measures of U.S. state-level bank deregulation intensity that allow us to separately identify the effects of deregulation on competition and investment opportunities. In contrast to existing studies, we find that increased competition leads to higher deposit funding costs and a reduction in banks’ net interest margins and profitability. In response, banks shift their business models and persistently increase their risk taking. Our findings resolve conflicting evidence in the literature and support theories in which reductions in bank charter values lead to higher bank risk taking. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01128 .</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Risk, time and social preferences shape cross-country support for carbon dioxide removal technologies]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109696</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109696</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.9 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Adaptive voting stacking with attention mechanism for enhanced credit scoring]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000336</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000336</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Assessing cross-currency predictability in forex markets: Insights from limit order book data]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207025001281</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207025001281</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Certainty amid uncertainty: Relationship between macroeconomic uncertainty and individual expectations]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000154</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000154</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Identifying good forecasters via adaptive cognitive tests]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000919</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000919</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前） · 在线 2026-09-29</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Long Memory Time Series Analysis, G.S. Dissanayake, H. Doosti. CRC Press, Boca Raton (2026), p. 172, ISBN: 978-1-032-62696-3]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000531</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000531</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Visualizing technical analysis]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000579</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000579</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-11-12（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Improving Energy Price Forecasts: Autometrics With Indicator Saturation]]></title>
-      <link>https://doi.org/10.1002/for.70239</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70239</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 75.4 ｜ 上线 2026-11-11（1 天前）</p><p>ABSTRACT In this study, we evaluate Autometrics, an automated model selection method with controls for outliers and location shifts, against artificial neural networks (ANN) and random forests for six monthly energy price series (WTI, Brent, Dubai, US and Russian gas, Australian coal) from IMF data. Autometrics generally delivers lower RMSE/MAPE and higher directional accuracy than the ANN and random forest specifications considered here, particularly in the more volatile oil and coal markets. Autometrics also has the benefit of being interpretable in a familiar regression context as opposed to more “blackbox” machine learning. The CARDt method often delivers predictive accuracy which is not statistically different from Autometrics, but there is some evidence that simple model averaging of the two with intercept‐corrected Autometrics yields further gains relative to either alone.</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[The Horizon of Investors’ Information and Corporate Investment]]></title>
       <link>https://doi.org/10.1093/rfs/hhag097</link>
       <guid isPermaLink="false">crossref:10.1093/rfs/hhag097</guid>
@@ -1590,22 +1606,6 @@
       <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[International Journal of Forecasting]]></category>
       <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-09（7 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Contracts in crisis: The war in Ukraine and long-term contracts in energy markets]]></title>
-      <link>https://doi.org/10.1016/j.reseneeco.2026.101607</link>
-      <guid isPermaLink="false">crossref:10.1016/j.reseneeco.2026.101607</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 34.9 ｜ 上线 2026-11-09（3 天前）</p><p>We examine the impact of the war in Ukraine on long-term contracts in energy markets. We find that traded contract volumes fall by 65 percent in the first months of the war. A collapse in bilateral trading contributes most to this decline. To protect themselves from price shocks, firms increasingly turned to long-term contracts already before the war. In sum, our results show that the market continued to serve firms’ hedging needs during the crisis, but bilateral trading networks collapsed, and liquidity was largely provided by centralized markets.</p><p><a href="https://doi.org/10.1016/j.reseneeco.2026.101607">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Coherent forecast combination for linearly constrained multiple time series]]></title>
-      <link>https://doi.org/10.1016/j.ijforecast.2026.10.003</link>
-      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.10.003</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 31.5 ｜ 上线 2026-11-06（6 天前）</p><p>Forecasting linearly constrained multiple time series, as those arising in National Accounts, energy systems and supply chain planning, requires that the forecasts of all variables jointly satisfy the underlying accounting or resource-balance identities. When several experts provide forecasts for some or all of the variables, classical forecast combination operates on each variable and ignores the linear constraints, while forecast reconciliation enforces such constraints by using a single forecast per variable. To bridge this gap, we develop an original coherent forecast combination framework, in which the joint problem of combination across experts and coherence across variables is formulated as a linearly constrained optimization problem. Closed-form expressions are derived for the coherent combined forecast and its error covariance matrix, and the statistical properties of the resulting estimators are discussed. A Monte Carlo experiment and a forecasting application to an Australian daily electricity generation dataset confirm that the proposed approach significantly improves forecast accuracy with respect to standard forecast combination and reconciliation alternatives.</p><p><a href="https://www.sciencedirect.com/science/article/pii/S016920702600107X/pdf">开放获取全文</a></p>]]></description>
     </item>
   </channel>
 </rss>
