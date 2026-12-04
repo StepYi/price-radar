@@ -6,7 +6,63 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:48:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:18:36 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Making Money]]></title>
+      <link>https://doi.org/10.1111/jofi.70105</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70105</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 43.5 ｜ 上线 2026-12-03（1 天前）</p><p>ABSTRACT It is hard for private agents to produce money that circulates at par with no questions asked about its backing. Stablecoins—digital tokens designed to maintain a stable value—are the newest iteration of privately produced money. We study stablecoins to understand how privately produced money develops a convenience yield. We document that most stablecoins have low, and often negative, convenience yields. We show that four forces help them command a larger convenience yield, namely, aggregate factors, reputation, technology, and dollar demand. Coin‐specific variation in these forces has become increasingly important, helping explain why some stablecoins gain wider adoption.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Development of Domestic Bond Markets]]></title>
+      <link>https://doi.org/10.1093/rfs/hhag103</link>
+      <guid isPermaLink="false">crossref:10.1093/rfs/hhag103</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Review of Financial Studies]]></category>
+      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 41.0 ｜ 上线 2026-12-03（1 天前）</p><p>Abstract This paper documents the importance of government debt in facilitating the development of corporate bond markets. Using microlevel data from Brazil, I exploit variation in the supply of government bonds across maturities to estimate the causal effect of government debt on firm issuance. At early stages of development, government debt complements corporate debt: additional debt outstanding at a given maturity causes firms to issue more. Evidence points to government bonds serving as pricing benchmarks, reducing corporate pricing uncertainty. Consistent with this mechanism, as markets mature and government debt levels rise, complementarity shifts to substitution. (JEL E44, F34, G12, G32, H63, O16)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Central Bank Digital Currency and Banking Choices]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.02581</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.02581</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 40.8 ｜ 上线 2026-12-03（1 天前）</p><p>How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare. This paper was accepted by Will Cong, finance. Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[What Type of Policy Instruments May Be Required to Ensure the Investability and Long-Term Economic Viability of UK Tidal Range Schemes?]]></title>
+      <link>https://doi.org/10.1177/01956574261506137</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261506137</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 38.2 ｜ 上线 2026-12-03（1 天前）</p><p>Research has examined the potential for large scale tidal range schemes (TRS) across the UK to play a role in delivering flexibility and security in low carbon energy supply. This includes research exploring the value of schemes in terms of providing additional ancillary services to the National Grid. The 2017 Hendry Review commissioned by the UK Government recognised that TRS could help address energy security and decarbonisation goals, with potential domestic supply-chain development benefits. However, TRS in the UK remain at pre-development phases. A critical barrier is ensuring investability given the very high capital requirements and long asset lifetimes. A linked issue surrounds the electricity generation costs from such schemes and how policy support might evolve in ways that give private sector developers confidence in returns set against the very significant capital requirements. Our paper reviews the means through which UK Government supports large-scale capital-intensive renewables projects. It then questions whether approaches such as the Contract for Difference (CfD), Regulated Asset Base (RAB) and Capacity Market (CM) are suitable in the case of large tidal range schemes. We find that current instruments are not well-aligned to the characteristics of TRS and similar long-duration strategic energy generation assets. Therefore key recommendations include: (i) adapting the CfD mechanism to extend contract lengths and provide greater policy certainty for long-lived assets; (ii) exploring RAB-type arrangements that can lower the cost of capital by aligning revenue streams with construction and operational timelines and (iii) aligning these instrument reforms with ongoing electricity market reforms through the Review of Electricity Market Arrangements (REMA) to create a coherent policy framework for capital intensive low-carbon technologies. JEL Classification : Q40, Energy: General; Q48, Energy: Government Policy</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Eminent domain reform and renewable energy policy and deployment: evidence from U.S. states]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109748</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109748</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-12-03（1 天前） · 在线 2026-12-02</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy]]></title>
+      <link>https://doi.org/10.1111/jofi.70104</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70104</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 37.7 ｜ 上线 2026-12-03（1 天前）</p><p>ABSTRACT We study bank capital requirements as a tool to address climate‐related financial risks and carbon externalities. An increase in capital requirements for high‐emitting firms can reduce lending to clean firms. Such crowding out can occur even under optimal prudential policy when high‐emitting firms become riskier due to increased transition risk. Using capital requirements to reduce carbon externalities may require sacrificing financial stability or prove altogether ineffective. However, capital requirements can play an indirect role by making environmental policy credible. Our model can be applied in any setting in which a capital regulator considers both credit risk and credit allocation.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Global inflation forecasting]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.09.003</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.09.003</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-03（1 天前） · 在线 2026-11-30</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Market-based storage dispatch and capacity accreditation in electricity markets]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109739</link>
@@ -30,6 +86,30 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Market power in small business lending: A two-dimensional bunching approach]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104416</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104416</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-01（3 天前） · 在线 2027-01-01</p><p>Do government-funded guarantees and interest rate caps primarily bene t borrowers or lenders under imperfect competition? We study how bank concentration impacts the e ectiveness of these policy interventions in the small business loan market. Using data from the Small Business Administration’s (SBA) Express Loan Program, we estimate a tractable model of bank competition with endogenous interest rates, loan size, and take-up. We introduce a novel methodology that exploits loan “bunching” in the two-dimensional contract space of loan size and interest rates, utilizing a discontinuity in the SBA’s interest rate cap. In concentrated markets, we nd that a modest decrease in the cap would increase borrower surplus by up to 1.5%, despite the rationing of some loans. In concentrated markets with a 50% loan guarantee, each government dollar spent raises borrower surplus by $0.64, boosts lender surplus by $0.34, and generates $0.02 of deadweight loss. ∗We thank Vivek Bhattacharya, Olivier Darmouni, Yiming Ma, David Sraer, Kairong Xiao, Constantine Yannelis, Anthony Zhang, and seminar and conference participants at UNC, Princeton, Stern, the CFPB, the Federal Reserve Board, UT Austin Finance, Berkeley Haas, and Columbia for helpful comments and discussions. We are grateful to Brian Headd at the SBA for helpful discussions and comments about institutional details. Christian Kontz provided excellent research assistance. †Princeton University. Email: nbachas@princeton.edu. ‡Princeton University. Email: ernestliu@princeton.edu. §Princeton University. Email: dm31@princeton.edu</p><p><a href="https://www.sciencedirect.com/science/article/pii/S0304405X2600187X/pdf">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Predictably Unpredictable Inspections]]></title>
+      <link>https://doi.org/10.1257/aer.20251956</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20251956</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-01（3 天前）</p><p>Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Long-Term Effects of Management and Technology Transfers: Comment]]></title>
+      <link>https://doi.org/10.1257/aer.20250473</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20250473</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-01（3 天前）</p><p>Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?]]></title>
@@ -1504,22 +1584,6 @@
       <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2026-11-13（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Environmental policy design under unionized wage-setting: Regulatory timing and green preferences]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109701</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109701</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 40.7 ｜ 上线 2026-11-13（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Electricity demand without shared thermal comfort: Intra-household thermal preference heterogeneity under heat]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109703</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109703</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.9 ｜ 上线 2026-11-13（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Strategies to minimize energy vulnerability: A machine learning assessment of the roles of artificial intelligence innovations, green investments, and energy balance]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109697</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109697</guid>
@@ -1534,70 +1598,6 @@
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 27.5 ｜ 上线 2026-11-12（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0140988326005694/pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Where tariffs become prices: Trading-clock handoffs and risk-channel information absorption in soybean futures]]></title>
-      <link>https://doi.org/10.1016/j.jcomm.2026.100595</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jcomm.2026.100595</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Commodity Markets]]></category>
-      <description><![CDATA[<p><strong>Journal of Commodity Markets</strong> ｜ 综合分 78.9 ｜ 上线 2026-11-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Flow-based market coupling and market integration in the Nordic electricity market: Evidence from price convergence and transmission]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109688</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109688</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 48.6 ｜ 上线 2026-11-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Effortful vs. Opportunistic Consumption of Discretionary Time: How Time-Reporting Decisions Influence Extra-Role Effort]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.00955</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00955</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-12（1 天前）</p><p>Employees often work under incomplete contracts, performing both contracted in-role tasks and valuable but noncontracted extra-role activities. Once employees have completed in-role tasks, discretionary time remains, which they may allocate to extra-role activities or consume opportunistically. This study examines how managers’ time-reporting decisions, as a less intrusive form of control, affect subordinates’ effort-allocation decisions. I propose two opposing predictions. First, managers’ control implementations may signal distrust, resulting in more opportunism and thus less extra-role effort. Second, I identify value signaling as a novel theoretical mechanism through which time-reporting decisions may increase extra-role effort. The main experiment manipulated two factors: the type of time report (aggregated versus disaggregated) and its implementation source (managerial choice versus random assignment) to isolate signaling effects from monitoring effects. Results reveal that when managers choose not to implement disaggregated time reporting—that is, reports that make discretionary time salient—subordinates significantly reduce their extra-role effort. Structural equation modeling shows that value signaling outweighs distrust signaling in driving employees’ effort-allocation decisions. In contrast, when the time-reporting format is randomly assigned, effort remains unchanged, underscoring the signaling role of managerial choice. An additional online experiment shows directionally consistent results with the main experiment. These findings reveal a hidden cost of not controlling and contribute to the literature on incomplete contracts, slack resources, and input-based controls in modern work contexts. This paper was accepted by Ranjani Krishnan, accounting. Funding: This work was supported by the Bijzonder Onderzoeksfonds UGent [Grant BOF/STA/202009/047]. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.00955 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[How energy system developments affect elasticities in day-ahead electricity markets: Evidence from bid curves]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109685</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109685</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Redeploying the Jockeys: The Intermediary Role of Venture Capital in Entrepreneurial Labor Markets]]></title>
-      <link>https://doi.org/10.1287/mnsc.2023.01626</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.01626</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-11-12（1 天前）</p><p>This paper explores how venture capitalists (VCs) add value by examining their role as labor market intermediaries. Using novel data, I show that VCs create internal labor markets (ILMs) to facilitate entrepreneurial mobility across their portfolio firms. Survey evidence suggests that VCs leverage private information about founders’ abilities to strategically match talent to portfolio firms, creating value for the recipient companies. Consistent with this mechanism of asymmetric learning, I find that (a) former VC partners continue to influence founder mobility, (b) ILM intensity positively predicts VC fund returns, and (c) the ILM effect is stronger when information asymmetry is greater. This paper was accepted by Lin William Cong, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.01626 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Deregulation, Market Structure, and the Evolution of U.S. Banking]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01128</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01128</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-12（1 天前）</p><p>We construct novel network-based measures of U.S. state-level bank deregulation intensity that allow us to separately identify the effects of deregulation on competition and investment opportunities. In contrast to existing studies, we find that increased competition leads to higher deposit funding costs and a reduction in banks’ net interest margins and profitability. In response, banks shift their business models and persistently increase their risk taking. Our findings resolve conflicting evidence in the literature and support theories in which reductions in bank charter values lead to higher bank risk taking. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01128 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Horizon of Investors’ Information and Corporate Investment]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag097</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag097</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 42.0 ｜ 上线 2026-11-10（3 天前） · 在线 2026-11-12</p><p>Abstract The quality of investors’ information across different horizons has real effects. When managers care about the effect of investment on their stock price, a decline in the informativeness of investors’ signals about long-term cash flows leads firms with long-term projects to cut investment more than firms with short-term projects. Using a novel, hand-collected measure of project horizons, we confirm this hypothesis: relative to firms with short-term projects, the investment of firms with long-term projects decreases by 3.7% following a 1-standard-deviation drop in the quality of investors’ long-term information. This effect becomes larger when managers prioritize current stock prices. (JEL D84, G14, G17, M41).</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Labor Market Tightness and the Reversal of Inequality Trends in Germany]]></title>
-      <link>https://doi.org/10.1093/qje/qjag057</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag057</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 35.6 ｜ 上线 2026-11-10（3 天前） · 在线 2026-11-11</p><p>Abstract Germany experienced a sharp rise in wage inequality over the two decades leading up to the Great Recession. However, a remarkable trend reversal occurred in 2010—well before the introduction of the minimum wage in 2015—when wages at the bottom of the distribution began to grow more rapidly than those higher up. This paper attributes the reversal to an increasingly tight labor market after the Great Recession, supported by strong domestic demand, and operating through several interrelated and mutually reinforcing channels. Consistent with this hypothesis, job-to-job transition rates and between-job wage growth rose markedly after the recession, especially for workers at the lower rungs of the job ladder. Concurrently, workers increasingly moved from low-paying to higher-paying firms, compressing the worker-weighted distribution of firm wage premia. Tighter labor markets also reduced assortative matching between workers and firms, lowered the skill premium, and weakened firms’ monopsony power.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Density forecasts and the evolution of macroeconomic uncertainty in India]]></title>
