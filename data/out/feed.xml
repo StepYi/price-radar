@@ -6,7 +6,47 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:18:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:10:11 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Price-Based Carbon Policy with Energy Storage]]></title>
+      <link>https://doi.org/10.1177/01956574261473491</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261473491</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 82.9 ｜ 上线 2026-12-05（0 天前） · 在线 2026-12-04</p><p>Policymakers are contending with designing mechanisms to decarbonize electricity systems. Economic theory suggests that, subject to structural assumptions, price-based mechanisms can be economically efficient means of achieving such goals. This paper examines the interplay among price-based carbon policy, market structure, and energy storage. Using a stylized two-period model and a Stackelberg framework, we compare a first-best central-planning solution to market outcomes if there is a perfectly competitive generation sector or if market power is exercised by the carbon-based-generation sector. A price-based mechanism can signal the social cost of carbon to carbon-based generation by increasing the private cost of emissions equally during all time periods. However, it distorts the incentives for efficient energy-storage use vis-à-vis a first-best central-planning outcome. Interestingly, this distortion persists even with a perfectly competitive electricity-supply sector, as energy-storage output shifts toward the off-peak period. Somewhat counterintuitively, a market structure wherein carbon-based generation exercises market power can yield an outcome that is closer to first best than perfect competition does, due to the propensity of the carbon-based generator to withhold its output to exercise market power, thereby attenuating the temporal incentive of energy-storage operations. Despite this finding, we do not advocate for the exercise of market power as a means of addressing the distortionary impact of price-based carbon policy. JEL Classification: C61, Optimization Techniques; Programming Models; Dynamic Analysis; C72, Noncooperative Games; C73, Stochastic and Dynamic Games; Evolutionary Games; Repeated Games; D21, Firm Behavior: Theory; D40, Market Structure, Pricing, and Design: General; D60, Welfare Economics: General; H23, Taxation and Subsidies: Externalities; Redistributive Effects; Environmental Taxes and Subsidies; L10, Market Structure, Firm Strategy, and Market Performance: General; L94, Electric Utilities; Q40, Energy: General</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting and the Information Flow in German Real Estate Markets ‐ A Transfer Entropy and Granger Causality Analysis]]></title>
+      <link>https://doi.org/10.1002/for.70232</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70232</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-05（0 天前） · 在线 2026-12-04</p><p>ABSTRACT This study examines information flows between different German real estate market indicators using both Granger causality tests and transfer entropy analysis. We analyze monthly time series data from January 2008 to May 2025, focusing on three time series—namely, the Europace House Price Index, Deutsche Hypo&#x27;s general real estate climate index (Immobilienklima), and the residential climate sub‐index (Wohnklima). Using the Toda–Yamamoto approach for Granger causality testing, we detect unidirectional linear causality from the residential climate index to house prices, while no significant relationship was found between the general real estate climate and prices. A transfer entropy analysis reveals a more complex bidirectional and nonlinear information flow structure: Here, we also find the strongest transfer from residential sentiment to house prices (TE = 0.1149, p = 0.0003). Above that, further information transfers are uncovered and discussed. Our findings demonstrate that residential market sentiment acts as a leading indicator for German house prices, with both methodologies confirming this central relationship while revealing different aspects of the underlying dynamics.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Energy inequality and deforestation in developing countries]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0140988326005967</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0140988326005967</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-05（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A real-time framework for forecasting metal prices]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.004</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.004</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 56.8 ｜ 上线 2026-12-04（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Higher‐Moment Risk]]></title>
+      <link>https://doi.org/10.1111/jofi.70107</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70107</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 38.5 ｜ 上线 2026-12-04（1 天前）</p><p>ABSTRACT We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Making Money]]></title>
       <link>https://doi.org/10.1111/jofi.70105</link>
@@ -64,6 +104,22 @@
       <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-03（1 天前） · 在线 2026-11-30</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
+      <title><![CDATA[A generalized argmax theorem]]></title>
+      <link>https://doi.org/10.1016/j.jeconom.2026.106357</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106357</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 31.7 ｜ 上线 2026-12-02（3 天前） · 在线 2027-02-01</p><p>The argmax theorem is a useful result for deriving the limiting distribution of estimators in many models. The conclusion of the argmax theorem states that the argmax of a sequence of stochastic processes converges in distribution to the argmax of a limiting stochastic process. This paper states a generalization of the argmax theorem that allows the maximization to take place over a sequence of subsets of the domain. If the sequence of subsets converges to a limiting subset, then the conclusion of the argmax theorem continues to hold. We demonstrate the usefulness of this generalization in three example models: estimating a structural break, estimating a parameter on the boundary of the parameter space, and estimating a weakly identified parameter. The generalized argmax theorem simplifies the proofs for existing results and can be used to prove new results in these literatures.</p><p><a href="https://arxiv.org/pdf/2209.08793">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Invitation to Search or Purchase? Optimal Multiattribute Advertising]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07404</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07404</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 31.5 ｜ 上线 2026-12-02（3 天前）</p><p>When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions. This paper was accepted by Dmitri Kuksov, marketing. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .</p><p><a href="https://doi.org/10.2139/ssrn.4936056">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
       <title><![CDATA[Market-based storage dispatch and capacity accreditation in electricity markets]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109739</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109739</guid>
@@ -86,6 +142,22 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Disentangling Exploration from Exploitation]]></title>
+      <link>https://doi.org/10.1257/aer.20241283</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20241283</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 31.7 ｜ 上线 2026-12-01（4 天前）</p><p>Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Strategic Uncertainty and Probabilistic Sophistication]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.08816</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08816</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.5 ｜ 上线 2026-12-01（4 天前）</p><p>This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty. This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis. Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka University Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .</p><p><a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3782130">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Market power in small business lending: A two-dimensional bunching approach]]></title>
@@ -206,6 +278,14 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[American Economic Review]]></category>
       <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.9 ｜ 上线 2026-12-01（0 天前）</p><p>Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.04384</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.04384</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.8 ｜ 上线 2026-11-30（5 天前）</p><p>This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market. This paper was accepted by Raphael Thomadsen, marketing. Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Higher education expansion and regional carbon intensity in China: Evidence on local educational capacity]]></title>
@@ -1488,14 +1568,6 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-14（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Does what goes up come back down? Pass-through of fuel-tax cuts and restorations in Korea]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109708</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109708</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 40.7 ｜ 上线 2026-11-14（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[The rise of refinery margins: The case of the energy tax cut in Germany]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109681</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109681</guid>
@@ -1510,78 +1582,6 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Environmental Economics and Management]]></category>
       <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 25.3 ｜ 上线 2026-11-13（2 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.5352688">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Insurers’ Investments and Insurance Prices]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.09038</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.09038</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 62.6 ｜ 上线 2026-11-13（1 天前）</p><p>We develop a theory in which stable funding from insurance underwriting allows insurers to earn the liquidity premium on illiquid assets and pass part of it back to policyholders through lower prices. Consistent with the model’s predictions, we show empirically that (1) insurance prices are lower when the liquidity premium is higher, for both life insurers and property and casualty insurers. (2) In the cross-section, insurers with more stable funding earn higher expected returns and set lower prices. (3) It is specifically the part of expected returns driven by stable funding that passes through to prices. The findings highlight the value of insurance underwriting as a stable source of funding, with benefits that flow back to policyholders. This paper was accepted by Bo Becker, finance. Funding: The authors acknowledge support from the FRIC Center for Financial Frictions [Grant DNRF102]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.09038 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Climate Risk Disclosure and Risk Sharing in Financial Markets]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag009</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag009</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 42.7 ｜ 上线 2026-11-13（1 天前）</p><p>Abstract In this paper, I model how climate risk disclosure impacts climate risk sharing among investors. I show that this disclosure can improve risk sharing by helping investors identify stocks that effectively hedge climate risk, and I analyze the disclosure’s impact on investors’ equilibrium portfolio choices. I then study firms’ voluntary disclosure incentives and analyze when disclosure mandates enhance risk sharing. Finally, I demonstrate that, by facilitating risk sharing, climate risk disclosure reduces the climate risk premium among stocks held by climate-focused investors. Hence, disclosure can lower the valuations of firms with low climate exposures and the overall market. (JEL: D82, D84, G12, G14)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[What’s at Stake? Understanding the Role of Home Equity in Flood Insurance Demand]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01302</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01302</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 38.3 ｜ 上线 2026-11-13（1 天前）</p><p>Changing flood insurance demand shifts climate risk across homeowners, lenders, and governments. We show that flood insurance take-up follows rising and falling home equity over the housing boom and bust across markets with different price dynamics. To isolate the causal effect of risk shifting on insurance demand, we study flood insurance policy renewals over the housing bust, exploiting granular differences in purchase timing that led policyholders to experience differential changes in skin-in-the-game exposure to flood risk for the same change in home equity. When homeowners have less equity exposure to flood losses, they are less likely to renew their policies. Lenders, in turn, have little incentive to require flood insurance when they can sell their mortgages to federally backed mortgage purchasers. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01302 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Rethinking Distribution Shifts: Empirical Analysis and Modeling for Tabular Data]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08298</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08298</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-13（1 天前）</p><p>Different distribution shifts require different interventions, and algorithms must be grounded in the specific shifts they address. However, methodological development for robust algorithms typically relies on structural assumptions that lack empirical validation. Advocating for an empirically grounded data-driven approach to algorithm development, we build an empirical testbed comprising natural shifts across 8 tabular data sets, 172 distribution pairs over 45 methods, and 90,000 method configurations encompassing empirical risk minimization and distributionally robust optimization (DRO) methods. We find that Y|X-shifts are most prevalent in our testbed, in stark contrast to the heavy focus on X (covariate)-shifts in the machine learning literature, and that the performance of robust algorithms is no better than that of vanilla methods. To understand why, we conduct an in-depth empirical analysis of DRO methods and find that underlooked implementation details—such as the choice of underlying model class (e.g., LightGBM) and hyperparameter selection—have a bigger impact on performance than the ambiguity set or its radius. We illustrate via case studies how a data-driven understanding of distribution shifts can provide a new approach to algorithm development. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08298 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Comparing Factor Models Under Regime Switching]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.04942</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.04942</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.8 ｜ 上线 2026-11-13（1 天前）</p><p>We compare factor pricing models using the “test-asset irrelevance” result but under regime switching. We show that the unconditional squared Sharpe ratio measure is no longer appropriate for model comparison when returns are subject to regime shifts. However, conditional on a given regime, model comparison can be performed using the conditional squared Sharpe ratio metric. We find that the Fama-French six-factor model that employs a cash-based profitability factor, the Barillas-Shanken six-factor model, and the Stambaugh-Yuan four-factor model are jointly the best-performing models under the bull regime. However, no model performs significantly better than others under the bear regime. Importantly, these findings are robust to regime uncertainty. We also find that unconditional model rankings closely mirror those in bull markets, overstating the superiority of the models identified as best performing in expansions by ignoring the performance convergence across models that emerges in downturns. This underscores the importance of evaluating factor models conditional on market regimes. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.04942 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Economics of Waste Valorization]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08500</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08500</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.8 ｜ 上线 2026-11-13（1 天前）</p><p>As the spread of waste imposes substantial environmental and economic burdens, a newer operational strategy, waste valorization, is gaining attention. This approach transforms production-generated byproduct waste into valuable, distinct products, creating intricate production and demand interdependencies that traditional strategies like remanufacturing and coproduction cannot fully capture. In this study, we examine the impacts of these interdependencies within a two-stage stochastic production decision model to determine optimal production quantities under waste valorization. Our findings reveal that a higher waste valorization rate does not always benefit the manufacturer, especially if the waste incurs disposal costs. When product demands are uncorrelated, the manufacturer’s optimal profit can exhibit an inverse U-shaped relationship with the valorization rate, attaining its maximum at a moderate level that maintains a perfect balance in production. Conversely, when product demands are correlated, the manufacturer employs a “pool-to-center” strategy, using different pooling policies to smooth production quantities and minimize disparities with respect to the valorization rate. Surprisingly, as demand randomness or correlation intensifies, the optimal profit becomes M-shaped, with profit maximum shifting toward either low or high valorization rates, a phenomenon we term “go-to-extreme.” Although waste valorization can yield both economic and environmental benefits, we caution that a more efficient waste valorization process may lead to negative outcomes for both the manufacturer and the environment. This analysis not only sheds light on how waste valorization contributes to waste reduction and economic value, but also provides insights for production decision making. This paper was accepted by Caroline Flammer, sustainability. Funding: Financial support from the National Science Foundation of China [Grants 72301055, 72322017, 72471244, and 72101102] is gratefully acknowledged. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08500 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Banking on a Corporate Rebrand]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.03635</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03635</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-11-13（1 天前）</p><p>Firms often rebrand to counter negative shocks, but can it work? Using a historical natural experiment, we analyze a large sample of companies from the same industry (banking) that shared very similar names, but overwhelmingly decided to change them in response to a common, negative news shock. U.S. entry into World War I in 1917 created a sudden anti-German backlash against anything that invoked an association with the now enemy. The shock itself was thus orthogonal to bank fundamentals and pre-existing trends, but pushed banks to reconsider their brands. After 1917, the few German-named banks that kept their tainted names saw significant declines in assets, deposits, and market share relative to other banks. However, German-named banks that rebranded mitigated much of the negative shock. Specifically, German-named banks that adopted a new non-ethnic brand name avoided between 75% and 85% of the anti-German effect, and those that adopted a new patriotic brand name were able to neutralize it completely. Overall, we find that “crisis rebranding” paid off in our historical setting regardless of the chosen brand, with patriotic rebranding proving the most effective at offsetting the exogenous shock. This paper was accepted by Jean-Pierre Dube, marketing. Funding: K. J. Mitchener thanks the Ciocca Center for Entrepreneurship and Innovation at Santa Clara University for funding this research (Grant 2024-CIOG11). Any views expressed in this paper exclusively represent those of the authors and do not reflect the official viewpoint of the Oesterreichische Nationalbank, the European Central Bank, or the Eurosystem. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03635 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Data-Driven Censored Newsvendor Problem]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.09021</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.09021</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-13（1 天前）</p><p>We study a censored variant of the data-driven newsvendor problem, where the decision maker must select an ordering quantity that minimizes expected overage and underage costs based only on offline censored sales data rather than historical demand realizations. Our goal is to understand how the degree of historical demand censoring affects the performance of any learning algorithm for this problem. To isolate this impact, we adopt a distributionally robust optimization framework, evaluating policies according to their worst-case regret over an ambiguity set of distributions. This set is defined by the largest historical order quantity (the observable boundary of the data set), and contains all distributions matching the true demand distribution up to this boundary while allowing them to be arbitrary afterward. We demonstrate a spectrum of achievability under demand censoring by deriving a natural necessary and sufficient condition under which vanishing regret is an achievable goal. In regimes in which it is not, we exactly characterize the information loss due to censoring: an insurmountable lower bound on the performance of any policy, even when the decision maker has access to infinitely many demand samples. We then leverage these sharp characterizations to propose a natural robust algorithm that adapts to the historical level of demand censoring. We derive finite-sample guarantees for this algorithm across all possible censoring regimes and show its near-optimality with matching lower bounds (up to polylogarithmic factors). We moreover demonstrate its robust performance via extensive numerical experiments on both synthetic and real-world data sets. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.09021 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Bond funds and credit risk]]></title>
-      <link>https://doi.org/10.1016/j.jfineco.2026.104396</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104396</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Financial Economics]]></category>
-      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2026-11-13（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Strategies to minimize energy vulnerability: A machine learning assessment of the roles of artificial intelligence innovations, green investments, and energy balance]]></title>
