@@ -6,7 +6,47 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:10:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:55:59 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0140988326005748</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0140988326005748</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-06（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Trade composition and partner concentration under export restrictions: Evidence from Indonesia’s nickel policy]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S2405851326000589</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S2405851326000589</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Commodity Markets]]></category>
+      <description><![CDATA[<p><strong>Journal of Commodity Markets</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-06（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Policy change and continuity in food security policy: Examining advocacy coalitions in Ghana and Côte d’Ivoire’s rice sector]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001983</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001983</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-06（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Climate-sensitive energy poverty during the European energy crisis: Heating-price shocks, pre-crisis trajectories and regional heating demand]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109757</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109757</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 61.1 ｜ 上线 2026-12-05（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Predicting Winner and Loser Stocks: A Classification Approach to Return‐Based Anomalies]]></title>
+      <link>https://doi.org/10.1002/for.70247</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70247</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 31.1 ｜ 上线 2026-12-05（1 天前）</p><p>ABSTRACT We introduce a novel classification‐based framework for predicting future winners and losers in the cross‐section of US stocks. Our approach builds upon the traditional Fama–MacBeth setup by extending it to a cross‐sectional smoothed‐parameter multinomial logit model. We investigate the predictive ability of various classical return‐based anomalies and find significant asymmetric effects between winners and losers, and time‐varying patterns in these predictive relationships. Our results demonstrate that portfolio strategies based on direct winner and loser forecasts generate higher long–short returns than the linear benchmark, generating 2.74% greater annualized returns over the whole sample. Moreover, the classification approach generates a monthly alpha of 1.06% with respect to the Fama–French five‐factor model, compared with an alpha of 0.77% for the linear benchmark. We further show that these enhancements largely stem from our framework&#x27;s ability to capture tail‐specific return effects, which is a perspective mechanically ruled out by traditional linear specifications.</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Price-Based Carbon Policy with Energy Storage]]></title>
       <link>https://doi.org/10.1177/01956574261473491</link>
@@ -46,6 +86,22 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Finance]]></category>
       <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 38.5 ｜ 上线 2026-12-04（1 天前）</p><p>ABSTRACT We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Capturing intransitive dominance in tennis forecasting: A graph neural network approach]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.005</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.005</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 35.0 ｜ 上线 2026-12-03（3 天前）</p><p>Intransitive player dominance, where player A beats B, B beats C, but C beats A, is common in competitive tennis. Yet, there are few known attempts to incorporate it within forecasting methods. We address this problem with a graph neural network approach that explicitly models these intransitive relationships through temporal directed graphs, with players as nodes and their historical match outcomes as directed edges. Our model (65.7% accuracy, 0.214 Brier score) forecasts competitively with established rating systems such as Weighted Elo. Although it does not improve on the baseline in unconditional accuracy, a forecast-encompassing test shows that it carries complementary information. A combined forecast significantly outperforms Weighted Elo, and there is some indication that the gain is larger on the intransitive matchups our model targets. A graph-based representation of player interactions thus captures a forecasting signal that transitive rating systems discard, even between players who share no common opponents.</p><p><a href="https://doi.org/10.1016/j.ijforecast.2026.11.005">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Generalized principal component analysis for large-dimensional matrix factor model]]></title>
+      <link>https://doi.org/10.1016/j.jeconom.2026.106359</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106359</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 29.2 ｜ 上线 2026-12-03（3 天前） · 在线 2027-02-01</p><p>Matrix factor models have been growing popular dimension reduction tools for large-dimensional matrix time series. However, the heteroscedasticity of the idiosyncratic components has barely received any attention. Starting from the pseudo likelihood function, this paper introduces a Generalized Principal Component Analysis (GPCA) method for matrix factor model which takes the heteroscedasticity into account. Theoretically, we first derive the asymptotic distributions of the GPCA estimators by assuming the separable covariance matrices are known in advance. We then propose adaptive thresholding estimators for the separable covariance matrices and derive their convergence rates, which is of independent interest. We also show that this would not alter the asymptotic distributions of the GPCA estimators under certain regular sparsity conditions in the high-dimensional covariance matrix estimation literature. The GPCA estimators are shown to be more efficient than the state-of-the-art methods under certain heteroscedasticity conditions. Thorough numerical studies are conducted to demonstrate the superiority of our method over the existing approaches. Analysis of a financial portfolio dataset illustrates the empirical usefulness of the proposed method.</p><p><a href="https://arxiv.org/pdf/2411.06423">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Making Money]]></title>
@@ -278,6 +334,22 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[American Economic Review]]></category>
       <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.9 ｜ 上线 2026-12-01（0 天前）</p><p>Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Data-Innovation Complementarity and Firm Growth]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.05255</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05255</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 28.3 ｜ 上线 2026-11-30（6 天前）</p><p>Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&amp;D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among low-complementarity firms. Mechanism tests show that both groups increase attention to data security, but only high-complementarity firms redeploy security specialists and reuse data-security knowledge in nonsecurity patents. We show why organization matters in the data economy: data governance creates innovation and resilience when data-security expertise becomes reusable innovation capital. This paper has been accepted by Lin William Cong for the Special Issue on AI for Finance and Business Decisions. Funding: R. Mihet acknowledges generous financial support for this project from The Sandoz Family Foundation – Monique de Meuron Programme. Additional support was provided by the Swiss Finance Institute and the University of Lausanne for conference travel to present the research, and the University of Neuchâtel for open access publication costs. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05255 .</p><p><a href="https://doi.org/10.2139/ssrn.4559921">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.02654</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.02654</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 28.3 ｜ 上线 2026-11-30（6 天前）</p><p>We examine how idiosyncratic product failures in the form of false-positive results affect the usage of novel screening technologies through both direct experience and social interactions. Screening technologies are frequently designed to detect high-consequence but low-probability events, which makes the technology’s benefits difficult to observe in the early stages of adoption. Our setting is a large-scale workplace screening initiative using rapid antigen tests (RATs) during the COVID-19 pandemic in Canada. At the time, RATs were a novel technology: inexpensive and fast, but with uncertain performance. Using rich data covering 200,271 individuals and more than one million tests, we analyze changes in propensity to screen after exposure to a false-positive result, either directly or through a coworker’s experience. Leveraging quasi-experimental variation in test outcomes, we find three main results. First, personally receiving a false positive leads to a persistent decline in screening. Second, indirect exposure to false positives through a coworker’s false positive decreases screening in smaller workplaces. Third, negative effects are significantly mitigated in workplaces that had recently experienced true positives, suggesting that salient local evidence of technology benefits offsets the perceived costs of failure. These findings suggest that rare but salient failures can reduce usage of novel screening technologies, even when such failures are predictable. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Social Sciences and Humanities Research Council of Canada. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02654 .</p><p><a href="https://doi.org/10.2139/ssrn.5331672">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform]]></title>
@@ -566,6 +638,14 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[The Energy Journal]]></category>
       <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-27（0 天前） · 在线 2026-11-26</p><p>As national capacity markets gain momentum in Europe, their cross-border externalities might become a growing issue. With the hope of mitigating such externalities, EU regulation mandates explicit cross-border participation. In this paper, we assess the effectiveness of this rule in addressing the externalities of a national capacity market on a neighboring energy-only market, using a stylized optimization model. We have two conclusions, based on three findings. First finding, cross-border participation does not entirely mitigate the cross-border externalities. Second finding, implicit and explicit cross-border participation yield equivalent results. Third finding, capacity markets’ cross-border externalities might prevent them from ensuring security of supply. Based on the first and third findings, we conclude for the medium-term, that we may need to evolve from a national toward a European adequacy approach. Based on the second finding, we conclude that in the short-term, implicit cross-border participation could be tolerated, contributing to the Commission’s streamlining objectives. JEL Classification: C39, Multiple or Simultaneous Equation Models; Multiple Variables: Other</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Polarization Paradox: Why More Connections Can Divide Us]]></title>
+      <link>https://doi.org/10.1093/qje/qjag062</link>
+      <guid isPermaLink="false">crossref:10.1093/qje/qjag062</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Quarterly Journal of Economics]]></category>
+      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 28.2 ｜ 上线 2026-11-26（10 天前） · 在线 2026-11-30</p><p>Abstract On platforms such as Twitter/X, individuals selectively forward the political content that best aligns with their ideological preferences, along networks that have grown increasingly dense. We show that what circulates is shaped by the interaction between this repeated, selective resharing, which we call content filtering, and network density. Individuals and content are of three types (left, middle, right). Centrist content enjoys a pairwise comparison advantage, since extremists prefer it to the opposite extreme. Extreme content enjoys a preference advantage when extremists are numerous. Density determines which force wins. Sparse networks, as in pre-digital word of mouth, produce exclusively centrist content even when extremists dominate the population. Dense networks mirror the population. In between, more connections can abruptly flip the information environment from full moderation to full polarization. Holding views fixed, selective forwarding on denser platforms can thus polarize what people see, a channel complementary to belief- and homophily-based explanations.</p><p><a href="https://academic.oup.com/qje/advance-article-pdf/doi/10.1093/qje/qjag062/74134724/qjag062.pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Strategic spillovers of time inconsistency risk in climate commitment]]></title>
@@ -1518,86 +1598,6 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-15（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Forecasting atmospheric ethane]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026001020</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026001020</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.5 ｜ 上线 2026-11-15（0 天前） · 在线 2026-10-30</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Fading Away: Tropical Storms and the Decline of Internal Migrant Self-employment in China]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001579</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001579</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-15（0 天前） · 在线 2026-10-31</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Maximum likelihood estimation of fractional Ornstein-Uhlenbeck process with discretely sampled data]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001715</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001715</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Econometrics]]></category>
-      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-15（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Hybrid Forecasting Model for Carbon Price: Integrating Chronological and Weekday‐Structured Temporal Representations]]></title>
-      <link>https://doi.org/10.1002/for.70242</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70242</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 74.3 ｜ 上线 2026-11-14（1 天前） · 在线 2026-11-13</p><p>ABSTRACT Accurate carbon price forecasts support allowance trading, compliance planning and market supervision. This study examines whether two temporal representations of the same carbon price series—the original chronological sequence (horizontal dimension) and five weekday‐structured subsequences (vertical dimension) obtained by regrouping Monday‐to‐Friday observations—contain complementary predictive information. Both representations are modeled within a common decomposition‐reconstruction‐forecasting framework: Dynamic time warping (DTW) diagnoses the correspondence between them, complete ensemble empirical mode decomposition with adaptive noise (CEEMDAN) and sample entropy (SE) decompose and reconstruct each series, and a leaky‐integrator echo state network (LiESN) generates the forecasts. The weekday‐specific forecasts are restored to chronological order and fused with the horizontal forecast by least squares (LS), and kernel density estimation (KDE) is used to construct prediction intervals. In the Hubei carbon market, the proposed model achieves an MAE of 0.365, a MAPE of 0.800%, an RMSE of 0.538 and an R 2 of 0.949 in the test period, reducing the MAE, MAPE, and RMSE of the chronological‐only benchmark by 2.41%, 2.20%, and 2.89%, respectively, and the Wilcoxon signed‐rank test indicates that its improvements over all benchmark models are significant at the 5% level. The model also attains the highest or tied‐highest interval coverage and the highest composite interval score. Additional experiments on the Shenzhen and Chongqing carbon markets show that the incremental gain is modest, and its statistical significance is market‐dependent: It is significant in Chongqing but not in Shenzhen. These results support the view that weekday‐structured forecasts can provide complementary predictive information beyond adjacent‐day chronological dependence, without treating the weekday sequences as independent multivariate variables or claiming a newly discovered weekday anomaly.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[How do supply chain disruptions affect critical mineral prices?]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109692</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109692</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 50.4 ｜ 上线 2026-11-14（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Is endogenous technical change better for modeling co-benefits of air pollution control and carbon abatement in China? A comparative analysis of LBD and AEEI of renewable energy based on CGE model]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109711</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109711</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-14（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The rise of refinery margins: The case of the energy tax cut in Germany]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109681</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109681</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 27.9 ｜ 上线 2026-11-13（2 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Shining a light on nature: The unintended biodiversity costs of photovoltaic deployment]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103443</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103443</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 25.3 ｜ 上线 2026-11-13（2 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.5352688">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Strategies to minimize energy vulnerability: A machine learning assessment of the roles of artificial intelligence innovations, green investments, and energy balance]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109697</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109697</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-11-12（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.1016/j.eneco.2026.109697">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Clean vehicle incentive design and urban air quality: Evidence from Italy]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109689</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109689</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 27.5 ｜ 上线 2026-11-12（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0140988326005694/pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Density forecasts and the evolution of macroeconomic uncertainty in India]]></title>
