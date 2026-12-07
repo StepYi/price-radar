@@ -6,7 +6,71 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:55:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:42:57 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[A Group‐Penalized Partial Functional Model for Market Volatility Forecasting]]></title>
+      <link>https://doi.org/10.1002/for.70249</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70249</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 35.0 ｜ 上线 2026-12-07（0 天前） · 在线 2026-12-06</p><p>ABSTRACT Financial market volatility forecasting involves predictors with heterogeneous temporal structures, and scalar representations may overlook information contained in their historical trajectories. We develop a partially functional linear forecasting model that represents market and macroeconomic indicators as functional predictors and industry indicators as scalar predictors. The proposed Partial Functional Group LASSO (PFGL) approach combines PCA and FPCA based factor extraction with group‐level selection, and we establish prediction consistency for the resulting two‐stage predictor under suitable regularity conditions. Out‐of‐sample forecasts of monthly CSI 300 Index volatility show that PFGL performs competitively against conventional, functional, and scalar‐summary benchmarks, particularly at intermediate horizons, although its relative accuracy varies across specifications. Clark–West tests indicate more consistent incremental predictive contributions from functional market and macroeconomic information than from scalar industry factors. PFGL also delivers positive forecasting gains relative to the historical‐average benchmark during extreme‐market months and higher certainty‐equivalent returns than scalar‐only models in a volatility‐timing exercise.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A multi-state model for in-play forecasting of football match results]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0169207026001123</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026001123</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.5 ｜ 上线 2026-12-07（0 天前） · 在线 2026-11-18</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting cohort mortality: Lee–Carter methods and C C P -splines]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0169207026001135</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026001135</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.5 ｜ 上线 2026-12-07（0 天前） · 在线 2026-11-17</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting international stock market variances]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000956</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000956</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.5 ｜ 上线 2026-12-07（0 天前） · 在线 2026-11-16</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Top-selling product sales forecasting in the cross-border fast fashion industry: A robust attention-based deep learning approach]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0169207026001159</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026001159</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.5 ｜ 上线 2026-12-07（0 天前） · 在线 2026-11-17</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Constrained adaptation: Extreme temperatures and energy intensity in manufacturing firms]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001622</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001622</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-07（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Oil-supply shocks and exchange-rate divergence: The role of structural energy exposure]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109754</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109754</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 68.9 ｜ 上线 2026-12-06（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Artificial intelligence and corporate carbon emissions: Evidence on green-oriented production factor reconfiguration in Chinese manufacturing firms]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109750</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109750</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 55.7 ｜ 上线 2026-12-06（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Environmental regulation and FDI: Mergers and acquisitions versus greenfield investment]]></title>
       <link>https://www.sciencedirect.com/science/article/pii/S0140988326005748</link>
@@ -160,6 +224,14 @@
       <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-03（1 天前） · 在线 2026-11-30</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
+      <title><![CDATA[Corporate bond flipping]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104414</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104414</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 27.1 ｜ 上线 2026-12-02（5 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.4024356">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
       <title><![CDATA[A generalized argmax theorem]]></title>
       <link>https://doi.org/10.1016/j.jeconom.2026.106357</link>
       <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106357</guid>
@@ -198,6 +270,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[MetaARIMA: Configuration-level transfer learning for ARIMA models]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.003</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.003</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.8 ｜ 上线 2026-12-01（6 天前）</p><p>Time Series Foundation Models have demonstrated that pretraining on diverse datasets enables effective transfer to new forecasting tasks. Classical methods like ARIMA, however, remain configured and trained independently for each series, discarding knowledge from previous experiments. Consequently, selecting and training an ARIMA configuration remains challenging and often relies on heuristic approaches based on in-sample goodnessof-fit measures. We propose MetaARIMA, a pretrained configuration policy based on metalearning that brings transfer learning to classical statistical forecasting at the configuration level rather than the model level. The policy learns from historical experiments which ARIMA configurations achieve top-quantile performance, and recommends promising candidates for new series while preserving interpretability and local estimation. At inference, it selects a diverse set of candidates via maximal marginal relevance and efficiently identifies the final configuration using successive halving. Experiments in a transfer learning setting, training on M4 and evaluating on M1, M3, and Tourism, show that MetaARIMA outperforms AutoARIMA and other classical methods while being more dataefficient. In a comparison with recent zero-shot foundation models, MetaARIMA remains competitive with Chronos2, Moirai2, and TimesFM. The experiments are publicly available at https://github.com/vcerqueira/experiments-metaarima.</p><p><a href="https://doi.org/10.1016/j.ijforecast.2026.11.003">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Disentangling Exploration from Exploitation]]></title>
@@ -1526,86 +1606,6 @@
       <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Simultaneous prediction of multiple dimensions of food security]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001387</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001387</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 22.5 ｜ 上线 2026-11-16（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Stable portfolios, costly churn: A high-frequency view of diversification and transition in rural Malawi]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001375</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001375</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 22.5 ｜ 上线 2026-11-16（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Can households drive the energy transition?]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0928765526000497</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0928765526000497</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 21.7 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Heterogeneous response to environmental enforcement: Unresponsive repeat violators?]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0928765526000527</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0928765526000527</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 21.7 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Optimal circular taxation and eco-modulated extended producer responsibility under heterogeneous capital durability]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0928765526000461</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0928765526000461</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 21.7 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The role of environmental groups in local fracking regulation]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0928765526000473</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0928765526000473</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 21.7 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[When cutting subsidies increases farmers’ profits: Modelling groundwater management in India]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0928765526000576</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0928765526000576</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 21.7 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Adaptive food and nutrition Governance: The Role of regional and subregional technical platforms and partnerships amidst a Crisis of multilateralism]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S030691922600182X</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S030691922600182X</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-16（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Key factors, commercialization models, and effectiveness of policy tools for vehicle-to-grid integration in China: a study based on asymmetric evolutionary game approach]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109706</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109706</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-15（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Density forecasts and the evolution of macroeconomic uncertainty in India]]></title>
-      <link>https://doi.org/10.1016/j.ijforecast.2026.10.012</link>
-      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.10.012</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-09（7 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
   </channel>
 </rss>
