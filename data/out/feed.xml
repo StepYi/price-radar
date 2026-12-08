@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:42:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:06:12 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Regional flexibility market design within uniform price zones for electricity]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109752</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109752</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 49.6 ｜ 上线 2026-12-08（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Does flood insurance help neighborhoods recover from flooding?]]></title>
+      <link>https://doi.org/10.1016/j.jeem.2026.103455</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103455</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-08（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A transfer-entropy-based deep multi-feature model for crude oil price forecasting]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.001</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.001</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 74.6 ｜ 上线 2026-12-07（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Understanding Negative Risk-Return Trade-Offs]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.02917</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.02917</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 45.8 ｜ 上线 2026-12-07（1 天前）</p><p>The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Carbon risks in the shadow of interurban land policy: Evidence of spread-backwash and market zone effects in China's Yangtze River Economic Belt]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109755</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109755</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-12-07（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Capturing Firm Economic Events]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.06088</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.06088</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.6 ｜ 上线 2026-12-07（1 天前）</p><p>A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07984</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07984</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-12-07（1 天前）</p><p>How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Score Maps: A Graphical Approach to Compare Scoring Rules in Probabilistic Binary Forecasting]]></title>
+      <link>https://doi.org/10.1002/for.70241</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70241</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 31.8 ｜ 上线 2026-12-07（1 天前）</p><p>ABSTRACT Evaluating probabilistic forecasts remains a complex task. While proper scoring rules are widely regarded as the standard tool to assess forecast quality, different proper scores can yield significantly different rankings of the same set of forecasts. In this paper, we introduce the score map, a novel graphical tool designed to visualize how a scoring rule evaluates forecasts across the full range of predicted probabilities and observed frequencies. This approach enables an intuitive understanding of well‐known key properties such as properness, reliability, and resolution. It also highlights other features such as the reliability–resolution trade‐off of each scoring rule, or the existence of steep regions where small forecast deviations lead to large changes in score. Our results highlight the importance of considering the context of use when interpreting scoring rules, beyond properness alone. Score maps provide a complementary tool for qualitatively exploring behavioral incentives and validating the properties of scoring rules alongside existing approaches to their selection.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Investment in power generation projects under multi-market uncertainty and policy impacts]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109761</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109761</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-07（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[On adaptation and systematic uncertainty in the stability of climate coalitions]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109751</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109751</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-07（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[A Group‐Penalized Partial Functional Model for Market Volatility Forecasting]]></title>
       <link>https://doi.org/10.1002/for.70249</link>
@@ -1526,86 +1606,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-11-17（1 天前）</p><p>The 0-1 knapsack problem is a fundamental problem of discrete choice that permeates many diverse fields and applications, but relatively little is known about what instances human solvers find more difficult than others. This paper reports the results of the first large-scale randomized controlled field experiment investigating this question, conducted in partnership with a global mobile gaming platform. A total of 100,000 different knapsack instances were predesigned for this study and randomly assigned to each player attempt at the knapsack problem. For our base-case analysis, there were 17,950,838 distinct player accounts who made a total of 150,284,195 submitted solution attempts. Contrary to expectations, players performed better on problems that were rated as more difficult by two traditional measures of knapsack difficulty (the Pearson correlation between value and weight vectors and Sahni complexity), but performed worse on problem instances that featured large optimality gaps from a suite of heuristic solution algorithms. These suggest that optimality gaps can serve as promising measures of human-perceived knapsack difficulty and potentially could be used to measure human-perceived problem difficulty for other types of discrete choice problems. We found evidence that players improved their performance with repeated attempts at the knapsack task overall, but less-experienced players of the mobile game improved more quickly than more-experienced players. Through the construction of a new measure of human-perceived difficulty rating for each knapsack instance, we found evidence that players who were assigned to instances with a higher difficulty rating in the past tended to perform better on future attempts. This paper was accepted by Manel Baucells, behavioral economics and decision analysis. Funding: S. Agarwal’s research is supported by the Ministry of Education, Singapore, under its Social Science and Humanities Research Thematic [Grant SSRC2024-SSHRTG-022] and the National Natural Science Foundation of China [Grant 72495154]. J. Goh’s research is supported by a Startup [Grant R-314-000-110-133] and a 2021 Humanities and Social Sciences Faculty Research Fellowship from the National University of Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00747 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[A Credit Risk Assessment Model Based on SVM With a Hypersphere‐Based Adaptive Oversampling Technique]]></title>
-      <link>https://doi.org/10.1002/for.70245</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70245</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 29.6 ｜ 上线 2026-11-17（0 天前） · 在线 2026-11-16</p><p>ABSTRACT Credit risk prediction for small and medium‐sized enterprises (SMEs) is challenging under imbalanced data conditions, where the scarcity of high‐risk SME samples undermines the performance of traditional classifiers. However, SME credit risk studies addressing data imbalance have mainly focused on class imbalance, while other performance‐degrading data difficulty factors, such as outliers, small disjuncts, and class overlap, remain underexplored. To address these challenges, we develop a customized credit risk assessment framework, termed DCHO‐SVM, that integrates the DCHO oversampling method for data preprocessing with SVM for classification. The model first employs principal component analysis (PCA) to reduce data dimensionality and derives a compact feature representation from the constructed indicator system. Subsequently, DCHO preprocesses the training data by dynamically constructing hyperspheres, adaptively determining their oversampling weights based on local distribution characteristics to address within‐class imbalance, and then performing oversampling within the hyperspheres to avoid class overlap. Finally, the balanced training set obtained after oversampling is used to train the SVM classifier, which is subsequently utilized for SME credit risk prediction. Empirical analysis on 551 Chinese listed manufacturing SMEs shows that the proposed model outperforms the conventional classifier, with , , , , and improving from 0.741, 0.507, 0.763, 0.602, and 0.455 to 0.924, 0.752, 0.935, 0.920, and 0.734, respectively. In addition, robustness tests on various real‐world imbalanced credit datasets from UCI and Fannie Mae repositories further verify the effectiveness and generalizability of the proposed model. These results indicate that DCHO‐SVM provides an effective solution for SME credit risk assessment under complex imbalanced scenarios.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Feed-in-Tariff with unexpected emission rebound? Incomplete carbon pricing and inter-fuel substitution in manufacturing]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109704</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109704</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 66.4 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Synergistic policy intervention for green investment and bond pricing: An optimization framework with carbon credits and subsidies]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109705</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109705</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 48.6 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[A latent regional greenhouse gas emissions index for Ukraine's energy sector: Insights from a MIMIC model]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109710</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109710</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Biodiversity Risk in the Corporate Bond Market]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07660</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07660</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 41.1 ｜ 上线 2026-11-16（1 天前）</p><p>We show that a biodiversity risk premium has emerged in the U.S. corporate bond market following the United Nations Biodiversity Conference (COP15) in October 2021. COP15 placed biodiversity on the global regulatory agenda and raised transition risks for exposed firms. After COP15, a one standard deviation increase in a firm’s biodiversity footprint is associated with a 7% increase in its secondary market yield spreads, whereas this relation is insignificant before COP15. The biodiversity effect is also present in primary bond markets, most pronounced for medium-term bonds and distinct from climate-related mechanisms. Furthermore, a higher biodiversity footprint is associated with a lower likelihood of issuing medium-term bonds after COP15, consistent with firms managing their biodiversity-related risks. Evidence from firms’ biodiversity dependencies suggests that physical biodiversity risks are also priced in the bond market. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07660 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Whiplash: Congestion Dissipation in a Disrupted Circulatory Shipping System]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.05427</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.05427</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 40.4 ｜ 上线 2026-11-16（1 天前）</p><p>The (post)pandemic period was marked by numerous port disruptions, leading to delays and rising costs for shippers. We build a fluid model in transient states to investigate how a disruption at one port can affect the disrupted port and its counterpart in another country in a circulatory container shipping system, where a stream of fleets moves goods back and forth between the two ports. Port disruption leads to two types of congestion: the inbound backlogs, which occur when ships are unable to enter the port, and the outbound backlogs, which arise when goods are unable to be loaded onto ships for transport to other ports. We analytically characterize the system’s recovery time, measured from the onset of the port closure until normal operations are restored, and the dynamics of inbound and outbound backlogs during recovery. We identify a whiplash effect in which outbound backlogs alternate between ports, creating oscillatory congestion patterns because of the disruption-induced uneven spatial distribution of ships. Our analysis reveals that simply increasing ship capacity may not expedite system recovery, highlighting the importance of coordination between port authorities and shipping companies when jointly planning capacity expansions. Furthermore, we examine several extensions of the model. We use the two-port system as a building block to analyze bipartite and cyclic network structures, and we also consider scenarios in which a port experiences multiple disruptions. In all cases, the whiplash effect persists, thereby demonstrating the robustness of our findings. Finally, we use our theory model prediction as a feature and apply machine learning techniques to predict the time that vessels spend in Shanghai Port after a typhoon disruption and show that using our model predictor, alongside all relevant vessel and voyage attributes as raw features, significantly reduces prediction errors by 10%–30% on average compared with not using it. This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Natural Sciences and Engineering Research Council of Canada [Grant RGPIN-2021-04295]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05427 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Do Fund Managers’ Commitments to Responsible Investing Affect Private Information Acquisition, Information Environment, and Corporate Sustainability?]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08443</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08443</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-11-16（1 天前）</p><p>We investigate the effects of mutual funds’ commitments to responsible investing on their information acquisition activities and the corresponding externalities for other stakeholders. After committing to responsible investing (via United Nations Principles for Responsible Investment (UNPRI)), fund managers increase private information acquisition activities, that is, corporate site visits, particularly focusing on environmental and social issues. These visits generate negligible private investment value for the visiting funds. However, the information environment at the stock level improves following these visits with lower consensus analyst forecast errors. In addition to the information production role of these visits, they also generate positive externalities for other stakeholders through incremental improvements in the sustainability practices of the firms receiving sustainability-focused site visits from UNPRI fund managers. Collectively, the paper highlights the private costs and social benefits of responsible investing. This paper was accepted by Will Cong, finance. Funding: S. Agarwal and J. Sulaeman acknowledge research support from Sustainable and Green Finance Institute [Grant WBS A-0006413-00-00]. Y. Zhang acknowledges financial support from the National Natural Science Foundation of China [Grant 72402239] and China Scholarship Council. This work was supported by the Ministry of Education, Singapore [Social Science and Humanities Research Thematic Grant SSRC2024-SSHRTG-022]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not reflect the views of the Social Science Research Council (Singapore) and the Ministry of Education (Singapore). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08443 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Advertising by Recruiting Influencers]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07919</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07919</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-16（1 天前）</p><p>The rise of social media platforms has enabled customers to rely on influencers and peer reviews to guide their purchasing decisions. As products increasingly focus on experiences, firms are leveraging influencer marketing as a crucial tool. This paper addresses key challenges of influencer marketing by considering different types of influencers and partnership schemes alongside the impact of social learning. We introduce a two-period model wherein, in the initial period, the firm unveils a new product experience of unknown quality alongside an influencer marketing campaign. The campaign relies on two types of influencers that differ in popularity and engagement levels and two partnerships: sponsored advertising and public relations. Customers base their purchasing decisions on their original (heterogeneous) beliefs, influencer-driven information, and reviews from early adopters in the second period. When customers are equally likely to follow any given influencer, the firm should choose a single influencer type and partnership. Consumer reviews complement influencer marketing when products are initially undervalued, increasing the returns to influencer investment. Moreover, within a societal structure characterized by distinct classes, in which followers and influencers often belong to the same class, a mix of influencer types and partnership schemes may become optimal. Our study provides guidance on selecting influencer types, partnership schemes, and social media platforms based on engagement, popularity, audience composition, and platform characteristics. This paper was accepted by Jeanette Song, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07919 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Beyond external pressure: how management technical proficiency and financial slack shape hospitals' response to environmental regulation]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109719</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109719</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Corporate reporting under the EU taxonomy framework: a sectoral and geographical analysis of eligibility and alignment]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109715</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109715</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
   </channel>
 </rss>

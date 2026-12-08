@@ -1,175 +1,187 @@
-# 价格研究日报 · 2026-12-07
+# 价格研究日报 · 2026-12-08
 
-> 覆盖 17 本顶刊 ｜ 抓取 398 篇 ｜ 新候选 62 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-07 08:42:57
+> 覆盖 17 本顶刊 ｜ 抓取 402 篇 ｜ 新候选 65 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-08 11:06:12
 
-## 1. Oil-supply shocks and exchange-rate divergence: The role of structural energy exposure
+## 1. A transfer-entropy-based deep multi-feature model for crude oil price forecasting
 
-**Energy Economics** · 上线 2026-12-06（1 天前） · T2 · Shuhan Yang、Yu Yan、Sangbum Son、Shuang Qiu 等 5 人 · 综合分 **68.9** · 强相关
+**International Journal of Forecasting** · 上线 2026-12-07（1 天前） · T2 · Sasan Barak、Mehdi Hosseinzadeh · 综合分 **74.6** · 强相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
-标签：`exchange rate` `oil` `supply shock` `supply shocks`
+标签：`price` `oil price` `crude` `crude oil` `oil`
 
 **为什么推荐**
 
-- 相关性 75/100（价格词 ×1题名 / ×0摘要；商品期货词 ×3题名）
-- 期刊权重 75/100（Energy Economics）
+- 相关性 96/100（价格词 ×2题名 / ×0摘要；商品期货词 ×3题名）
+- 期刊权重 50/100（International Journal of Forecasting）
 - 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（structural）
+- 方法匹配 25/100（forecasting）
 
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109754)
+[DOI / 原文](https://doi.org/10.1016/j.ijforecast.2026.11.001)
 
 ---
 
-## 2. Artificial intelligence and corporate carbon emissions: Evidence on green-oriented production factor reconfiguration in Chinese manufacturing firms
+## 2. Regional flexibility market design within uniform price zones for electricity
 
-**Energy Economics** · 上线 2026-12-06（1 天前） · T2 · Hongxia Wang、Ke Li、Yanhua Li · 综合分 **55.7** · 中等相关
+**Energy Economics** · 上线 2026-12-08（0 天前） · T2 · Jonas Egerer、Veronika Grimm、Lukas Maximilian Lang、Ulrike Pfefferer · 综合分 **49.6** · 强相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
-标签：`carbon` `emission` `emissions`
+标签：`price` `electricity`
 
 **为什么推荐**
 
-- 相关性 54/100（价格词 ×0题名 / ×0摘要；商品期货词 ×3题名）
+- 相关性 39/100（价格词 ×1题名 / ×0摘要；商品期货词 ×1题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109752)
+
+---
+
+## 3. Understanding Negative Risk-Return Trade-Offs
+
+**Management Science** · 上线 2026-12-07（1 天前） · T1 · Aoxiang Yang · 综合分 **45.8** · 弱相关
+
+标签：`pricing`
+
+**摘要**
+
+The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .
+
+**为什么推荐**
+
+- 相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 100/100（forecast、predict、volatility、structural）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2025.02917)
+
+---
+
+## 4. Carbon risks in the shadow of interurban land policy: Evidence of spread-backwash and market zone effects in China's Yangtze River Economic Belt
+
+**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Li Li、Yaoyu Zhang、Ying Zhang、Lanjiao Wen 等 5 人 · 综合分 **37.9** · 中等相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+标签：`carbon`
+
+**为什么推荐**
+
+- 相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）
 - 期刊权重 75/100（Energy Economics）
 - 时效 93/100（上线 1 天前）
 - 方法匹配 0/100
 
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109750)
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109755)
 
 ---
 
-## 3. A Group‐Penalized Partial Functional Model for Market Volatility Forecasting
+## 5. Capturing Firm Economic Events
 
-**Journal of Forecasting** · 上线 2026-12-07（0 天前） · 在线 2026-12-06 · T3 · Xiaoxue Hu、Yang Li、Maozai Tian · 综合分 **35.0** · 强相关
+**Management Science** · 上线 2026-12-07（1 天前） · T1 · Khrystyna Bochkay、Roman Chychyla、Anthony Joffre、Jake Krupa · 综合分 **37.6** · 强相关
+
+标签：`future`
 
 **摘要**
 
-ABSTRACT Financial market volatility forecasting involves predictors with heterogeneous temporal structures, and scalar representations may overlook information contained in their historical trajectories. We develop a partially functional linear forecasting model that represents market and macroeconomic indicators as functional predictors and industry indicators as scalar predictors. The proposed Partial Functional Group LASSO (PFGL) approach combines PCA and FPCA based factor extraction with group‐level selection, and we establish prediction consistency for the resulting two‐stage predictor under suitable regularity conditions. Out‐of‐sample forecasts of monthly CSI 300 Index volatility show that PFGL performs competitively against conventional, functional, and scalar‐summary benchmarks, particularly at intermediate horizons, although its relative accuracy varies across specifications. Clark–West tests indicate more consistent incremental predictive contributions from functional market and macroeconomic information than from scalar industry factors. PFGL also delivers positive forecasting gains relative to the historical‐average benchmark during extreme‐market months and higher certainty‐equivalent returns than scalar‐only models in a volatility‐timing exercise.
+A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .
+
+**为什么推荐**
+
+- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（identification）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.06088)
+
+---
+
+## 6. The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations
+
+**Management Science** · 上线 2026-12-07（1 天前） · T1 · Jacqueline N. Lane、Léonard Boussioux、Charles Ayoubi、Ying Hao Chen 等 8 人 · 综合分 **32.9** · 强相关
+
+**摘要**
+
+How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .
 
 **为什么推荐**
 
 - 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07984)
+
+---
+
+## 7. Score Maps: A Graphical Approach to Compare Scoring Rules in Probabilistic Binary Forecasting
+
+**Journal of Forecasting** · 上线 2026-12-07（1 天前） · T3 · Josselin Le Gal La Salle、Mathieu David、Philippe Lauret · 综合分 **31.8** · 弱相关
+
+标签：`yield`
+
+**摘要**
+
+ABSTRACT Evaluating probabilistic forecasts remains a complex task. While proper scoring rules are widely regarded as the standard tool to assess forecast quality, different proper scores can yield significantly different rankings of the same set of forecasts. In this paper, we introduce the score map, a novel graphical tool designed to visualize how a scoring rule evaluates forecasts across the full range of predicted probabilities and observed frequencies. This approach enables an intuitive understanding of well‐known key properties such as properness, reliability, and resolution. It also highlights other features such as the reliability–resolution trade‐off of each scoring rule, or the existence of steep regions where small forecast deviations lead to large changes in score. Our results highlight the importance of considering the context of use when interpreting scoring rules, beyond properness alone. Score maps provide a complementary tool for qualitatively exploring behavioral incentives and validating the properties of scoring rules alongside existing approaches to their selection.
+
+**为什么推荐**
+
+- 相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）
 - 期刊权重 25/100（Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 100/100（forecast、forecasting、prediction、predictive）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 50/100（forecast、forecasting）
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1002/for.70249)
+[DOI / 原文](https://doi.org/10.1002/for.70241)
 
 ---
 
-## 4. A multi-state model for in-play forecasting of football match results
+## 8. Investment in power generation projects under multi-market uncertainty and policy impacts
 
-**International Journal of Forecasting** · 上线 2026-12-07（0 天前） · 在线 2026-11-18 · T2 · Matthew Bond、Ian G. McHale · 综合分 **27.5** · 强相关
+**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Shiqiang Lu、Shiwei Li、Qinliang Tan、Jinchao Li · 综合分 **28.9** · 强相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
 **为什么推荐**
 
 - 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecasting）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026001123)
-
----
-
-## 5. Forecasting cohort mortality: Lee–Carter methods and C C P -splines
-
-**International Journal of Forecasting** · 上线 2026-12-07（0 天前） · 在线 2026-11-17 · T2 · Ugofilippo Basellini、Carlo Giovanni Camarda · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecasting）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026001135)
-
----
-
-## 6. Forecasting international stock market variances
-
-**International Journal of Forecasting** · 上线 2026-12-07（0 天前） · 在线 2026-11-16 · T2 · Geert Bekaert、Nancy R. Xu、Tiange Ye · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecasting）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026000956)
-
----
-
-## 7. Top-selling product sales forecasting in the cross-border fast fashion industry: A robust attention-based deep learning approach
-
-**International Journal of Forecasting** · 上线 2026-12-07（0 天前） · 在线 2026-11-17 · T2 · Guofang Nan、Caiyan Huang、Jian Luo、Tao Hong · 综合分 **27.5** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 25/100（forecasting）
-
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0169207026001159)
-
----
-
-## 8. Corporate bond flipping
-
-**Journal of Financial Economics** · 上线 2026-12-02（5 天前） · 在线 2027-01-01 · T1 · Stanislava Nikolova、Liying Wang · 综合分 **27.1** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 83/100（Journal of Financial Economics）
-- 时效 64/100（上线 5 天前）
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
 - 方法匹配 0/100
-- 有开放获取全文
 
-[DOI / 原文](https://doi.org/10.1016/j.jfineco.2026.104414) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.4024356)
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109761)
 
 ---
 
-## 9. MetaARIMA: Configuration-level transfer learning for ARIMA models
+## 9. On adaptation and systematic uncertainty in the stability of climate coalitions
 
-**International Journal of Forecasting** · 上线 2026-12-01（6 天前） · T2 · Vitor Cerqueira、Ricardo Inácio、Carlos Soares · 综合分 **26.8** · 强相关
+**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Bruno Nkuiya · 综合分 **28.9** · 强相关
 
-**摘要**
-
-Time Series Foundation Models have demonstrated that pretraining on diverse datasets enables effective transfer to new forecasting tasks. Classical methods like ARIMA, however, remain configured and trained independently for each series, discarding knowledge from previous experiments. Consequently, selecting and training an ARIMA configuration remains challenging and often relies on heuristic approaches based on in-sample goodnessof-fit measures. We propose MetaARIMA, a pretrained configuration policy based on metalearning that brings transfer learning to classical statistical forecasting at the configuration level rather than the model level. The policy learns from historical experiments which ARIMA configurations achieve top-quantile performance, and recommends promising candidates for new series while preserving interpretability and local estimation. At inference, it selects a diverse set of candidates via maximal marginal relevance and efficiently identifies the final configuration using successive halving. Experiments in a transfer learning setting, training on M4 and evaluating on M1, M3, and Tourism, show that MetaARIMA outperforms AutoARIMA and other classical methods while being more dataefficient. In a comparison with recent zero-shot foundation models, MetaARIMA remains competitive with Chronos2, Moirai2, and TimesFM. The experiments are publicly available at https://github.com/vcerqueira/experiments-metaarima.
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
 **为什么推荐**
 
 - 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 57/100（上线 6 天前）
-- 方法匹配 25/100（forecasting）
-- 有摘要，可快速判断
-- 有开放获取全文
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
 
-[DOI / 原文](https://doi.org/10.1016/j.ijforecast.2026.11.003) ｜ [开放获取全文](https://doi.org/10.1016/j.ijforecast.2026.11.003)
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109751)
 
 ---
 
-## 10. Constrained adaptation: Extreme temperatures and energy intensity in manufacturing firms
+## 10. Does flood insurance help neighborhoods recover from flooding?
 
-**Journal of Environmental Economics and Management** · 上线 2026-12-07（0 天前） · 在线 2027-01-01 · T2 · Xuhui Huang、Robert J.R. Elliott、Ning Zhang · 综合分 **26.7** · 强相关
+**Journal of Environmental Economics and Management** · 上线 2026-12-08（0 天前） · T2 · Sébastien Box-Couillard、Yilan Xu · 综合分 **26.7** · 强相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
@@ -180,7 +192,7 @@ Time Series Foundation Models have demonstrated that pretraining on diverse data
 - 时效 100/100（上线 0 天前）
 - 方法匹配 0/100
 
-[原文页面](https://www.sciencedirect.com/science/article/pii/S0095069626001622)
+[DOI / 原文](https://doi.org/10.1016/j.jeem.2026.103455)
 
 ---
 
@@ -188,22 +200,22 @@ Time Series Foundation Models have demonstrated that pretraining on diverse data
 
 | 期刊 | 方向 | 窗口内新文 | 本期入选 |
 | --- | --- | --- | --- |
-| Energy Economics | 能源资源 | 89 | 2 |
-| International Journal of Forecasting | 计量预测 | 66 | 5 |
-| Food Policy | 农业商品 | 46 | 0 |
+| Energy Economics | 能源资源 | 93 | 4 |
+| International Journal of Forecasting | 计量预测 | 68 | 1 |
+| Food Policy | 农业商品 | 48 | 0 |
 | Journal of Econometrics | 计量预测 | 35 | 0 |
-| Management Science | 金融经济 | 33 | 0 |
-| Journal of Environmental Economics and Management | 能源资源 | 30 | 1 |
-| Journal of Financial Economics | 金融经济 | 22 | 1 |
+| Journal of Environmental Economics and Management | 能源资源 | 31 | 1 |
+| Management Science | 金融经济 | 30 | 3 |
+| Journal of Financial Economics | 金融经济 | 22 | 0 |
 | Journal of Commodity Markets | 农业商品 | 16 | 0 |
 | American Economic Review | 金融经济 | 14 | 0 |
 | Resource and Energy Economics | 能源资源 | 14 | 0 |
 | The Journal of Finance | 金融经济 | 8 | 0 |
-| Journal of Forecasting | 计量预测 | 7 | 1 |
+| Journal of Forecasting | 计量预测 | 8 | 1 |
 | The Energy Journal | 能源资源 | 6 | 0 |
-| Review of Financial Studies | 金融经济 | 4 | 0 |
-| The Quarterly Journal of Economics | 金融经济 | 4 | 0 |
 | American Journal of Agricultural Economics | 农业商品 | 4 | 0 |
+| The Quarterly Journal of Economics | 金融经济 | 3 | 0 |
+| Review of Financial Studies | 金融经济 | 2 | 0 |
 | Econometrica | 金融经济 | 0 | 0 |
 
-数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-07 08:42:57。
+数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-08 11:06:12。
