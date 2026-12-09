@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 11:48:34",
+  "stats": {
+    "journals": 17,
+    "fetched": 381,
+    "candidates": 60,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 9,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 22,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 3,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 14,
+        "error": ""
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 29,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 95,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 6,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 32,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 15,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 5,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 20,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 35,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 71,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 7,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 0,
+      "cap_relaxed": false,
+      "relaxed": true,
+      "filled": true,
+      "relaxed_pool": 1
+    },
+    "abstract_coverage": 0.133,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1111%2Fjofi.v81.6%7C10.1111%2Fjofi.70056%7C10.1111%2Fjofi.70057%7C10.1111%2Fjofi.70020%7C10.1016%2Fj.jfineco.2026.104413%7C10.1257%2Faer.2026notice%7C10.1257%2Faer.116.12.i%7C10.1287%2Fmnsc.2026.servawards.v72.n12%7C10.1287%2Fmnsc.2026.eb.v72n12%7C10.1016%2Fj.eneco.2026.109746%7C10.1016%2Fj.eneco.2026.109749%7C10.1016%2Fj.eneco.2026.109745%7C10.1016%2Fj.eneco.2026.109744%7C10.1177%2F01956574261506546%7C10.1016%2Fj.jeem.2026.103457%7C10.1016%2Fs0095-0696%2826%2900171-3%7C10.1016%2Fj.jeem.2026.103446%7C10.1016%2Fj.reseneeco.2026.101621%7C10.1002%2Fajae.v109.1%7C10.1002%2Fajae.70109%7C10.1016%2Fj.jcomm.2026.100603%7C10.1016%2Fj.jcomm.2026.100599%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103235%7C10.1016%2Fj.foodpol.2026.103234%7C10.1016%2Fs0304-4076%2826%2900183-1%7C10.1016%2Fj.jeconom.2026.106356%7C10.1016%2Fj.ijforecast.2026.08.005%7C10.1016%2Fj.ijforecast.2026.06.001%7C10.1016%2Fj.ijforecast.2026.11.002%7C10.1016%2Fj.ijforecast.2026.04.005%7C10.1002%2Ffor.v46.1&per-page=32&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1111/jofi.70109",
+      "doi": "10.1111/jofi.70109",
+      "title": "Eliciting Expectations",
+      "abstract": "ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.",
+      "publication_date": "2026-12-09",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-09",
+      "journal": "Journal of Finance",
+      "journal_display": "The Journal of Finance",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "SAMUEL M. HARTZMARK",
+        "ABIGAIL B. SUSSMAN"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1111/jofi.70109",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 42.38,
+      "rank": 1,
+      "relevance_raw": 1.6,
+      "relevance_level": "medium",
+      "keywords": [
+        "yield",
+        "yields"
+      ],
+      "reasons": [
+        "相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Journal of Finance）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "yield",
+          "yields"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109749",
+      "doi": "10.1016/j.eneco.2026.109749",
+      "title": "Mismatch by design? Imbalance penalty parameters in electricity markets",
+      "abstract": "",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Ece Cigdem Karakoyun",
+        "Ayse Selin Kocaman",
+        "Kemal Guler"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.5384198",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109749",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 38.61,
+      "rank": 2,
+      "relevance_raw": 2.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "electricity"
+      ],
+      "reasons": [
+        "相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "electricity"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1093/rfs/hhag107",
+      "doi": "10.1093/rfs/hhag107",
+      "title": "Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times",
+      "abstract": "Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-08",
+      "journal": "Review of Financial Studies",
+      "journal_display": "Review of Financial Studies",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Andrea Fabiani",
+        "Martha López Piñeros",
+        "José-Luis Peydró",
+        "Paul Soto"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1093/rfs/hhag107",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 38.1,
+      "rank": 3,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Review of Financial Studies）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（identification）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "identification"
+        ]
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.01286",
+      "doi": "10.1287/mnsc.2025.01286",
+      "title": "Approximating Choice Data by Discrete Choice Models",
+      "abstract": "Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a data set on DVD sales, we show that widely used random-coefficient models substantially restrict substitution patterns and may lead to suboptimal assortment decisions. We offer practical guidance for diagnosing and mitigating these problems. This paper was accepted by Aurelien Baillon, behavioral economics and decision analysis. Funding: K. Saito acknowledges the financial support of the National Science Foundation [Grant SES-1919263]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01286 .",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-08",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Haoge Chang",
+        "Yusuke Narita",
+        "Kota Saito"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2205.01882",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.01286",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.18,
+      "rank": 4,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（prediction）",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "prediction"
+        ]
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.07720",
+      "doi": "10.1287/mnsc.2024.07720",
+      "title": "Social Media, Music Consumption, and Cross-Platform Spillover Effects",
+      "abstract": "Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-08",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Mimansa Bairathi",
+        "Anja Lambrecht",
+        "Anita Rao"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4959753",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.07720",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.18,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（identification）",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "identification"
+        ]
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.03376",
+      "doi": "10.1287/mnsc.2025.03376",
+      "title": "Domestic Climate Policy and Cross-Border Lending",
+      "abstract": "We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-08",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Emanuela Benincasa",
+        "Gazi Kabaş",
+        "Steven Ongena"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4075737",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.03376",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.82,
+      "rank": 6,
+      "relevance_raw": 0.6,
+      "relevance_level": "strong",
+      "keywords": [
+        "carbon"
+      ],
+      "reasons": [
+        "相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "carbon"
+        ],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1016/j.jeem.2026.103457",
+      "doi": "10.1016/j.jeem.2026.103457",
+      "title": "Understanding carbon leakage",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-08",
+      "issue_date": "2026-12-01",
+      "journal": "Journal of Environmental Economics and Management",
+      "journal_display": "Journal of Environmental Economics and Management",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Christoph Böhringer",
+        "Knut Einar Rosendahl"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jeem.2026.103457",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 34.52,
+      "rank": 7,
+      "relevance_raw": 2.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "carbon"
+      ],
+      "reasons": [
+        "相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 58/100（Journal of Environmental Economics and Management）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "carbon"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109746",
+      "doi": "10.1016/j.eneco.2026.109746",
+      "title": "Robust estimation of willingness-to-pay for environmental policies",
+      "abstract": "",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Toker Doganoglu",
+        "Maximilian Osterhaus"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109746",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 30.0,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.08.005",
+      "doi": "10.1016/j.ijforecast.2026.08.005",
+      "title": "Forecasting Japanese elections: A nonlinear machine-learning approach",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Sota Kato",
+        "Xuan Luo",
+        "Budrul Ahsan",
+        "Asahi Obata",
+        "Takafumi Nakanishi"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.08.005",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 30.0,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 50/100（forecasting、machine learning）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting",
+          "machine learning"
+        ]
+      },
+      "pushed_date": "2026-12-09"
+    },
+    {
+      "id": "crossref:10.1002/ajae.70111",
+      "doi": "10.1002/ajae.70111",
+      "title": "The livelihood impacts of Newcastle disease vaccine delivery: experimental evidence from Tanzania",
+      "abstract": "Abstract Poultry farming is widely regarded as a low‐cost, high‐reward opportunity for rural households in Africa. A major constraint in smallholder poultry production is Newcastle disease. We use a cluster randomized controlled trial to evaluate the impact of facilitating access to Newcastle disease vaccination for smallholders in Tanzania, based on a community‐vaccinator delivery strategy. Although levels of Newcastle disease vaccination declined during the trial, overall our intervention increased the uptake of Newcastle disease vaccines, which reduced chicken mortality, increased average flock size by 12%–16%, increased chicken consumption and income from chicken sales, and increased the average number of meals consumed per day. However, this did not translate into improvements in other nutrition outcomes or noticeable increases in overall household income. Chickens are also not used as a pathway to other business or economic activities. Instead, they are a flexible asset and are sold to meet predicted and unexpected cash needs. Overall, we find small impacts on poverty as measured using the Poverty Probability Index for Tanzania, though poultry production remains a small‐scale, low‐input backyard activity. We document two additional notable findings. First, the intervention invites some husbands to displace their spouses as the main reported chicken manager. Second, it was difficult to incentivize community‐vaccinators to continue delivering services. The adoption level in treatment villages drops from 63% in the first vaccination round to 40% after six rounds of vaccination.",
+      "publication_date": "2026-12-08",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-08",
+      "journal": "American Journal of Agricultural Economics",
+      "journal_display": "American Journal of Agricultural Economics",
+      "group": "农业商品",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Paul Jasper",
+        "Abraham Ngowi",
+        "Andrew Catley",
+        "Ida Brzezinska",
+        "Erwin Bulte",
+        "Madhav Vaidyanathan",
+        "Ashika Sharma",
+        "Philemon Wambura",
+        "Katharine Tjasink",
+        "Lamyaa Al‐Riyami"
+      ],
+      "author_count": 10,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1002/ajae.70111",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 30.0,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（American Journal of Agricultural Economics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-09"
+    }
+  ]
+}

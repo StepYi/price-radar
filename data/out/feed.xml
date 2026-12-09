@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:06:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:48:34 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Eliciting Expectations]]></title>
+      <link>https://doi.org/10.1111/jofi.70109</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70109</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 42.4 ｜ 上线 2026-12-09（0 天前）</p><p>ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Robust estimation of willingness-to-pay for environmental policies]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109746</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109746</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前） · 在线 2026-12-08</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting Japanese elections: A nonlinear machine-learning approach]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.08.005</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.08.005</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The livelihood impacts of Newcastle disease vaccine delivery: experimental evidence from Tanzania]]></title>
+      <link>https://doi.org/10.1002/ajae.70111</link>
+      <guid isPermaLink="false">crossref:10.1002/ajae.70111</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Journal of Agricultural Economics]]></category>
+      <description><![CDATA[<p><strong>American Journal of Agricultural Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前） · 在线 2026-12-08</p><p>Abstract Poultry farming is widely regarded as a low‐cost, high‐reward opportunity for rural households in Africa. A major constraint in smallholder poultry production is Newcastle disease. We use a cluster randomized controlled trial to evaluate the impact of facilitating access to Newcastle disease vaccination for smallholders in Tanzania, based on a community‐vaccinator delivery strategy. Although levels of Newcastle disease vaccination declined during the trial, overall our intervention increased the uptake of Newcastle disease vaccines, which reduced chicken mortality, increased average flock size by 12%–16%, increased chicken consumption and income from chicken sales, and increased the average number of meals consumed per day. However, this did not translate into improvements in other nutrition outcomes or noticeable increases in overall household income. Chickens are also not used as a pathway to other business or economic activities. Instead, they are a flexible asset and are sold to meet predicted and unexpected cash needs. Overall, we find small impacts on poverty as measured using the Poverty Probability Index for Tanzania, though poultry production remains a small‐scale, low‐input backyard activity. We document two additional notable findings. First, the intervention invites some husbands to displace their spouses as the main reported chicken manager. Second, it was difficult to incentivize community‐vaccinators to continue delivering services. The adoption level in treatment villages drops from 63% in the first vaccination round to 40% after six rounds of vaccination.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Mismatch by design? Imbalance penalty parameters in electricity markets]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109749</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109749</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-08（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.5384198">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times]]></title>
+      <link>https://doi.org/10.1093/rfs/hhag107</link>
+      <guid isPermaLink="false">crossref:10.1093/rfs/hhag107</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Review of Financial Studies]]></category>
+      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 38.1 ｜ 上线 2026-12-08（1 天前）</p><p>Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Approximating Choice Data by Discrete Choice Models]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.01286</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01286</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.2 ｜ 上线 2026-12-08（1 天前）</p><p>Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a data set on DVD sales, we show that widely used random-coefficient models substantially restrict substitution patterns and may lead to suboptimal assortment decisions. We offer practical guidance for diagnosing and mitigating these problems. This paper was accepted by Aurelien Baillon, behavioral economics and decision analysis. Funding: K. Saito acknowledges the financial support of the National Science Foundation [Grant SES-1919263]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01286 .</p><p><a href="https://arxiv.org/pdf/2205.01882">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Social Media, Music Consumption, and Cross-Platform Spillover Effects]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07720</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07720</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.2 ｜ 上线 2026-12-08（1 天前）</p><p>Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .</p><p><a href="https://doi.org/10.2139/ssrn.4959753">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Domestic Climate Policy and Cross-Border Lending]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.03376</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03376</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.8 ｜ 上线 2026-12-08（1 天前）</p><p>We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .</p><p><a href="https://doi.org/10.2139/ssrn.4075737">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Understanding carbon leakage]]></title>
+      <link>https://doi.org/10.1016/j.jeem.2026.103457</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103457</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 34.5 ｜ 上线 2026-12-08（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Regional flexibility market design within uniform price zones for electricity]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109752</link>
@@ -1512,22 +1592,6 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-18（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Market power abuse in wholesale electricity markets]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109700</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109700</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 47.9 ｜ 上线 2026-11-18（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Rare earth markets and the energy transition: Multifractal cross-correlations with macro-financial factors before and after COVID-19]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109698</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109698</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.9 ｜ 上线 2026-11-18（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Corporate Contributions to Ballot Measure Campaigns: Real Effects and Valuation]]></title>
       <link>https://doi.org/10.1287/mnsc.2024.06801</link>
       <guid isPermaLink="false">crossref:10.1287/mnsc.2024.06801</guid>
@@ -1542,70 +1606,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.5 ｜ 上线 2026-11-17（4 天前）</p><p>This paper examines how new entrants influenced content strategies in the U.S. online political news business from 2014 to 2021. Using a novel measure of article opinionation that captures the extent to which an article displays editorializing and persuasive language, we provide correlational evidence that new entrants produce articles that are more opinionated than those of incumbents, even when reporting on the same event. We then show that there is an economic rationale for this content strategy: opinionated articles receive more engagement on Twitter, and this engagement translates to increased webpage visits, crucial for advertising revenue. Consistent with these incentives, we provide evidence that news providers increase the average opinion level in their articles in response to competition and advertiser pressure. These shifts are accompanied by a possibly unintended consequence: opinionated content is associated with greater anger and hate speech in social media engagement. This paper was accepted by Alfonso Gambardella, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01487 .</p><p><a href="https://doi.org/10.2139/ssrn.5121585">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Can shadow prices from energy system optimization models serve as reliable electricity price indicators?]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109702</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109702</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 78.9 ｜ 上线 2026-11-17（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Connectors and Influencers]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07308</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07308</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 42.6 ｜ 上线 2026-11-17（1 天前）</p><p>We study a setting in which personal acquisition of information is costly and maintaining personal contacts to share information socially is also costly. The theory predicts star networks, with small groups sustaining an active hub and large groups allowing in addition for an inactive hub equilibrium. Experiments with small (8 subjects) and large (50 subjects) groups show star-like networks throughout. In small groups, behavior matches the active hub prediction. In large groups, hubs are inactive or engage in activity far in excess of the active hub equilibrium depending on how much information subjects are given on their own and others’ earnings. The hub’s activity level shapes relative earnings of subjects and the overall performance of the group. This paper was accepted by Roberto Weber, behavioral economics and decision analysis. Funding: This work was supported by H2020 Future and Emerging Technologies [IBSEN Contract 662725]; the Keynes Fund, University of Cambridge; and the Creative-Pioneering Researchers Program, Seoul National University. S. Goyal acknowledges financial support from the Center of Behavioural Institutional Design and Tamkeen [New York University Abu Dhabi Research Institute Award CG005]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07308 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Earnings Instability]]></title>
-      <link>https://doi.org/10.1093/qje/qjag059</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag059</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 39.9 ｜ 上线 2026-11-17（1 天前）</p><p>Abstract This paper uses high-frequency administrative data to show that most U.S. workers experience substantial month-to-month fluctuations in pay, even within ongoing employment relationships. Monthly earnings instability is pervasive but is masked in annual data. Moreover, this instability is unequally distributed: lower-income, hourly workers face more instability than higher-income, salaried workers. Firm-driven fluctuations in hours account for a large share of this instability. Monthly earnings instability, in turn, increases spending volatility and job separations. Short-term earnings risk is therefore a significant feature of the labor market and falls disproportionately on the most financially fragile workers.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Break‐even reference dependence in crop insurance decisions: Theory and evidence]]></title>
-      <link>https://doi.org/10.1002/ajae.70107</link>
-      <guid isPermaLink="false">crossref:10.1002/ajae.70107</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Journal of Agricultural Economics]]></category>
-      <description><![CDATA[<p><strong>American Journal of Agricultural Economics</strong> ｜ 综合分 39.3 ｜ 上线 2026-11-17（1 天前）</p><p>Abstract We study farmers&#x27; crop insurance choices using a behavioral framework in which break‐even status serves as a salient, economically grounded, and empirically observable reference point. The framework nests the standard expected‐utility model as a special case and incorporates three forces: risk reduction, aversion to falling below break‐even status, and disutility from paying premiums. It yields sharp predictions about coverage choices, including bunching at the break‐even coverage level (BECL), defined as the coverage level where the insurance guarantee just covers total cost. We test these predictions using a survey of corn producers in Iowa and Kansas that elicits farmers&#x27; perceived BECLs, attitudes toward break‐even protection and premium costs, and their actual Federal Crop Insurance Program coverage choices. Coverage decisions display pronounced and asymmetric bunching around the BECL, with a sharp decline in frequency just below it and a smoother distribution above. Proxy measures of behavioral attitudes are also associated with observed choices in the predicted directions: farmers reporting stronger aversion to not breaking even are more likely to insure exactly at the BECL but not above it, while those reporting stronger premium aversion are more likely to insure below it. Using illustrative simulations, we further examine how subsidy changes interact with these behavioral forces and find that aversion to not breaking even may play an anchoring role that dampens the effects of premium subsidy cuts on coverage choices.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Asymmetry in Responsible Investing Preferences and Beliefs]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.06826</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.06826</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-17（1 天前）</p><p>Empirical stylized facts in the literature concerning “sin” versus “angel” stocks display marked asymmetries in investor behavior. Through a set of experiments, we examine whether such biases can be micro-founded via individuals’ preferences and belief formations. With respect to portfolio allocation decisions, we find that the responses to negative environmental and social externalities are several times larger in magnitude than their responses to comparable positive externalities, ceteris paribus. Negative externalities also modestly increase pessimism about future investment performance, whereas positive externalities have little discernible effect on beliefs. This asymmetry is pervasive across our sample, exhibits heterogeneity across individuals, and is comparable to or greater in magnitude than estimates observed in loss aversion analyses. These findings help rationalize several existing stylized empirical facts documented in the responsible investing literature and carry implications for the growing body of theoretical work modeling the role of nonpecuniary investor preferences in asset pricing. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06826 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[How Do Standard Time Series Forecasting Benchmarks Translate to Finance? A Broad Study of Risk Adjusted Performance]]></title>
-      <link>https://doi.org/10.1002/for.70233</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70233</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 35.7 ｜ 上线 2026-11-17（1 天前）</p><p>ABSTRACT Forecasting financial asset returns is challenging due to low signal‐to‐noise ratios, nonstationarity and heavy‐tailed distributions. We benchmark 16 deep learning architectures for time series forecasting, including Transformers, State Space Models (SSMs), xLSTMs, and recurrent hybrids, on a 15‐year daily futures dataset using an end‐to‐end volatility‐targeted Sharpe ratio optimization task. Our results challenge prevailing assumptions in the literature. Several widely used “state‐of‐the‐art” architectures, including generic Transformers and SSMs, underperformed a simple AR(1) benchmark in a realistic financial forecasting task. The strongest results came from comparatively simple hybrid approaches using recurrent structures: a Variable Selection Network combined with an LSTM achieved the highest Sharpe ratio, while xLSTM showed the greatest robustness to transaction costs. These findings suggest that success on standard time‐series benchmarks does not reliably transfer to finance, and that architectures tailored to the unique properties of asset returns may remain more effective than generic attention‐based approaches for financial forecasting.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Does Feedback Enhance Diversity in Selection Decisions?]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01479</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01479</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-11-17（1 天前）</p><p>Some organizations provide employees with feedback on the demographics of people they have chosen to spotlight, hire, and promote, hoping to spur more diverse future selections. However, it is an open question whether purely descriptive feedback accomplishes this. We theorize and show that descriptive feedback highlighting low past selection rates of women or racial minorities (e.g., “5% of previous experts interviewed were women”) triggers a motivation to respond without prejudice, increasing the subsequent selection of members of underrepresented groups. Conversely, providing descriptive feedback about low selection rates of people with other attributes (e.g., areas of expertise, geographical location) that do not evoke image or reputational concerns has less influence on future decisions. We demonstrate these patterns across seven preregistered experiments (total n = 6,502), including one framed field experiment (Study 2). One study identifies motivation to respond without prejudice as a mediator of the effect of descriptive feedback about past choices on future selections of women and racial minorities. Another study shows that when women are overrepresented, the effect of descriptive feedback reverses in direction, increasing the subsequent selection of men (due to concerns about fairness), but this effect is significantly smaller in magnitude than the feedback effect produced when women are underrepresented. Practically, the effects of descriptive feedback were 45%–80% as large as simulating a strict quota requiring that at least one woman or racial minority be selected for a given opportunity, highlighting that descriptive feedback is a light-touch but potentially powerful intervention for promoting diversity. This paper was accepted by George Wu, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01479 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Human Performance at Solving 0-1 Knapsack Problems: Results from a Large-Scale Field Experiment]]></title>
-      <link>https://doi.org/10.1287/mnsc.2023.00747</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.00747</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-11-17（1 天前）</p><p>The 0-1 knapsack problem is a fundamental problem of discrete choice that permeates many diverse fields and applications, but relatively little is known about what instances human solvers find more difficult than others. This paper reports the results of the first large-scale randomized controlled field experiment investigating this question, conducted in partnership with a global mobile gaming platform. A total of 100,000 different knapsack instances were predesigned for this study and randomly assigned to each player attempt at the knapsack problem. For our base-case analysis, there were 17,950,838 distinct player accounts who made a total of 150,284,195 submitted solution attempts. Contrary to expectations, players performed better on problems that were rated as more difficult by two traditional measures of knapsack difficulty (the Pearson correlation between value and weight vectors and Sahni complexity), but performed worse on problem instances that featured large optimality gaps from a suite of heuristic solution algorithms. These suggest that optimality gaps can serve as promising measures of human-perceived knapsack difficulty and potentially could be used to measure human-perceived problem difficulty for other types of discrete choice problems. We found evidence that players improved their performance with repeated attempts at the knapsack task overall, but less-experienced players of the mobile game improved more quickly than more-experienced players. Through the construction of a new measure of human-perceived difficulty rating for each knapsack instance, we found evidence that players who were assigned to instances with a higher difficulty rating in the past tended to perform better on future attempts. This paper was accepted by Manel Baucells, behavioral economics and decision analysis. Funding: S. Agarwal’s research is supported by the Ministry of Education, Singapore, under its Social Science and Humanities Research Thematic [Grant SSRC2024-SSHRTG-022] and the National Natural Science Foundation of China [Grant 72495154]. J. Goh’s research is supported by a Startup [Grant R-314-000-110-133] and a 2021 Humanities and Social Sciences Faculty Research Fellowship from the National University of Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00747 .</p>]]></description>
     </item>
   </channel>
 </rss>

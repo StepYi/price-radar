@@ -1,70 +1,137 @@
-# 价格研究日报 · 2026-12-08
+# 价格研究日报 · 2026-12-09
 
-> 覆盖 17 本顶刊 ｜ 抓取 402 篇 ｜ 新候选 65 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-08 11:06:12
+> 覆盖 17 本顶刊 ｜ 抓取 381 篇 ｜ 新候选 60 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-09 11:48:34
 
-## 1. A transfer-entropy-based deep multi-feature model for crude oil price forecasting
+## 1. Eliciting Expectations
 
-**International Journal of Forecasting** · 上线 2026-12-07（1 天前） · T2 · Sasan Barak、Mehdi Hosseinzadeh · 综合分 **74.6** · 强相关
+**The Journal of Finance** · 上线 2026-12-09（0 天前） · T1 · SAMUEL M. HARTZMARK、ABIGAIL B. SUSSMAN · 综合分 **42.4** · 中等相关
 
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-标签：`price` `oil price` `crude` `crude oil` `oil`
-
-**为什么推荐**
-
-- 相关性 96/100（价格词 ×2题名 / ×0摘要；商品期货词 ×3题名）
-- 期刊权重 50/100（International Journal of Forecasting）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（forecasting）
-
-[DOI / 原文](https://doi.org/10.1016/j.ijforecast.2026.11.001)
-
----
-
-## 2. Regional flexibility market design within uniform price zones for electricity
-
-**Energy Economics** · 上线 2026-12-08（0 天前） · T2 · Jonas Egerer、Veronika Grimm、Lukas Maximilian Lang、Ulrike Pfefferer · 综合分 **49.6** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-标签：`price` `electricity`
-
-**为什么推荐**
-
-- 相关性 39/100（价格词 ×1题名 / ×0摘要；商品期货词 ×1题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 100/100（上线 0 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109752)
-
----
-
-## 3. Understanding Negative Risk-Return Trade-Offs
-
-**Management Science** · 上线 2026-12-07（1 天前） · T1 · Aoxiang Yang · 综合分 **45.8** · 弱相关
-
-标签：`pricing`
+标签：`yield` `yields`
 
 **摘要**
 
-The weak or negative relation between volatility and short-horizon equity and variance risk premia poses a major challenge to standard asset-pricing models, which predict a positive risk-return trade-off. Using U.S. data from 1990 to 2025, I show that this puzzle is concentrated in periods featuring large and persistent volatility spikes, or crisis episodes. To explain this pattern, I develop a structural equilibrium model featuring two types of volatility shocks: small, transitory shocks during normal times and large, persistent shocks during crises. These shocks interact with a fading-memory parameter learner, generating state-dependent variance forecast errors and risk premia. When calibrated to survey-based measures of volatility expectations, the model generates regime-dependent risk-premium predictability that closely matches the data. This paper was accepted by Lukas Schmid, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02917 .
+ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.
 
 **为什么推荐**
 
-- 相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 100/100（forecast、predict、volatility、structural）
+- 相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
+- 期刊权重 83/100（Journal of Finance）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.02917)
+[DOI / 原文](https://doi.org/10.1111/jofi.70109)
 
 ---
 
-## 4. Carbon risks in the shadow of interurban land policy: Evidence of spread-backwash and market zone effects in China's Yangtze River Economic Belt
+## 2. Mismatch by design? Imbalance penalty parameters in electricity markets
 
-**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Li Li、Yaoyu Zhang、Ying Zhang、Lanjiao Wen 等 5 人 · 综合分 **37.9** · 中等相关
+**Energy Economics** · 上线 2026-12-08（1 天前） · T2 · Ece Cigdem Karakoyun、Ayse Selin Kocaman、Kemal Guler · 综合分 **38.6** · 中等相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+标签：`electricity`
+
+**为什么推荐**
+
+- 相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109749) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.5384198)
+
+---
+
+## 3. Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times
+
+**Review of Financial Studies** · 上线 2026-12-08（1 天前） · T1 · Andrea Fabiani、Martha López Piñeros、José-Luis Peydró、Paul Soto · 综合分 **38.1** · 强相关
+
+**摘要**
+
+Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 83/100（Review of Financial Studies）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（identification）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1093/rfs/hhag107)
+
+---
+
+## 4. Approximating Choice Data by Discrete Choice Models
+
+**Management Science** · 上线 2026-12-08（1 天前） · T1 · Haoge Chang、Yusuke Narita、Kota Saito · 综合分 **36.2** · 强相关
+
+**摘要**
+
+Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a data set on DVD sales, we show that widely used random-coefficient models substantially restrict substitution patterns and may lead to suboptimal assortment decisions. We offer practical guidance for diagnosing and mitigating these problems. This paper was accepted by Aurelien Baillon, behavioral economics and decision analysis. Funding: K. Saito acknowledges the financial support of the National Science Foundation [Grant SES-1919263]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01286 .
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（prediction）
+- 有摘要，可快速判断
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2025.01286) ｜ [开放获取全文](https://arxiv.org/pdf/2205.01882)
+
+---
+
+## 5. Social Media, Music Consumption, and Cross-Platform Spillover Effects
+
+**Management Science** · 上线 2026-12-08（1 天前） · T1 · Mimansa Bairathi、Anja Lambrecht、Anita Rao · 综合分 **36.2** · 强相关
+
+**摘要**
+
+Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（identification）
+- 有摘要，可快速判断
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07720) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.4959753)
+
+---
+
+## 6. Domestic Climate Policy and Cross-Border Lending
+
+**Management Science** · 上线 2026-12-08（1 天前） · T1 · Emanuela Benincasa、Gazi Kabaş、Steven Ongena · 综合分 **35.8** · 强相关
+
+标签：`carbon`
+
+**摘要**
+
+We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .
+
+**为什么推荐**
+
+- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2025.03376) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.4075737)
+
+---
+
+## 7. Understanding carbon leakage
+
+**Journal of Environmental Economics and Management** · 上线 2026-12-08（1 天前） · T2 · Christoph Böhringer、Knut Einar Rosendahl · 综合分 **34.5** · 中等相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
@@ -73,126 +140,65 @@ The weak or negative relation between volatility and short-horizon equity and va
 **为什么推荐**
 
 - 相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109755)
-
----
-
-## 5. Capturing Firm Economic Events
-
-**Management Science** · 上线 2026-12-07（1 天前） · T1 · Khrystyna Bochkay、Roman Chychyla、Anthony Joffre、Jake Krupa · 综合分 **37.6** · 强相关
-
-标签：`future`
-
-**摘要**
-
-A prevalent challenge in the disclosure literature is disentangling firms’ disclosure choices from the changes in firm economics and governance that drive them. To better capture such changes, we propose a parsimonious and dynamic measure based on the frequency of event-driven 8-K items. We validate the measure by showing that it is associated with changes in future firm performance and market participants’ uncertainty about that performance. We further show that the measure is significantly associated with changes in firms’ mandatory and voluntary disclosures and is incremental to traditional measures of firm performance, complexity, operations, disclosure, and historical uncertainty. Finally, using two existing disclosure settings, we demonstrate that incorporating our measure attenuates established disclosure effects by 28%–43%, sharpening empirical identification of disclosure choices. Overall, our measure helps researchers separate disclosure choices from the firm changes that drive them. This paper was accepted by Eric So, accounting. Funding: Funding for publication was provided, in part, by Tulane’s Supporting Impactful Publications (SIP) Program. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06088 .
-
-**为什么推荐**
-
-- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（identification）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.06088)
-
----
-
-## 6. The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations
-
-**Management Science** · 上线 2026-12-07（1 天前） · T1 · Jacqueline N. Lane、Léonard Boussioux、Charles Ayoubi、Ying Hao Chen 等 8 人 · 综合分 **32.9** · 强相关
-
-**摘要**
-
-How do artificial intelligence (AI)-generated explanations affect human judgment in subjective organizational decisions? We study this question in early-stage innovation screening, where evaluators decide whether to accept or reject uncertain ideas. In a field experiment with 228 evaluators screening 48 real submissions, we compare human-only evaluation, black-box large language model (LLM) recommendations, and the same LLM recommendations paired with narrative explanations. Evaluating decisions against an independent expert benchmark, we find that black-box recommendations improve decision quality, whereas narrative explanations do not, despite inducing higher compliance. This divergence arises because narratives produce asymmetric compliance; evaluators disproportionately follow rejection recommendations, substantially increasing false negatives. Mechanism analyses show that narratives suppress productive overrides by substituting persuasive text for independent verification. More broadly, our findings reveal that LLM explanations do not necessarily improve decision making as effective human-AI collaboration requires designs that preserve rather than supplant independent human judgment. This paper was accepted by Anindya Ghose, information systems. Funding: This work was supported by the Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D3) Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07984 .
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07984)
-
----
-
-## 7. Score Maps: A Graphical Approach to Compare Scoring Rules in Probabilistic Binary Forecasting
-
-**Journal of Forecasting** · 上线 2026-12-07（1 天前） · T3 · Josselin Le Gal La Salle、Mathieu David、Philippe Lauret · 综合分 **31.8** · 弱相关
-
-标签：`yield`
-
-**摘要**
-
-ABSTRACT Evaluating probabilistic forecasts remains a complex task. While proper scoring rules are widely regarded as the standard tool to assess forecast quality, different proper scores can yield significantly different rankings of the same set of forecasts. In this paper, we introduce the score map, a novel graphical tool designed to visualize how a scoring rule evaluates forecasts across the full range of predicted probabilities and observed frequencies. This approach enables an intuitive understanding of well‐known key properties such as properness, reliability, and resolution. It also highlights other features such as the reliability–resolution trade‐off of each scoring rule, or the existence of steep regions where small forecast deviations lead to large changes in score. Our results highlight the importance of considering the context of use when interpreting scoring rules, beyond properness alone. Score maps provide a complementary tool for qualitatively exploring behavioral incentives and validating the properties of scoring rules alongside existing approaches to their selection.
-
-**为什么推荐**
-
-- 相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）
-- 期刊权重 25/100（Journal of Forecasting）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 50/100（forecast、forecasting）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1002/for.70241)
-
----
-
-## 8. Investment in power generation projects under multi-market uncertainty and policy impacts
-
-**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Shiqiang Lu、Shiwei Li、Qinliang Tan、Jinchao Li · 综合分 **28.9** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109761)
-
----
-
-## 9. On adaptation and systematic uncertainty in the stability of climate coalitions
-
-**Energy Economics** · 上线 2026-12-07（1 天前） · T2 · Bruno Nkuiya · 综合分 **28.9** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109751)
-
----
-
-## 10. Does flood insurance help neighborhoods recover from flooding?
-
-**Journal of Environmental Economics and Management** · 上线 2026-12-08（0 天前） · T2 · Sébastien Box-Couillard、Yilan Xu · 综合分 **26.7** · 强相关
-
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
 - 期刊权重 58/100（Journal of Environmental Economics and Management）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.jeem.2026.103457)
+
+---
+
+## 8. Robust estimation of willingness-to-pay for environmental policies
+
+**Energy Economics** · 上线 2026-12-09（0 天前） · 在线 2026-12-08 · T2 · Toker Doganoglu、Maximilian Osterhaus · 综合分 **30.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 75/100（Energy Economics）
 - 时效 100/100（上线 0 天前）
 - 方法匹配 0/100
 
-[DOI / 原文](https://doi.org/10.1016/j.jeem.2026.103455)
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109746)
+
+---
+
+## 9. Forecasting Japanese elections: A nonlinear machine-learning approach
+
+**International Journal of Forecasting** · 上线 2026-12-09（0 天前） · T2 · Sota Kato、Xuan Luo、Budrul Ahsan、Asahi Obata 等 5 人 · 综合分 **30.0** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 50/100（International Journal of Forecasting）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 50/100（forecasting、machine learning）
+
+[DOI / 原文](https://doi.org/10.1016/j.ijforecast.2026.08.005)
+
+---
+
+## 10. The livelihood impacts of Newcastle disease vaccine delivery: experimental evidence from Tanzania
+
+**American Journal of Agricultural Economics** · 上线 2026-12-09（0 天前） · 在线 2026-12-08 · T2 · Paul Jasper、Abraham Ngowi、Andrew Catley、Ida Brzezinska 等 10 人 · 综合分 **30.0** · 强相关
+
+**摘要**
+
+Abstract Poultry farming is widely regarded as a low‐cost, high‐reward opportunity for rural households in Africa. A major constraint in smallholder poultry production is Newcastle disease. We use a cluster randomized controlled trial to evaluate the impact of facilitating access to Newcastle disease vaccination for smallholders in Tanzania, based on a community‐vaccinator delivery strategy. Although levels of Newcastle disease vaccination declined during the trial, overall our intervention increased the uptake of Newcastle disease vaccines, which reduced chicken mortality, increased average flock size by 12%–16%, increased chicken consumption and income from chicken sales, and increased the average number of meals consumed per day. However, this did not translate into improvements in other nutrition outcomes or noticeable increases in overall household income. Chickens are also not used as a pathway to other business or economic activities. Instead, they are a flexible asset and are sold to meet predicted and unexpected cash needs. Overall, we find small impacts on poverty as measured using the Poverty Probability Index for Tanzania, though poultry production remains a small‐scale, low‐input backyard activity. We document two additional notable findings. First, the intervention invites some husbands to displace their spouses as the main reported chicken manager. Second, it was difficult to incentivize community‐vaccinators to continue delivering services. The adoption level in treatment villages drops from 63% in the first vaccination round to 40% after six rounds of vaccination.
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 50/100（American Journal of Agricultural Economics）
+- 时效 100/100（上线 0 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1002/ajae.70111)
 
 ---
 
@@ -200,22 +206,22 @@ ABSTRACT Evaluating probabilistic forecasts remains a complex task. While proper
 
 | 期刊 | 方向 | 窗口内新文 | 本期入选 |
 | --- | --- | --- | --- |
-| Energy Economics | 能源资源 | 93 | 4 |
-| International Journal of Forecasting | 计量预测 | 68 | 1 |
-| Food Policy | 农业商品 | 48 | 0 |
+| Energy Economics | 能源资源 | 95 | 2 |
+| International Journal of Forecasting | 计量预测 | 71 | 1 |
 | Journal of Econometrics | 计量预测 | 35 | 0 |
-| Journal of Environmental Economics and Management | 能源资源 | 31 | 1 |
-| Management Science | 金融经济 | 30 | 3 |
+| Journal of Environmental Economics and Management | 能源资源 | 32 | 1 |
+| Management Science | 金融经济 | 29 | 3 |
 | Journal of Financial Economics | 金融经济 | 22 | 0 |
+| Food Policy | 农业商品 | 20 | 0 |
 | Journal of Commodity Markets | 农业商品 | 16 | 0 |
+| Resource and Energy Economics | 能源资源 | 15 | 0 |
 | American Economic Review | 金融经济 | 14 | 0 |
-| Resource and Energy Economics | 能源资源 | 14 | 0 |
-| The Journal of Finance | 金融经济 | 8 | 0 |
-| Journal of Forecasting | 计量预测 | 8 | 1 |
+| The Journal of Finance | 金融经济 | 9 | 1 |
+| Journal of Forecasting | 计量预测 | 7 | 0 |
 | The Energy Journal | 能源资源 | 6 | 0 |
-| American Journal of Agricultural Economics | 农业商品 | 4 | 0 |
-| The Quarterly Journal of Economics | 金融经济 | 3 | 0 |
-| Review of Financial Studies | 金融经济 | 2 | 0 |
+| American Journal of Agricultural Economics | 农业商品 | 5 | 1 |
+| Review of Financial Studies | 金融经济 | 3 | 1 |
+| The Quarterly Journal of Economics | 金融经济 | 2 | 0 |
 | Econometrica | 金融经济 | 0 | 0 |
 
-数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-08 11:06:12。
+数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-09 11:48:34。
