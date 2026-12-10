@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 14:40:55",
+  "stats": {
+    "journals": 17,
+    "fetched": 380,
+    "candidates": 57,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 11,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 22,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 4,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 14,
+        "error": ""
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 1,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 25,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 97,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 6,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 32,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 4,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 20,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 35,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 71,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 6,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 2,
+      "cap_relaxed": false,
+      "relaxed": false,
+      "filled": true,
+      "relaxed_pool": 2
+    },
+    "abstract_coverage": 0.088,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1111%2Fjofi.70020%7C10.1111%2Fjofi.70057%7C10.1111%2Fjofi.v81.6%7C10.1111%2Fjofi.70056%7C10.1016%2Fj.jfineco.2026.104422%7C10.1016%2Fj.jfineco.2026.104413%7C10.1257%2Faer.116.12.i%7C10.1257%2Faer.2026notice%7C10.1287%2Fmnsc.2026.eb.v72n12%7C10.1287%2Fmnsc.2026.servawards.v72.n12%7C10.1016%2Fj.eneco.2026.109753%7C10.1016%2Fj.eneco.2026.109763%7C10.1016%2Fj.eneco.2026.109745%7C10.1016%2Fj.eneco.2026.109744%7C10.1177%2F01956574261506546%7C10.1016%2Fs0095-0696%2826%2900171-3%7C10.1016%2Fj.reseneeco.2026.101622%7C10.1016%2Fj.reseneeco.2026.101621%7C10.1002%2Fajae.70109%7C10.1002%2Fajae.v109.1%7C10.1016%2Fj.jcomm.2026.100603%7C10.1016%2Fj.jcomm.2026.100599%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103235%7C10.1016%2Fj.foodpol.2026.103234%7C10.1016%2Fs0304-4076%2826%2900183-1%7C10.1016%2Fj.jeconom.2026.106356%7C10.1016%2Fj.ijforecast.2026.11.006%7C10.1016%2Fj.ijforecast.2026.07.001%7C10.1016%2Fj.ijforecast.2026.06.001%7C10.1016%2Fj.ijforecast.2026.11.002%7C10.1002%2Ffor.v46.1&per-page=32&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109753",
+      "doi": "10.1016/j.eneco.2026.109753",
+      "title": "US–China tensions and oil prices",
+      "abstract": "",
+      "publication_date": "2026-12-10",
+      "created_date": "2026-12-10",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jamel Saadaoui"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109753",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 71.07,
+      "rank": 1,
+      "relevance_raw": 11.5,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "prices",
+        "oil price",
+        "oil"
+      ],
+      "reasons": [
+        "相关性 82/100（价格词 ×3题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [
+          "price",
+          "prices",
+          "oil price"
+        ],
+        "core_abstract": [],
+        "context_title": [
+          "oil"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1111/jofi.70108",
+      "doi": "10.1111/jofi.70108",
+      "title": "Carbon Offsets: Decarbonization or Transition‐Washing?",
+      "abstract": "ABSTRACT Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent with offsets being used to outsource transition efforts as well as with the strategic use of offsets for “transition‐washing” purposes.",
+      "publication_date": "2026-12-10",
+      "created_date": "2026-12-10",
+      "issue_date": "2026-12-10",
+      "journal": "Journal of Finance",
+      "journal_display": "The Journal of Finance",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "SEHOON KIM",
+        "TAO LI",
+        "YANBIN WU"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1111/jofi.70108",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 52.02,
+      "rank": 2,
+      "relevance_raw": 4.3,
+      "relevance_level": "medium",
+      "keywords": [
+        "carbon",
+        "emission",
+        "emissions"
+      ],
+      "reasons": [
+        "相关性 31/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 83/100（Journal of Finance）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "carbon"
+        ],
+        "context_abstract": [
+          "carbon",
+          "emission",
+          "emissions"
+        ],
+        "method": []
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.11.006",
+      "doi": "10.1016/j.ijforecast.2026.11.006",
+      "title": "Forecasting the covid surge in inflation",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Mark W. Watson"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.11.006",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 37.14,
+      "rank": 3,
+      "relevance_raw": 3.0,
+      "relevance_level": "strong",
+      "keywords": [
+        "inflation"
+      ],
+      "reasons": [
+        "相关性 21/100（价格词 ×1题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecasting）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "inflation"
+        ],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting"
+        ]
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1111/jofi.70103",
+      "doi": "10.1111/jofi.70103",
+      "title": "Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought",
+      "abstract": "ABSTRACT The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.",
+      "publication_date": "2026-12-09",
+      "created_date": "2026-12-10",
+      "issue_date": "2026-12-09",
+      "journal": "Journal of Finance",
+      "journal_display": "The Journal of Finance",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "RAGHURAM G. RAJAN",
+        "RODNEY RAMCHARAN"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1111/jofi.70103",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.67,
+      "rank": 4,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Journal of Finance）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1093/rfs/hhag104",
+      "doi": "10.1093/rfs/hhag104",
+      "title": "Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies",
+      "abstract": "Abstract Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incentives reduce the effectiveness of advice. (JEL C91, G41, G53)",
+      "publication_date": "2026-12-09",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-09",
+      "journal": "Review of Financial Studies",
+      "journal_display": "Review of Financial Studies",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Antoinette Schoar",
+        "Yang Sun"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1093/rfs/hhag104",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.6,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Review of Financial Studies）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109763",
+      "doi": "10.1016/j.eneco.2026.109763",
+      "title": "Effect of new energy city pilot on energy resilience: Evidence from PSM-DID, double machine learning and spatial econometric model",
+      "abstract": "",
+      "publication_date": "2026-12-09",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Kunlu Zhou",
+        "Jiuping Xu"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109763",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 31.43,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（machine learning）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "machine learning"
+        ]
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.06.001",
+      "doi": "10.1016/j.ijforecast.2026.06.001",
+      "title": "Mindful organizing as a determinant of collective forecasting performance",
+      "abstract": "",
+      "publication_date": "2026-12-09",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Efrain Rosemberg",
+        "Matthias Seifert",
+        "Yucheng Su"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0169207026000567/pdf",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.06.001",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 27.18,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecasting）",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting"
+        ]
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0095069626001658",
+      "doi": "",
+      "title": "Modeling seasonal recreation demand with large choice sets: Importance sampling in the repeated nested logit framework",
+      "abstract": "",
+      "publication_date": "2027-02-01",
+      "created_date": "2026-12-10",
+      "issue_date": "",
+      "journal": "Journal of Environmental Economics and Management",
+      "journal_display": "Journal of Environmental Economics and Management",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Oliver Becker",
+        "Tobias Börger",
+        "Petr Mariel",
+        "Jürgen Meyerhoff"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0095069626001658",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 26.67,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Environmental Economics and Management）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.07.001",
+      "doi": "10.1016/j.ijforecast.2026.07.001",
+      "title": "A three-level hierarchy for O2O demand forecasting",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-09",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jian Luo",
+        "Han Yang",
+        "Tao Hong",
+        "JiaFu Tang"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.07.001",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 26.43,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecasting）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting"
+        ]
+      },
+      "pushed_date": "2026-12-10"
+    },
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.11.002",
+      "doi": "10.1016/j.ijforecast.2026.11.002",
+      "title": "Oscillating lag specification: Estimation, model selection, and forecast performance",
+      "abstract": "",
+      "publication_date": "2026-12-07",
+      "created_date": "2026-12-07",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jonathan Dark",
+        "David Harris"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0169207026001366/pdf",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.11.002",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 25.04,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 79/100（上线 3 天前）",
+        "方法匹配 25/100（forecast）",
+        "有开放获取全文"
+      ],
+      "days_old": 3,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-10"
+    }
+  ]
+}

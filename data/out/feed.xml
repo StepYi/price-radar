@@ -6,7 +6,79 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:40:55 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[US–China tensions and oil prices]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109753</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109753</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 71.1 ｜ 上线 2026-12-10（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Carbon Offsets: Decarbonization or Transition‐Washing?]]></title>
+      <link>https://doi.org/10.1111/jofi.70108</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70108</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 52.0 ｜ 上线 2026-12-10（0 天前）</p><p>ABSTRACT Using rich hand‐collected data, we examine how firms use carbon offset credits issued by third‐party developers to claim emission reductions. Guided by a conceptual framework, we show that following an exogenous ESG rating downgrade, firms facing greater internal abatement costs, including those with lower emissions, retire more carbon offsets rather than decarbonize in‐house. Firms that lack climate‐related governance mechanisms or face limited external scrutiny of climate claims strategically retire larger quantities of low‐quality, inexpensive offsets. Our findings are consistent with offsets being used to outsource transition efforts as well as with the strategic use of offsets for “transition‐washing” purposes.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought]]></title>
+      <link>https://doi.org/10.1111/jofi.70103</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70103</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 36.7 ｜ 上线 2026-12-10（0 天前） · 在线 2026-12-09</p><p>ABSTRACT The local availability of credit shaped whether, and how, farmers adapted to the long 1950s drought in the United States. Investment in irrigation increased substantially more in drought‐exposed areas with greater access to bank finance. Overall, these areas suffered significantly less population decline, both in the short term and long term. The results suggest that enhancing local access to finance can help communities adapt to large adverse climatic shocks, mitigating outmigration.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Modeling seasonal recreation demand with large choice sets: Importance sampling in the repeated nested logit framework]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001658</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001658</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-10（0 天前） · 在线 2027-02-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting the covid surge in inflation]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.006</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.006</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-09（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies]]></title>
+      <link>https://doi.org/10.1093/rfs/hhag104</link>
+      <guid isPermaLink="false">crossref:10.1093/rfs/hhag104</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Review of Financial Studies]]></category>
+      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 35.6 ｜ 上线 2026-12-09（1 天前）</p><p>Abstract Using a randomized controlled trial, we examine the demand side of financial advice: how do retail investors assess and update beliefs if the advice either aligns with or contradicts their priors. We compare advice narratives emphasizing passive versus active strategies. Participants rate advice higher that aligns with their priors, but update beliefs toward the advice they received. Responses are heterogeneous: Financially literate subjects react positively to passive strategies and reject active strategies. Less literate subjects respond symmetrically to both. Subjects with higher self-assessed literacy are harder to convince of opposing advice. Finally, misaligned advisor incentives reduce the effectiveness of advice. (JEL C91, G41, G53)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Effect of new energy city pilot on energy resilience: Evidence from PSM-DID, double machine learning and spatial econometric model]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109763</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109763</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 31.4 ｜ 上线 2026-12-09（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Mindful organizing as a determinant of collective forecasting performance]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.06.001</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.06.001</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 27.2 ｜ 上线 2026-12-09（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0169207026000567/pdf">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A three-level hierarchy for O2O demand forecasting]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.07.001</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.07.001</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.4 ｜ 上线 2026-12-09（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Eliciting Expectations]]></title>
       <link>https://doi.org/10.1111/jofi.70109</link>
@@ -102,6 +174,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Environmental Economics and Management]]></category>
       <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-08（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Oscillating lag specification: Estimation, model selection, and forecast performance]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.002</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.002</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-12-07（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0169207026001366/pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[A transfer-entropy-based deep multi-feature model for crude oil price forecasting]]></title>
@@ -1488,62 +1568,6 @@
       <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 34.3 ｜ 上线 2026-11-19（1 天前） · 在线 2026-01-01</p><p>Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups]]></title>
-      <link>https://doi.org/10.3982/ecta19299</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta19299</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 67.5 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to multidimensional productivity and then develop an identification strategy based on a control variable approach and first‐order conditions. I use this method to estimate output elasticities and markups in manufacturing industries in the US and four developing countries. I find that neglecting labor‐augmenting productivity underestimates capital elasticity, overestimates variable input elasticity, and overestimates markups in all countries.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Two‐Sided Markets Shaped by Platform‐Guided Search]]></title>
-      <link>https://doi.org/10.3982/ecta22288</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta22288</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 49.3 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>This paper investigates concerns that vertically integrated platforms like Amazon steer demand toward their own offers via algorithmic prominence, potentially harming consumers. On Amazon, for each product, the Buybox prominence algorithm selects one seller to feature, influencing which offers consumers consider. Using novel Amazon sales and Buybox (prominence) data, we estimate a structural model capturing the effects of such algorithmic prominence on consumer choices, seller pricing, and entry. We find that the platform can indeed steer demand as 95% of consumers consider only the Buybox offer. The Buybox is highly price‐elastic (−21), but skews toward Amazon&#x27;s own offers, which are featured as frequently as observably similar offers priced 5% cheaper. Still, as consumers prefer these offers, this skew does not amount to self‐preferencing in the sense of harming consumers: consumer surplus is roughly maximized at the estimated Amazon Buybox advantage, which balances higher prices against showing consumers their preferred offers.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Intermediate Input Substitutability]]></title>
-      <link>https://doi.org/10.3982/ecta21141</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta21141</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 48.5 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India&#x27;s trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation]]></title>
-      <link>https://doi.org/10.3982/ecta24013</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta24013</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[From Predictive Algorithms to the Automatic Generation of Anomalies]]></title>
-      <link>https://doi.org/10.3982/ecta22958</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta22958</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 45.3 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers&#x27; intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Extreme Value Theory With Heterogeneous Agents]]></title>
-      <link>https://doi.org/10.3982/ecta22276</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta22276</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 41.0 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>Extreme value processes feature in any economic model in which agents receive a number of draws from some distribution of values and we examine the behavior of the maximum value in the limit as the number of draws becomes large. This paper asks: Do the average outcomes of such processes change when different agents receive a different number of draws? To answer this, we allow the number of draws an agent receives from the underlying distribution of values (e.g., productivities, ideas, or utility shocks) to be given by a search technology , which reflects heterogeneity in the expected number of draws across different types of agents. We derive a new class of extreme value distributions that generalizes the three standard distributions (Fréchet, Gumbel, Weibull) by incorporating heterogeneity across agents. We generalize a result from Gabaix, Laibson, Li, Li, Resnick, and de Vries (2016) regarding extreme value outcomes and consider applications to aggregate productivity, markups, and social networks.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Optimal Formula Instruments]]></title>
-      <link>https://doi.org/10.3982/ecta24250</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta24250</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 41.0 ｜ 上线 2026-11-19（0 天前） · 在线 2026-01-01</p><p>When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Inferring behind-the-meter demand components from net load via inverse optimization]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109695</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109695</guid>
@@ -1566,30 +1590,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 36.8 ｜ 上线 2026-11-18（2 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Pass-through of international fossil fuel prices to electricity prices]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109690</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109690</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 78.9 ｜ 上线 2026-11-18（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Oil Price Collapses, Bank Distress, and Firm Borrowing in Resource-Dependent Economies]]></title>
-      <link>https://doi.org/10.1016/j.jcomm.2026.100598</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jcomm.2026.100598</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Commodity Markets]]></category>
-      <description><![CDATA[<p><strong>Journal of Commodity Markets</strong> ｜ 综合分 59.3 ｜ 上线 2026-11-18（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Valuing sequential e-fuel investments under market uncertainty and permitting delays: A compound real options approach]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109693</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109693</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-11-18（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Corporate Contributions to Ballot Measure Campaigns: Real Effects and Valuation]]></title>
