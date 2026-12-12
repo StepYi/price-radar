@@ -6,7 +6,47 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:30:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:57:29 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Demand in the Option Market and the Pricing Kernel]]></title>
+      <link>https://doi.org/10.1111/jofi.70101</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70101</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 68.5 ｜ 上线 2026-12-12（0 天前）</p><p>ABSTRACT We show that net demand in the S&amp;P 500 option market is fundamental to explain empirical puzzles related to the pricing kernel and its shape. When public investors (nonmarket makers) are exposed to variance risk by net‐selling options, the pricing kernel is U‐shaped, expected option returns are low, and the variance risk premium is high. Conversely, when public investors are protected against variance risk by net‐buying options, the pricing kernel is decreasing in market returns, expected option returns are high, and the variance risk premium is low. Our findings support equilibrium models with heterogeneous agents in which options are nonredundant.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Semiparametrically efficient estimation of spatial autoregressive models]]></title>
+      <link>https://doi.org/10.1016/j.jeconom.2026.106366</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106366</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-12（0 天前） · 期号 2027-02</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Scars of famine: early-life food deprivation, factor allocation, and household welfare in rural China]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001971</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001971</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 22.5 ｜ 上线 2026-12-12（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Are agrifood policy processes Empowering Women? framework, measurement, and empirical evidence from India and Nigeria]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226002022</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226002022</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-12（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Ordering-invariant multivariate stochastic volatility with applications to TVP-VARs]]></title>
+      <link>https://doi.org/10.1016/j.jeconom.2026.106367</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106367</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 33.1 ｜ 上线 2026-12-11（1 天前） · 期号 2027-02</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Household Responses to Phantom Riches]]></title>
       <link>https://doi.org/10.1093/rfs/hhag110</link>
@@ -456,6 +496,14 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-05（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
+      <title><![CDATA[2026 Management Science Service Awards]]></title>
+      <link>https://doi.org/10.1287/mnsc.2026.servawards.v72.n12</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2026.servawards.v72.n12</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 20.4 ｜ 上线 2026-12-04（8 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
       <title><![CDATA[A real-time framework for forecasting metal prices]]></title>
       <link>https://doi.org/10.1016/j.ijforecast.2026.11.004</link>
       <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.004</guid>
@@ -470,6 +518,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Finance]]></category>
       <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 38.5 ｜ 上线 2026-12-04（1 天前）</p><p>ABSTRACT We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[How does digital transformation empower the green transition of listed healthcare companies? A persistent green innovation perspective]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109745</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109745</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 20.4 ｜ 上线 2026-12-03（9 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Capturing intransitive dominance in tennis forecasting: A graph neural network approach]]></title>
@@ -590,6 +646,30 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[AMERICAN FINANCE ASSOCIATION]]></title>
+      <link>https://doi.org/10.1111/jofi.70057</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70057</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 20.6 ｜ 上线 2026-12-01（11 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.70057">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[FinTech lending to borrowers with no credit history]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104413</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104413</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 20.6 ｜ 上线 2026-12-01（11 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0304405X26001844/pdf">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[ISSUE INFORMATION]]></title>
+      <link>https://doi.org/10.1111/jofi.70056</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70056</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 20.6 ｜ 上线 2026-12-01（11 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.70056">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[MetaARIMA: Configuration-level transfer learning for ARIMA models]]></title>
@@ -1496,14 +1576,6 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-21（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Power system decarbonisation and unequal labour reallocation across regions and demographics in China]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109717</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109717</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-11-21（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[CHILE]]></title>
       <link>https://doi.org/10.1093/rfs/hhag100</link>
       <guid isPermaLink="false">crossref:10.1093/rfs/hhag100</guid>
@@ -1520,30 +1592,6 @@
       <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 27.0 ｜ 上线 2026-11-20（2 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Where Does the Marginal Methane Molecule Come From? Implications of LNG Exports for US Natural Gas Supply and Methane Emissions]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103444</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103444</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 61.3 ｜ 上线 2026-11-20（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Adaptation to climate-induced macrofinancial risks: Top-down and bottom-up solutions]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109713</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109713</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-20（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Decarbonization with heterogeneous knowledge creation and technology tipping]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109707</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109707</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-20（1 天前） · 在线 2026-11-19</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[A tripartite stochastic evolutionary game of government, large-scale clean energy bases, and flexibility resources under a novel cost compensation mechanism]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109721</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109721</guid>
@@ -1552,60 +1600,12 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 26.8 ｜ 上线 2026-11-19（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Informal Redistribution Through Work]]></title>
-      <link>https://doi.org/10.3982/ecta22079</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta22079</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 33.9 ｜ 上线 2026-11-19（2 天前） · 在线 2026-01-01</p><p>We investigate work as informal redistribution, leveraging field experiments and firm‐level survey data from Kampala, Uganda. Employers and workers consistently choose redistribution through work over cash transfers, revealing a willingness to pay for work. By randomizing work tasks—some designed to have zero marginal product—we find that production value does not explain these choices: employers pay for zero‐value work. These patterns are also inconsistent with other relational benefits, such as social image concerns or networking. Instead, motivations are normative. Experimental evidence reveals an internalized norm for redistribution through work rooted in incentive arguments on the demand side—as employers stop requiring work only when workers have verifiable emergencies—and in reciprocity and dignity from earning on the supply side. The norm shapes both the organization and measurement of production: failing to account for redistribution through work makes firms appear significantly larger and less productive than they are.</p><p><a href="https://www.econometricsociety.org/publications/econometrica/2026/11/01/Informal-Redistribution-Through-Work/supp/ecta70090-sup-0001-onlineappendix.pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Time-series efficient factors]]></title>
-      <link>https://doi.org/10.1016/j.jfineco.2026.104395</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104395</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Financial Economics]]></category>
-      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.3 ｜ 上线 2026-11-19（2 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.3555473">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Backmatter of Econometrica Vol. 94 Iss. 6]]></title>
-      <link>https://doi.org/10.3982/ecta946bm</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta946bm</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 28.2 ｜ 上线 2026-11-19（2 天前） · 在线 2026-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Frontmatter of Econometrica 94 Iss. 6]]></title>
-      <link>https://doi.org/10.3982/ecta946fm</link>
-      <guid isPermaLink="false">crossref:10.3982/ecta946fm</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Econometrica]]></category>
-      <description><![CDATA[<p><strong>Econometrica</strong> ｜ 综合分 28.2 ｜ 上线 2026-11-19（2 天前） · 在线 2026-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Inferring behind-the-meter demand components from net load via inverse optimization]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109695</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109695</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 55.0 ｜ 上线 2026-11-18（7 天前） · 在线 2027-01-01</p><p>Understanding and forecasting electricity demand responses to price signals is essential to support the operational decisions of system operators, retailers, and regulators. Traditional time series and machine learning approaches have performed well under stable consumption patterns. However, the rise of active consumers with flexible assets, such as solar-plus-storage systems and electric vehicles, introduces new complexities. These consumers exhibit behind-the-meter behavior that is generally unobservable to system operators and retailers, who can typically only measure net demand at the boundary meters which are located at the connection points to the grid. Net demand reflects the aggregate of baseload consumption, flexible load shifting, and self-generation, all of which may respond nonlinearly to market prices. As these unobservable components grow, existing forecasting models may fail to capture the true dynamics of consumer behavior. This work develops and implements a data-driven inverse optimization framework to reveal behind-the-meter consumption patterns using only net demand data. By analyzing net demand as revealed at the grid connection point, we estimate parameters for a latent optimization model, enabling predictions that infer the unobservable components. This enables more accurate point and probabilistic forecasting of electricity demand under varying price signals. Thus, it provides actionable insights for system operators to improve local congestion management and flexibility extraction, as well as for retailers and aggregators, who could thereby optimize operations and tariffs to leverage consumer flexibility. We validate the methodology using real-world data, demonstrating improved forecasting accuracy over leading machine learning and time-series benchmarks.</p><p><a href="https://doi.org/10.2139/ssrn.5380111">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Corporate Contributions to Ballot Measure Campaigns: Real Effects and Valuation]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.06801</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.06801</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.5 ｜ 上线 2026-11-17（4 天前）</p><p>We analyze novel data on corporate contributions to ballot initiatives at the U.S. state level. Firms make large contributions to ballot measure campaigns in favor of or against specific initiatives. They contribute significantly more to business initiatives compared with ideological initiatives. Corporate campaign spending is systematically associated with the likelihood that a ballot measure passes. Contributing firms experience changes in sales growth following the passage of important ballot measures. Following successful (failed) initiatives, all firms in affected industries exhibit significantly more positive (negative) cumulative abnormal returns around the election, but contributing firms do more so than peers. This paper was accepted by Bo Becker, finance. Funding: R. Fahlenbrach gratefully acknowledges financial support from the Swiss Finance Institute. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06801 .</p><p><a href="https://doi.org/10.2139/ssrn.3801024">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Opinion Trumps Fact: Entry and Competition in Online Political News]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01487</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01487</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.5 ｜ 上线 2026-11-17（4 天前）</p><p>This paper examines how new entrants influenced content strategies in the U.S. online political news business from 2014 to 2021. Using a novel measure of article opinionation that captures the extent to which an article displays editorializing and persuasive language, we provide correlational evidence that new entrants produce articles that are more opinionated than those of incumbents, even when reporting on the same event. We then show that there is an economic rationale for this content strategy: opinionated articles receive more engagement on Twitter, and this engagement translates to increased webpage visits, crucial for advertising revenue. Consistent with these incentives, we provide evidence that news providers increase the average opinion level in their articles in response to competition and advertiser pressure. These shifts are accompanied by a possibly unintended consequence: opinionated content is associated with greater anger and hate speech in social media engagement. This paper was accepted by Alfonso Gambardella, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01487 .</p><p><a href="https://doi.org/10.2139/ssrn.5121585">开放获取全文</a></p>]]></description>
     </item>
   </channel>
 </rss>
