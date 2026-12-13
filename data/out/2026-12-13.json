@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 13:41:11",
+  "stats": {
+    "journals": 17,
+    "fetched": 378,
+    "candidates": 43,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 12,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 12,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 7,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 14,
+        "error": ""
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 19,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 100,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 36,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 17,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 4,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 17,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 22,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 37,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 71,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 6,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 2,
+      "cap_relaxed": false,
+      "relaxed": false,
+      "filled": true,
+      "relaxed_pool": 2
+    },
+    "abstract_coverage": 0.047,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1111%2Fjofi.70020%7C10.1111%2Fjofi.v81.6%7C10.1016%2Fj.jfineco.2026.104422%7C10.1257%2Faer.116.12.i%7C10.1257%2Faer.2026notice%7C10.1287%2Fmnsc.2026.eb.v72n12%7C10.1016%2Fj.eneco.2026.109758%7C10.1016%2Fj.eneco.2026.109759%7C10.1016%2Fj.eneco.2026.109760%7C10.1016%2Fj.eneco.2026.109744%7C10.1016%2Fj.jeem.2026.103459%7C10.1016%2Fj.jeem.2026.103460%7C10.1016%2Fs0095-0696%2826%2900171-3%7C10.1016%2Fj.reseneeco.2026.101622%7C10.1002%2Fajae.v109.1%7C10.1016%2Fj.jcomm.2026.100607%7C10.1016%2Fj.jcomm.2026.100603%7C10.1016%2Fj.jcomm.2026.100599%7C10.1016%2Fj.foodpol.2026.103246%7C10.1016%2Fj.foodpol.2026.103230%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103234%7C10.1016%2Fj.foodpol.2026.103235%7C10.1016%2Fs0304-4076%2826%2900183-1%7C10.1016%2Fj.jeconom.2026.106356%7C10.1002%2Ffor.v46.1&per-page=26&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109760",
+      "doi": "10.1016/j.eneco.2026.109760",
+      "title": "Do carbon price forecasts improve compliance procurement? Evidence from European Union Allowances",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Muzi Chen",
+        "Difang Huang",
+        "Shouyang Wang",
+        "Xinghan Xia"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2607.23426",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109760",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 71.46,
+      "rank": 1,
+      "relevance_raw": 11.0,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "carbon price",
+        "carbon",
+        "allowance"
+      ],
+      "reasons": [
+        "相关性 79/100（价格词 ×2题名 / ×0摘要；商品期货词 ×2题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecast）",
+        "有开放获取全文"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "price",
+          "carbon price"
+        ],
+        "core_abstract": [],
+        "context_title": [
+          "carbon",
+          "allowance"
+        ],
+        "context_abstract": [],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1016/j.jeem.2026.103459",
+      "doi": "10.1016/j.jeem.2026.103459",
+      "title": "Higher fuel prices and walking behavior: Evidence from Germany",
+      "abstract": "",
+      "publication_date": "2026-12-12",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Journal of Environmental Economics and Management",
+      "journal_display": "Journal of Environmental Economics and Management",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Boyi Yuan"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jeem.2026.103459",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 47.02,
+      "rank": 2,
+      "relevance_raw": 6.0,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "prices"
+      ],
+      "reasons": [
+        "相关性 43/100（价格词 ×2题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Environmental Economics and Management）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "price",
+          "prices"
+        ],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1016/j.jeem.2026.103460",
+      "doi": "10.1016/j.jeem.2026.103460",
+      "title": "Carbon taxes vs. Carbon sinks: Optimal forest regulation in general equilibrium",
+      "abstract": "",
+      "publication_date": "2026-12-12",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Journal of Environmental Economics and Management",
+      "journal_display": "Journal of Environmental Economics and Management",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Eljas Aalto"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jeem.2026.103460",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 39.52,
+      "rank": 3,
+      "relevance_raw": 2.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "carbon"
+      ],
+      "reasons": [
+        "相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 58/100（Journal of Environmental Economics and Management）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（equilibrium、general equilibrium）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "carbon"
+        ],
+        "context_abstract": [],
+        "method": [
+          "equilibrium",
+          "general equilibrium"
+        ]
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1093/qje/qjag064",
+      "doi": "10.1093/qje/qjag064",
+      "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+      "abstract": "Abstract We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.",
+      "publication_date": "2026-12-12",
+      "created_date": "2026-12-10",
+      "issue_date": "2026-12-12",
+      "journal": "Quarterly Journal of Economics",
+      "journal_display": "The Quarterly Journal of Economics",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Luis Bosshart",
+        "Matthias Weigand"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1093/qje/qjag064",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 32.79,
+      "rank": 4,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（Quarterly Journal of Economics）",
+        "时效 79/100（上线 3 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 3,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1016/j.jcomm.2026.100607",
+      "doi": "10.1016/j.jcomm.2026.100607",
+      "title": "Equilibrium matters for market power: A case study in French gas stations",
+      "abstract": "",
+      "publication_date": "2026-12-12",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Journal of Commodity Markets",
+      "journal_display": "Journal of Commodity Markets",
+      "group": "农业商品",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Sofia P. Baker"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jcomm.2026.100607",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 31.43,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Journal of Commodity Markets）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（equilibrium）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "equilibrium"
+        ]
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109759",
+      "doi": "10.1016/j.eneco.2026.109759",
+      "title": "Decision-making in a new energy vehicle power-battery closed-loop supply chain under channel power and information misestimation",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Hao He",
+        "Chunjia Han",
+        "Mu Yang",
+        "Feng Wang",
+        "Wen-Long Shang"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109759",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 28.93,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109758",
+      "doi": "10.1016/j.eneco.2026.109758",
+      "title": "Energy market resilience to uncertainty shocks: An absorption and recovery perspective",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-12",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jingjie Wang",
+        "Shoukun Jiao",
+        "Jinting Yang",
+        "Wuyi Ye"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109758",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 28.93,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226001806",
+      "doi": "",
+      "title": "Benchmarking food environment policy implementation and priority actions in Ireland: A Healthy Food Environment Policy Index (Food-EPI) study 2019–2020",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-13",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Clarissa L. Leydon",
+        "Stefanie Vandevijvere",
+        "Janas M. Harrington",
+        "on behalf of the PEN Consortium"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226001806",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S030691922600196X",
+      "doi": "",
+      "title": "Logistics and product quality in perishable food trade",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-13",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Atle Oglend",
+        "Frank Asche",
+        "Hans-Martin Straume"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S030691922600196X",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226001788",
+      "doi": "",
+      "title": "Natural disasters and U.S. food supply chains",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-13",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Chengwei Fan",
+        "Jeffrey Hadachek"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226001788",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-13"
+    }
+  ]
+}
