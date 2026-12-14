@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14 14:38:43",
+  "stats": {
+    "journals": 17,
+    "fetched": 379,
+    "candidates": 37,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 12,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 12,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 6,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 14,
+        "error": ""
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 19,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 100,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 36,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 17,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 4,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 17,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 24,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 38,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 69,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 7,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 1,
+      "cap_relaxed": false,
+      "relaxed": true,
+      "filled": true,
+      "relaxed_pool": 2
+    },
+    "abstract_coverage": 0.054,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1111%2Fjofi.v81.6%7C10.1111%2Fjofi.70020%7C10.1016%2Fj.jfineco.2026.104422%7C10.1257%2Faer.116.12.i%7C10.1257%2Faer.2026notice%7C10.1287%2Fmnsc.2026.eb.v72n12%7C10.1016%2Fj.eneco.2026.109764%7C10.1016%2Fj.eneco.2026.109744%7C10.1016%2Fs0095-0696%2826%2900171-3%7C10.1016%2Fj.reseneeco.2026.101622%7C10.1002%2Fajae.v109.1%7C10.1016%2Fj.jcomm.2026.100603%7C10.1016%2Fj.jcomm.2026.100599%7C10.1016%2Fj.foodpol.2026.103248%7C10.1016%2Fj.foodpol.2026.103249%7C10.1016%2Fj.foodpol.2026.103246%7C10.1016%2Fj.foodpol.2026.103230%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103235%7C10.1016%2Fj.foodpol.2026.103234%7C10.1016%2Fj.jeconom.2026.106358%7C10.1016%2Fs0304-4076%2826%2900183-1%7C10.1016%2Fj.jeconom.2026.106356%7C10.1002%2Ffor.v46.1&per-page=24&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1002/for.70244",
+      "doi": "10.1002/for.70244",
+      "title": "Forecasting Bitcoin Futures Prices Under Multiple Uncertainties Using a Hybrid Deep Learning Model",
+      "abstract": "ABSTRACT This study proposes a hybrid deep learning model that combines the polar lights optimizer (PLO) algorithm with a Transformer‐GRU neural network for forecasting Bitcoin futures prices under multiple uncertainties. Based on CME Bitcoin futures data and multidimensional uncertainty indicators, we systematically assess the forecasting performance of the proposed model against traditional time‐series methods and alternative machine learning and deep learning architectures. Under the baseline chronological train–test setting, the PLO‐Transformer‐GRU model achieves an of 0.9896 and a MAPE of 2.6511%, together with lower forecast errors than the considered benchmark models. These results should be interpreted in the context of one‐step‐ahead forecasts of Bitcoin futures price levels, which exhibit substantial temporal persistence, and therefore do not imply near‐perfect predictability of Bitcoin returns or price innovations. Additional persistence‐based benchmarks, Diebold–Mariano tests, alternative train–test partitions, walk‐forward validation, and high‐volatility analyses further support the relative out‐of‐sample forecasting performance of the proposed framework under the adopted modelling and validation settings. Through the combination of self‐attention and recurrent structures, the model captures both longer term dependencies and short‐term price dynamics, whereas PLO contributes to hyperparameter optimization. SHAP analysis identifies GVZ, NSI, and T10Y3M among the most influential predictive features, suggesting economically meaningful associations between Bitcoin futures prices and cross‐market volatility, sentiment, and macrofinancial conditions. Overall, the findings provide evidence that the proposed framework can serve as a useful forecasting and risk‐monitoring tool for Bitcoin futures markets, whereas its predictive performance remains conditional on the modelling assumptions, sample period, and validation design considered in this study.",
+      "publication_date": "2026-12-13",
+      "created_date": "2026-12-14",
+      "issue_date": "2026-12-13",
+      "journal": "Journal of Forecasting",
+      "journal_display": "Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Hongjun Zeng",
+        "Mohammad Zoynul Abedin",
+        "Petr Hajek",
+        "Ran Wu"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1002/for.70244",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 85.0,
+      "rank": 1,
+      "relevance_raw": 16.0,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "prices",
+        "price level",
+        "price levels",
+        "futures",
+        "future",
+        "forward"
+      ],
+      "reasons": [
+        "相关性 100/100（价格词 ×2题名 / ×4摘要；商品期货词 ×2题名）",
+        "期刊权重 25/100（Journal of Forecasting）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 100/100（forecast、forecasting、predictive、volatility）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [
+          "price",
+          "prices"
+        ],
+        "core_abstract": [
+          "price",
+          "prices",
+          "price level",
+          "price levels"
+        ],
+        "context_title": [
+          "futures",
+          "future"
+        ],
+        "context_abstract": [
+          "futures",
+          "future",
+          "forward"
+        ],
+        "method": [
+          "forecast",
+          "forecasting",
+          "predictive",
+          "volatility",
+          "machine learning",
+          "neural network"
+        ]
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "crossref:10.1016/j.foodpol.2026.103249",
+      "doi": "10.1016/j.foodpol.2026.103249",
+      "title": "Can improved South-South trade connectivity mitigate the agricultural impacts of economic sanctions? A multi-regional computable general equilibrium scenario analysis of Iran as a sanction-prone developing economy",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-13",
+      "issue_date": "2027-01-01",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Seyed Mohammad Fahimifard",
+        "Mahdi Roshan"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.foodpol.2026.103249",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 50.71,
+      "rank": 2,
+      "relevance_raw": 7.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "agricultural",
+        "sanction",
+        "sanctions"
+      ],
+      "reasons": [
+        "相关性 54/100（价格词 ×0题名 / ×0摘要；商品期货词 ×3题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（equilibrium、general equilibrium）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "agricultural",
+          "sanction",
+          "sanctions"
+        ],
+        "context_abstract": [],
+        "method": [
+          "equilibrium",
+          "general equilibrium"
+        ]
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109764",
+      "doi": "10.1016/j.eneco.2026.109764",
+      "title": "Counterfactual attribution of inter-provincial carbon inequality in China: a Shapley value decomposition",
+      "abstract": "",
+      "publication_date": "2026-12-13",
+      "created_date": "2026-12-13",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Fengtao Guang",
+        "Jiaming Xu",
+        "Xizi Lan"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109764",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 42.86,
+      "rank": 3,
+      "relevance_raw": 2.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "carbon"
+      ],
+      "reasons": [
+        "相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（decomposition、counterfactual）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "carbon"
+        ],
+        "context_abstract": [],
+        "method": [
+          "decomposition",
+          "counterfactual"
+        ]
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "crossref:10.1016/j.jeconom.2026.106358",
+      "doi": "10.1016/j.jeconom.2026.106358",
+      "title": "Forecasted treatment effects with short panels",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-14",
+      "issue_date": "2027-02-01",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Irene Botosaru",
+        "Raffaella Giacomini",
+        "Martin Weidner"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jeconom.2026.106358",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 4,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（panel）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "panel"
+        ]
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "crossref:10.1016/j.foodpol.2026.103248",
+      "doi": "10.1016/j.foodpol.2026.103248",
+      "title": "Can private credentials compensate for limited regulatory oversight? Consumer valuation of food safety signals in the U.S. home kitchen market",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-14",
+      "issue_date": "2027-01-01",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Suraj Gurung",
+        "Lijun Angelia Chen",
+        "Alexandre Magnier",
+        "Zhifeng Gao"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.foodpol.2026.103248",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226002010",
+      "doi": "",
+      "title": "The erosion of rules-based farm income support in the United States",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-14",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Morgan Ritz",
+        "K. Aleks Schaefer"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226002010",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226001818",
+      "doi": "",
+      "title": "The intensive margin of food access and its association with health outcomes: evidence of heterogeneous effects across U.S. Communities",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-14",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Qingwei Qiao",
+        "Syed Badruddoza",
+        "Modhurima Dey Amin",
+        "Jill J. McCluskey",
+        "Wilson Sinclair"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226001818",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226001958",
+      "doi": "",
+      "title": "Universal free school meals and household food spending: heterogeneous effects across two policy episodes",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-14",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "I-Hung Kuan",
+        "Yizao Liu",
+        "Yuxiang Zhang"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226001958",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226001946",
+      "doi": "",
+      "title": "Who pays for heritage? Examining form-function tensions in Singapore’s hawker centre policies",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-14",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Jenny Dorsey"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226001946",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0306919226002009",
+      "doi": "",
+      "title": "“Resilience under pressure”: China-US trade frictions and China’s coastal shrimp industry",
+      "abstract": "",
+      "publication_date": "2026-12-01",
+      "created_date": "2026-12-14",
+      "issue_date": "",
+      "journal": "Food Policy",
+      "journal_display": "Food Policy",
+      "group": "农业商品",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Yao Zhang",
+        "Yixiao Wang",
+        "Sufyan Ullah Khan"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0306919226002009",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 20.0,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Food Policy）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-14"
+    }
+  ]
+}

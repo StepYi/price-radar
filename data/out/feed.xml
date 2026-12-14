@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:38:43 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Forecasting Bitcoin Futures Prices Under Multiple Uncertainties Using a Hybrid Deep Learning Model]]></title>
+      <link>https://doi.org/10.1002/for.70244</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70244</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 85.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-13</p><p>ABSTRACT This study proposes a hybrid deep learning model that combines the polar lights optimizer (PLO) algorithm with a Transformer‐GRU neural network for forecasting Bitcoin futures prices under multiple uncertainties. Based on CME Bitcoin futures data and multidimensional uncertainty indicators, we systematically assess the forecasting performance of the proposed model against traditional time‐series methods and alternative machine learning and deep learning architectures. Under the baseline chronological train–test setting, the PLO‐Transformer‐GRU model achieves an of 0.9896 and a MAPE of 2.6511%, together with lower forecast errors than the considered benchmark models. These results should be interpreted in the context of one‐step‐ahead forecasts of Bitcoin futures price levels, which exhibit substantial temporal persistence, and therefore do not imply near‐perfect predictability of Bitcoin returns or price innovations. Additional persistence‐based benchmarks, Diebold–Mariano tests, alternative train–test partitions, walk‐forward validation, and high‐volatility analyses further support the relative out‐of‐sample forecasting performance of the proposed framework under the adopted modelling and validation settings. Through the combination of self‐attention and recurrent structures, the model captures both longer term dependencies and short‐term price dynamics, whereas PLO contributes to hyperparameter optimization. SHAP analysis identifies GVZ, NSI, and T10Y3M among the most influential predictive features, suggesting economically meaningful associations between Bitcoin futures prices and cross‐market volatility, sentiment, and macrofinancial conditions. Overall, the findings provide evidence that the proposed framework can serve as a useful forecasting and risk‐monitoring tool for Bitcoin futures markets, whereas its predictive performance remains conditional on the modelling assumptions, sample period, and validation design considered in this study.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasted treatment effects with short panels]]></title>
+      <link>https://doi.org/10.1016/j.jeconom.2026.106358</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106358</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 29.2 ｜ 上线 2026-12-14（0 天前） · 期号 2027-02</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Can private credentials compensate for limited regulatory oversight? Consumer valuation of food safety signals in the U.S. home kitchen market]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103248</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103248</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The erosion of rules-based farm income support in the United States]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226002010</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226002010</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The intensive margin of food access and its association with health outcomes: evidence of heterogeneous effects across U.S. Communities]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001818</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001818</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Universal free school meals and household food spending: heterogeneous effects across two policy episodes]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001958</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001958</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Who pays for heritage? Examining form-function tensions in Singapore’s hawker centre policies]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001946</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001946</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[“Resilience under pressure”: China-US trade frictions and China’s coastal shrimp industry]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0306919226002009</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226002009</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-14（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Can improved South-South trade connectivity mitigate the agricultural impacts of economic sanctions? A multi-regional computable general equilibrium scenario analysis of Iran as a sanction-prone developing economy]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103249</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103249</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 50.7 ｜ 上线 2026-12-13（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Counterfactual attribution of inter-provincial carbon inequality in China: a Shapley value decomposition]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109764</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109764</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 42.9 ｜ 上线 2026-12-13（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Benchmarking food environment policy implementation and priority actions in Ireland: A Healthy Food Environment Policy Index (Food-EPI) study 2019–2020]]></title>
       <link>https://www.sciencedirect.com/science/article/pii/S0306919226001806</link>
@@ -1510,86 +1590,6 @@
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Financial Economics]]></category>
       <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2026-11-23（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Anchoring and cost vector design in discrete choice experiments: Testing rational choice, coherent arbitrariness, and discovered preferences]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001567</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001567</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Consistency and convergence rate bounds of initial sequence type variance estimators for reversible Markov chains]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001727</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001727</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Econometrics]]></category>
-      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Energy shocks and the climate transition]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001580</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001580</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Marital sorting, household inequality and selection]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001703</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001703</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Econometrics]]></category>
-      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The effect of climate-related disasters on inventor mobility: Evidence from China]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001609</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001609</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2026-11-05</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The environmental cost of place-based industrial policy: Evidence from industrial zones in Vietnam]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0095069626001592</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0095069626001592</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-11-23（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Institutional race-to-the-bottom and asymmetric market synergy: Spatial linkages and carbon emissions in China's energy-intensive industries]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109723</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109723</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 55.7 ｜ 上线 2026-11-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The carbon damage of services-led growth: Structure-aware baselines for the social cost of carbon]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109718</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109718</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[From pilot to policy: the value and challenges of environmental policy experimentation in China]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109720</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109720</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Forecasting US state-level volatilities with local and global EPUs: A mixed-frequency shrinkage combination approach]]></title>
-      <link>https://doi.org/10.1016/j.ijforecast.2026.10.013</link>
-      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.10.013</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.4 ｜ 上线 2026-11-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[CHILE]]></title>
