@@ -6,7 +6,71 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:51:05 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:17:31 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Policy learning for optimal dynamic treatment regimes with observational data]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001764</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001764</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-17（0 天前） · 在线 2027-02-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Competition, Contracts and Auctions for Renewable Electricity Support: Competition for the Market but Not Yet in the Market]]></title>
+      <link>https://doi.org/10.1177/01956574261506125</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261506125</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 63.9 ｜ 上线 2026-12-16（1 天前）</p><p>This article surveys Britain’s groping attempts at delivering adequate volumes of RES at an acceptable system cost, and proposes reforms to support contracts and transmission charging. Littlechild as the first electricity regulator oversaw the first auctions for renewable electricity contracts. Renewable Obligation certificates added a premium to the market price and accelerated deployment at high cost, until replaced by Contracts for Difference for wind and solar PV, now auctioned. Firm access and locational transmission pricing can work if support is suspended in negative price periods and transmission charges for new entrants are based on marginal expansion costs. Given this approach, the proposed new subsea HVDC links from Scotland would require new windfarms to have capacity factors of 50 percent to compete with windfarms in England of 34 percent capacity factors, while onshore links would deliver at current modest transmission charges. JEL Classification: L94, Electric Utilities; Q42, Alternative Energy Sources; Q48, Energy: Government Policy</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[FX Hedging, Currency Choice, and Dollar Dominance]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00285</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00285</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 61.9 ｜ 上线 2026-12-16（1 天前）</p><p>Exporters pricing their goods in a foreign currency are exposed to foreign exchange (FX) risk, but they can hedge it by underwriting FX derivative contracts. This paper provides firm-level evidence on how the cost of FX hedging affects exporters’ currency choice. We formalize this channel in a model in which a firm jointly chooses its invoicing currency and its optimal hedging ratio, predicting that cheaper hedging makes foreign currency pricing more attractive. Consistent with our model, we empirically find that hedging firms price their exports more in foreign currency (especially in U.S. dollars) when hedging costs are lower. We exploit an unexpected increase in the cost of hedging and find that it leads hedging firms to reduce both dollar and foreign local currency pricing with larger effects for smaller firms. Finally, we show that hedging is associated with stickier export prices. Our findings indicate that cheaper FX derivatives markets nurture dollar dominance and weaken the link between prices and exchange rate movements. This paper was accepted by Lukas Schmid, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant 197775]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00285 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Causal dynamics of converting to organic farming]]></title>
+      <link>https://doi.org/10.1002/ajae.70112</link>
+      <guid isPermaLink="false">crossref:10.1002/ajae.70112</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Journal of Agricultural Economics]]></category>
+      <description><![CDATA[<p><strong>American Journal of Agricultural Economics</strong> ｜ 综合分 50.4 ｜ 上线 2026-12-16（1 天前）</p><p>Abstract European Union agricultural policy relies on boosting organic agriculture to drive sustainable practice adoption, yet it remains unproven whether this induces genuine structural additionality or merely generates windfall effects. Since existing literature relies heavily on static, cross‐sectional data, it fails to capture the multi‐year adaptation process that must be observed to answer this question. We isolate these causal dynamics across Europe (2014–2020) using a double/debiased machine learning staggered difference‐in‐differences approach. This framework disaggregates the mandated conversion phase from the subsequent certification period, preventing anticipation bias and flexibly controls for the self‐selection that confounds simpler evaluations. The results reveal divergent adaptation trajectories across farming systems. Livestock operations experience minimal changes in physical productivity or input costs, suggesting these farms capture windfall subsidies for extensive practices they already had in place before formal certification. In contrast, mixed farms restructure their production programs, indicating the generation of additional environmental benefits. These farms incur a 20%–24% penalty in physical productivity. Their fertilizer expenditures follow a “U‐shaped” trajectory: they drop during the conversion phase, when organic price premiums are not yet accessible, and many farms stop purchasing fertilizers altogether before fully recovering after certification. Pesticide purchases, by contrast, do not resume.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07861</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07861</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-12-16（1 天前）</p><p>We empirically test a theory of artificial intelligence (AI) overreliance/underreliance in a delegated and AI-assisted decision-making environment that endogenizes institutional incentives for decision makers (DMs) to rely on algorithmic recommendations; because algorithms produce case-specific and auditable reference points for managerial judgments of decisions and outcomes, they provide the conditions for managers to blame DMs for algorithm overrides and DMs to exercise their discretion (to override algorithms) defensively. We develop a model that captures these dynamics and provide empirical support for its key behavioral mechanisms and predictions. We find that DMs are able to reap (some) benefits from their private knowledge in the absence of organizational context, but when decisions are judged by a manager, they often fail to override an algorithm when they have more precise evidence to the contrary (i.e., they lower performance in the very informational state that in many settings, provides the most compelling reason for keeping the human in the loop in the first place). This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Deutsche Forschungsgemeinschaft [Grant 494799258]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07861 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[How Do Group Size and Group Relative Performance Information Affect Honesty in Managerial Reporting?]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00523</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00523</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-12-16（1 天前）</p><p>The revelation of private information is an important agency friction in firms, and prior research finds that managers’ honesty is greater when they are grouped for reporting and profit-sharing purposes. Using a laboratory experiment, we examine how two important group-level control choices, group size and group relative performance information (RPI), influence managerial honesty. We find that honesty is significantly lower in larger groups than in smaller groups and that the effect of RPI on honesty depends on group size. Whereas RPI mitigates decreases in honesty over time in smaller groups, RPI exacerbates decreases in honesty over time in larger groups. Process-level analyses provide evidence consistent with our theory that social norms for honesty weaken and self-interested norms strengthen as group size increases and as RPI signals the relatively dishonest reporting of others. Our study contributes to the managerial accounting literature by highlighting the joint effects on honesty of group size and group RPI, demonstrating how the relative costs and benefits of forming smaller or larger groups for reporting purposes are influenced in important ways by the presence of group RPI. This paper was accepted by Ranjani Krishnan, accounting. Funding: G. Sprinkle and L. Shefchik Bhaskar appreciate the generous financial support of the Indiana University Kelley School of Business Stan Pressler Faculty Fellowship and Weimer Faculty Fellowship. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00523 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Do firms co-developing green standards achieve faster technology diffusion?]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109769</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109769</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Adapting to natural disasters through better information: Evidence from the home seller disclosure requirement]]></title>
+      <link>https://doi.org/10.1016/j.jeem.2026.103463</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103463</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 25.6 ｜ 上线 2026-12-16（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[China's intertemporal food demand system and its implications for welfare measures of pollution: Evidence from provincial‐level panel data]]></title>
       <link>https://doi.org/10.1002/ajae.70114</link>
@@ -78,6 +142,14 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-15（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets]]></title>
+      <link>https://doi.org/10.1093/rfs/hhag105</link>
+      <guid isPermaLink="false">crossref:10.1093/rfs/hhag105</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Review of Financial Studies]]></category>
+      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 43.8 ｜ 上线 2026-12-14（3 天前） · 在线 2026-12-16</p><p>Abstract We provide a generalizable methodology to identify analysts’ topic-specific expertise based on their past earnings conference call questions. When their topic-specific expertise aligns with the content of new information, such expertise leads to more accurate forecasts, more influential stock recommendations, and better career prospects. While analyst expertise diversity improves the ability of prices to reflect future earnings, it discourages buy-side information production and weakens managerial learning from prices.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Energy poverty and life satisfaction: Measurement and affective pathways]]></title>
@@ -614,6 +686,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Environmental Economics and Management]]></category>
       <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-08（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Innovations and environmental benefits in the agri-food sector: empirical evidence from French firms]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103235</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103235</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 10.0 ｜ 上线 2026-12-07（10 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0306919226002046/pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Oscillating lag specification: Estimation, model selection, and forecast performance]]></title>
@@ -1504,30 +1584,6 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-26（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Predicting inflation with recurrent neural networks]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207024000773</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207024000773</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 38.2 ｜ 上线 2026-11-26（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Tourism designation and green innovation: Evidence from China’s 5A National Tourist Attractions]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109724</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109724</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-11-26（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Quantile forecast combination: An application to forecasting US GDP growth]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000580</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000580</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 30.0 ｜ 上线 2026-11-26（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Unravelling interconnected pathways of national energy security across diverse energy systems]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109737</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109737</guid>
@@ -1544,68 +1600,12 @@
       <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 47.4 ｜ 上线 2026-11-25（2 天前） · 在线 2026-11-26</p><p>Abstract We analyze firms’ perceptions of their cost of capital using hand-collected data. The perceived cost of capital is associated with the allocation of capital across firms. In a model with inefficient financial markets, firms can maximize their current market value by setting their perceived cost of capital equal to the expected returns on their debt and equity. In the data, little variation in firms’ perceived cost of capital can be justified by variation in expected returns, suggesting that firms do not follow this market-value maximization benchmark. Alternatively, firms may aim to maximize their “fair value” corrected for financial market inefficiencies. In the data, a fair-value benchmark (based on the CAPM) can justify half the variation in the perceived cost of capital. However, most of the variation can be justified by the beliefs of financial analysts about expected returns. Using a quantitative model, we find that the observed distortions in the perceived cost of capital can substantially impact capital allocation and thereby reduce aggregate productivity.</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Scalable Just-in-Time Price Elasticity Estimation]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.04791</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.04791</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 59.4 ｜ 上线 2026-11-25（1 天前）</p><p>This paper presents a scalable, nonparametric approach to estimating point-wise price elasticities designed for real-time pricing decisions. A key challenge in these settings is correcting for price endogeneity while remaining computationally efficient. We address this by leveraging nonparametric control functions to decompose the identification of causal elasticities into a sequence of scalable intermediate prediction tasks. We implement this framework with bootstrap averaged (bagged) nearest neighbors, which admits a closed-form representation that enables scalable, real-time implementation. We establish uniform consistency of our estimator and show in Monte Carlo simulations that it robustly recovers local elasticities across a diverse range of data-generating processes. We demonstrate the method’s practical usefulness by applying it to the New York City ride-sharing market, recovering substantial spatial-temporal heterogeneity in price elasticity and updating citywide elasticity estimates in less than one minute, which provide a “just-in-time” input for algorithmic pricing systems. This paper was accepted by Raphael Thomadsen, marketing. Funding: J. Wang acknowledges financial support from the Research Grants Council of the Hong Kong Special Administrative Region, China [Grant 14508924]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04791 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Online Job Selection: Reward Rate vs. Remaining Value]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.09109</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.09109</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 47.6 ｜ 上线 2026-11-25（1 天前）</p><p>High-throughput systems, such as cloud spot markets, adaptive large language model inference, and order consolidation in logistics, operate under capacity constraints. In these settings, decision makers must allocate fixed resources among a stream of requests with heterogeneous reward rates and service durations. A critical tension arises when capacity is saturated; the system must decide whether to continue serving an active job to harvest its remaining value or to preempt it in favor of a new arrival. This trade-off is especially subtle when a new job offers a lower immediate reward rate but a longer service duration, potentially outweighing a high-rate job near completion. To address this challenge, we introduce a general and parsimonious online allocation framework for capacity-constrained resources, where preemption is nonresumable and yields partial rewards. This abstraction captures the essential dynamics of modern resource management problems, including but not limited to those discussed earlier. We derive intuitive index-based policies and provide constant-factor competitive-ratio guarantees for their performance without requiring any forecasts of future demand. In particular, we show that two naive index-based policies have competitive ratios of 1/2 and [Formula: see text]. Our main methodological contribution is to develop a flexible framework for defining “quasiutilities” that couples the states of an online algorithm versus an offline algorithm, which reduces the design of online index-based policies to an offline geometrical problem. The framework allows us to optimize the index function, leading to an exponential-index-based policy that has an improved competitive ratio of 0.68. We also consider various extensions and prove that most of our analyses are tight. Finally, we conduct a concise numerical study to demonstrate the strong empirical performance of the proposed policies under nonworst-case stochastic demand sequences. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.09109 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Machine Learning Vast Dynamic Conditional Covariance Matrices: The Spirit of “Divide and Conquer”]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08930</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08930</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 42.9 ｜ 上线 2026-11-25（1 天前）</p><p>Large-scale portfolio selection requires accurate forecasts of high-dimensional dynamic conditional covariance matrices (CCMs). This task is challenging because the number of covariance elements grows quickly with the number of assets, whereas the available time-series observations are limited and noisy. In this paper, we propose a novel graph-based quantiled (GRAND) CCM estimator in the spirit of “divide and conquer.” By extracting information from the extensive asset features, the GRAND method leverages a new graph-based deep learning network, called the self-grouping autoencoder (SGA), to learn the conditional quantiles of returns. Using those learned conditional quantiles, the GRAND method further learns (co)variances of CCM element-wisely via the quantiled conditional moment (QCM) method, and finally, it makes the resulting assembled CCM estimator positive semidefinite through a projection. Because of the use of the SGA network and the QCM method in an element-wise way, the GRAND method is blessing dimensionality in learning the CCM of a large-scale portfolio, while keeping the computation manageable and maintaining causal semantics. From an extensive empirical analysis of the Chinese stock market, we show that the GRAND method can produce much better tangency portfolios than its competitors, and provide dynamic causal graphs to study variance and quantile connectedness of all stocks for interpreting systemic risk and forecasting the business cycle. This paper was accepted by Kay Giesecke, finance. Funding: This work was supported by the National Natural Science Foundation of China [Grants 72503203 and 72573142]; the Natural Science Foundation of Fujian Province [Grants 2025J01036 and 2025J08009]; the Fundamental Research Funds for the Central Universities [Grant 20720251053]; and the Research Grants Council, University Grants Committee [Grants 17302424, 17304421, 17304723, and 17312622]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08930 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[When GenAI Increases Inequality: Evidence from a University Debating Competition]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01063</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01063</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-25（1 天前）</p><p>Research on Generative AI (GenAI) and work reports both productivity-compressing and inequality-expanding effects, leaving open a central question for organizations: Who benefits from GenAI and on which specific tasks? I address this question through a randomized controlled trial in competitive university debating, where participants are randomly assigned access to GenAI. Although most previous experimental work examines the impact of GenAI on written activities and across individuals, this setting allows me to study the impact of GenAI on a knowledge-intensive spoken activity and to identify heterogeneous effects across subtasks. I find that GenAI expands performance inequality in this setting. Consistent with recent theories on GenAI and work, results show that high-ability participants experience significantly larger gains from GenAI usage than their lower-ability counterparts in judgment-intensive subtasks, whereas lower-ability individuals only improve their performance in less expert components of debating, where GenAI can be used as a substitute. If these inequality-expanding effects generalize to similar spoken settings where complex ideas must be internalized and explained, rather than simply written, they would have important implications for understanding the impact of GenAI on work and inequality. This paper was accepted by Maria Guadalupe, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01063 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Nowcasting Italian GDP Growth: A Factor MIDAS Approach]]></title>
-      <link>https://doi.org/10.1002/for.70235</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70235</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 31.4 ｜ 上线 2026-11-25（1 天前）</p><p>ABSTRACT This paper examines the role of weekly financial data in nowcasting the quarterly growth rate of Italian real GDP, with a specific focus on the impact of the Covid‐19 pandemic. It combines factor models and mixed data sampling (MIDAS) regression models to set up Factor MIDAS specifications, which leverage a wide range of higher‐frequency financial variables to exploit the information flow within the quarter. The analysis is performed using a comprehensive dataset comprising monthly macroeconomic and weekly financial data, properly adjusted for seasonal patterns, calendar day effects, and excess volatility. The predictive accuracy is assessed by conducting a pseudo out‐of‐sample nowcast exercise and evaluating their performance with and without the inclusion of factors derived from financial indicators. Financial variables improve the nowcast of Italian real GDP growth primarily through their timeliness. The gains are concentrated in the first month of the quarter, when the macroeconomic information set is still sparse, and become smaller as monthly macroeconomic indicators are released. This suggests that financial information is especially useful as an early‐quarter signal rather than as a uniformly dominant source of independent predictive content throughout the quarter.</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Displacement or extinction? The biodiversity effects of large-scale photovoltaic expansion in China]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109736</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109736</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 24.6 ｜ 上线 2026-11-24（5 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Widely Used Measures of Overconfidence Are Confounded with Ability]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.05184</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.05184</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-11-24（2 天前）</p><p>Measures of overconfidence are used both to assess biases in people’s beliefs regarding their own abilities and to identify correlates of those biases. Proposed correlates of overconfidence include narcissism, social status, (low) task anxiety, savings, planning, and many more. Research on these correlates typically explicitly or implicitly claims that the associations with overconfidence are not attributable to ability (i.e., latent inputs enabling successful task performance, including inputs that vary across people, states, or contexts). I argue that several typical approaches used to measure overconfidence are not sufficient to support such claims. This argument follows from two underappreciated properties of these measures of overconfidence. First, performance is an imperfect measure of ability: accounting for performance does not sufficiently account for ability. Second, self-evaluations of performance should reflect ability in addition to performance: because performance is ambiguous, people should incorporate prior beliefs about their ability. These properties imply that multiple commonly used measures of overconfidence are confounded with ability. I support these analytical results by reexamining previously published findings. In the first analysis, I find that overconfidence predicts subsequent performance, consistent with measures of overconfidence serving as a signal of ability. In the second set of analyses, I find that some purported associations between overconfidence and other constructs could be attributed to ability instead. I close with recommendations to recognize and reduce the potential for mistaken inferences. When research indicates that differences in overconfidence are associated with other behaviors, beliefs, or evaluations, researchers should account for the possibility that differences in ability could provide a sufficient explanation. This paper was accepted by Jack Soll, behavioral economics and decision analysis. Funding: This work was supported by the UCLA Anderson Morrison Center for Marketing and Data Analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05184 and https://researchbox.org/1597 .</p><p><a href="https://doi.org/10.2139/ssrn.4468920">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[International Power]]></title>
-      <link>https://doi.org/10.1093/qje/qjag061</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag061</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 37.4 ｜ 上线 2026-11-23（3 天前） · 在线 2026-11-25</p><p>Abstract An interconnected world increases economic efficiency while giving certain countries leverage over others. We aim to describe and understand international power stemming from trade. Using an illustrative model of trade with possibilities of bilateral disputes and ex-post hold-ups, we highlight that bilateral asymmetry in import dependence can be a source of power towards one another. We construct the model-implied measure of international power — asymmetric bilateral import dependence, weighted inversely by sectoral trade elasticities — across country pairs over the past 20 years. Combining this measure with comprehensive data on bilateral engagement events and a high-frequency measure of bilateral geopolitical relationships, we examine the consequences and strategic causes of international power. We present two main empirical results. First, increases in international power between countries — which raise the credibility of threats of trade disruptions — induce more bilateral engagement and negotiations. Second, evidence suggests that worsened geopolitical relationships — in anticipation of future disputes — prompt countries to build up greater international power through adjusting trade activities.</p>]]></description>
     </item>
   </channel>
 </rss>
