@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 05:44:05",
+  "stats": {
+    "journals": 17,
+    "fetched": 339,
+    "candidates": 29,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 5,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 14,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 6,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 21,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 102,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 37,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 3,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 26,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 64,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 5,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 2,
+      "cap_relaxed": false,
+      "relaxed": false,
+      "filled": true,
+      "relaxed_pool": 2
+    },
+    "abstract_coverage": 0.069,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1016%2Fj.jfineco.2026.104425%7C10.1016%2Fj.jfineco.2026.104422%7C10.1287%2Fmnsc.2026.eb.v72n12%7C10.1016%2Fj.eneco.2026.109766%7C10.1016%2Fj.eneco.2026.109765%7C10.1016%2Fj.eneco.2026.109725%7C10.1016%2Fj.jcomm.2026.100608%7C10.1016%2Fj.jcomm.2026.100603%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103234%7C10.1016%2Fs0304-4076%2826%2900183-1&per-page=11&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109765",
+      "doi": "10.1016/j.eneco.2026.109765",
+      "title": "The different effects of oil and gas supply shocks on euro area inflation",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-17",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Francesco Corsello",
+        "Andrea Foschi"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109765",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 66.43,
+      "rank": 1,
+      "relevance_raw": 10.5,
+      "relevance_level": "strong",
+      "keywords": [
+        "inflation",
+        "oil",
+        "supply shock",
+        "supply shocks"
+      ],
+      "reasons": [
+        "相关性 75/100（价格词 ×1题名 / ×0摘要；商品期货词 ×3题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "inflation"
+        ],
+        "core_abstract": [],
+        "context_title": [
+          "oil",
+          "supply shock",
+          "supply shocks"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109766",
+      "doi": "10.1016/j.eneco.2026.109766",
+      "title": "Learning market volatility distributions: A distributional graph neural architecture for probabilistic price forecasting in the Australian National Electricity Market",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-17",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jayakrishna Puthi",
+        "Belinda Schwerin",
+        "Mohammad J. Sanjari",
+        "Sascha Stegen"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109766",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 53.57,
+      "rank": 2,
+      "relevance_raw": 5.5,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "electricity"
+      ],
+      "reasons": [
+        "相关性 39/100（价格词 ×1题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（forecasting、volatility）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "price"
+        ],
+        "core_abstract": [],
+        "context_title": [
+          "electricity"
+        ],
+        "context_abstract": [],
+        "method": [
+          "forecasting",
+          "volatility"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2022.02063",
+      "doi": "10.1287/mnsc.2022.02063",
+      "title": "Jumping to Conclusions: The Myopic Feedback Effect of Credit Score Reminders",
+      "abstract": "This study experimentally examines the effect of text message reminders on credit scores of low-to-moderate-income individuals in the United States. The results are heterogeneous: Reminders significantly increase credit scores for initially low-score individuals—mainly through reduction of debt—but decrease credit scores for high-score individuals because of more accounts in collection. We explain this result by proposing that reminders create a “myopic feedback” effect; that is, individuals jump to conclusions, interpreting reminders as feedback when there is none. This leads low-score individuals to try harder and high-score individuals to relax financially, resulting in unintended consequences. We provide evidence for the myopic feedback effect, which is a new mechanism to consider that highlights the potential limits of reminders. This paper was accepted by Yan Chen, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.02063 .",
+      "publication_date": "2026-12-17",
+      "created_date": "2026-12-17",
+      "issue_date": "2026-12-17",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Anat Bracha"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2022.02063",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.43,
+      "rank": 3,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（jump）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "jump"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.08865",
+      "doi": "10.1287/mnsc.2024.08865",
+      "title": "Dynamic Resource Allocation with Recovering Rewards Under Nonstationary Arrivals",
+      "abstract": "In many resource allocation settings, the value derived from resources depends on their usage history, with resources that have sufficient recovery or idle periods between allocations often providing greater utility or reward. This paper studies a resource allocation problem in which resource rewards recover over time following each use. Motivated by settings such as content recommendation, service platforms, and renewable energy management, we consider a dynamic matching problem with nonstationary arrivals, where customer types and matching preferences vary over time. Each arriving customer must be immediately and irrevocably matched to a resource or lost. The reward from matching a resource is nondecreasing in the time since its previous use. The goal is to maximize the expected reward collected from all arrivals over a finite time horizon. Computing the optimal policy for this problem is computationally intractable as the number of resources grows. While the greedy policy achieves at least [Formula: see text] of the optimal total expected revenue for subadditive reward functions, it performs arbitrarily poorly for general nondecreasing reward functions. To address this, we propose an approximate policy based on a novel value function approximation that achieves a [Formula: see text] performance guarantee for arbitrary nondecreasing reward functions. Our approximation leverages resource-specific dynamic programs that incorporate each resource’s recovery level as a state. For the more general setting where rewards depend on both the matched resource and customer type, we design a heuristic and show that the same [Formula: see text] guarantee holds in special cases. This paper was accepted by Srikanth Jagabathula, market design, platform, and demand analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08865 .",
+      "publication_date": "2026-12-17",
+      "created_date": "2026-12-17",
+      "issue_date": "2026-12-17",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Mika Sumida"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.08865",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.07,
+      "rank": 4,
+      "relevance_raw": 0.6,
+      "relevance_level": "strong",
+      "keywords": [
+        "renewable"
+      ],
+      "reasons": [
+        "相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "renewable"
+        ],
+        "method": []
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626001387",
+      "doi": "",
+      "title": "What drives the volatility of professional stock return forecasts? Causal evidence from macro shocks",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-18",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Martijn Boons",
+        "Giorgio Ottonello",
+        "Rossen Valkanov"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626001387",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 34.17,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 75/100（forecast、volatility、causal）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecast",
+          "volatility",
+          "causal"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "crossref:10.1016/j.jfineco.2026.104425",
+      "doi": "10.1016/j.jfineco.2026.104425",
+      "title": "Majority voting in sovereign restructurings: The aggregation dilemma",
+      "abstract": "",
+      "publication_date": "2027-01-01",
+      "created_date": "2026-12-17",
+      "issue_date": "2027-01-01",
+      "journal": "Journal of Financial Economics",
+      "journal_display": "Journal of Financial Economics",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Carlo Galli",
+        "Stéphane Guibaud"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jfineco.2026.104425",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 30.6,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Journal of Financial Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "crossref:10.1016/j.jcomm.2026.100608",
+      "doi": "10.1016/j.jcomm.2026.100608",
+      "title": "DO USDA REPORTS DISTORT THE STOCK MARKET’S RESPONSE TO EARNINGS ANNOUNCEMENTS?",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-18",
+      "issue_date": "2026-12-01",
+      "journal": "Journal of Commodity Markets",
+      "journal_display": "Journal of Commodity Markets",
+      "group": "农业商品",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Berna Karali"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jcomm.2026.100608",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 30.0,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Journal of Commodity Markets）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626001582",
+      "doi": "",
+      "title": "Coordinated testing for identification failure and correct model specification",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-18",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Bertille Antoine",
+        "David T. Frazier",
+        "Eric M. Renault"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626001582",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（identification）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "identification"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626001363",
+      "doi": "",
+      "title": "High-dimensional censored MIDAS logistic regression for corporate survival forecasting",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-18",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Wei Miao",
+        "Jad Beyhum",
+        "Jonas Striaukas",
+        "Ingrid Van Keilegom"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626001363",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（forecasting）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626000783",
+      "doi": "",
+      "title": "Improved density forecasts using mixed frequency data:A Bayesian approach",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-18",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Rubén Loaiza-Maya",
+        "Worapree Maneesoonthorn",
+        "Andrew J. Patton"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626000783",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（forecast）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-18"
+    }
+  ]
+}

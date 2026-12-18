@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:44:05 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[What drives the volatility of professional stock return forecasts? Causal evidence from macro shocks]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001387</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001387</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 34.2 ｜ 上线 2026-12-18（0 天前） · 在线 2027-03-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[DO USDA REPORTS DISTORT THE STOCK MARKET’S RESPONSE TO EARNINGS ANNOUNCEMENTS?]]></title>
+      <link>https://doi.org/10.1016/j.jcomm.2026.100608</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jcomm.2026.100608</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Commodity Markets]]></category>
+      <description><![CDATA[<p><strong>Journal of Commodity Markets</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-18（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Coordinated testing for identification failure and correct model specification]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001582</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001582</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 29.2 ｜ 上线 2026-12-18（0 天前） · 在线 2027-03-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[High-dimensional censored MIDAS logistic regression for corporate survival forecasting]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0304407626001363</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626001363</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 29.2 ｜ 上线 2026-12-18（0 天前） · 在线 2027-03-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Improved density forecasts using mixed frequency data:A Bayesian approach]]></title>
+      <link>https://www.sciencedirect.com/science/article/pii/S0304407626000783</link>
+      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0304407626000783</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Econometrics]]></category>
+      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 29.2 ｜ 上线 2026-12-18（0 天前） · 在线 2027-03-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The different effects of oil and gas supply shocks on euro area inflation]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109765</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109765</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 66.4 ｜ 上线 2026-12-17（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Learning market volatility distributions: A distributional graph neural architecture for probabilistic price forecasting in the Australian National Electricity Market]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109766</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109766</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 53.6 ｜ 上线 2026-12-17（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Jumping to Conclusions: The Myopic Feedback Effect of Credit Score Reminders]]></title>
+      <link>https://doi.org/10.1287/mnsc.2022.02063</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2022.02063</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-12-17（1 天前）</p><p>This study experimentally examines the effect of text message reminders on credit scores of low-to-moderate-income individuals in the United States. The results are heterogeneous: Reminders significantly increase credit scores for initially low-score individuals—mainly through reduction of debt—but decrease credit scores for high-score individuals because of more accounts in collection. We explain this result by proposing that reminders create a “myopic feedback” effect; that is, individuals jump to conclusions, interpreting reminders as feedback when there is none. This leads low-score individuals to try harder and high-score individuals to relax financially, resulting in unintended consequences. We provide evidence for the myopic feedback effect, which is a new mechanism to consider that highlights the potential limits of reminders. This paper was accepted by Yan Chen, behavioral economics and decision analysis. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.02063 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Dynamic Resource Allocation with Recovering Rewards Under Nonstationary Arrivals]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.08865</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08865</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-12-17（1 天前）</p><p>In many resource allocation settings, the value derived from resources depends on their usage history, with resources that have sufficient recovery or idle periods between allocations often providing greater utility or reward. This paper studies a resource allocation problem in which resource rewards recover over time following each use. Motivated by settings such as content recommendation, service platforms, and renewable energy management, we consider a dynamic matching problem with nonstationary arrivals, where customer types and matching preferences vary over time. Each arriving customer must be immediately and irrevocably matched to a resource or lost. The reward from matching a resource is nondecreasing in the time since its previous use. The goal is to maximize the expected reward collected from all arrivals over a finite time horizon. Computing the optimal policy for this problem is computationally intractable as the number of resources grows. While the greedy policy achieves at least [Formula: see text] of the optimal total expected revenue for subadditive reward functions, it performs arbitrarily poorly for general nondecreasing reward functions. To address this, we propose an approximate policy based on a novel value function approximation that achieves a [Formula: see text] performance guarantee for arbitrary nondecreasing reward functions. Our approximation leverages resource-specific dynamic programs that incorporate each resource’s recovery level as a state. For the more general setting where rewards depend on both the matched resource and customer type, we design a heuristic and show that the same [Formula: see text] guarantee holds in special cases. This paper was accepted by Srikanth Jagabathula, market design, platform, and demand analytics. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08865 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Majority voting in sovereign restructurings: The aggregation dilemma]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104425</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104425</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2026-12-17（1 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Policy learning for optimal dynamic treatment regimes with observational data]]></title>
       <link>https://www.sciencedirect.com/science/article/pii/S0304407626001764</link>
@@ -1496,30 +1576,6 @@
       <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 28.1 ｜ 上线 2026-11-27（1 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Quantile regression postprocessing with negative electricity price forecasts]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109722</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109722</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 62.9 ｜ 上线 2026-11-27（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Electricity Liberalisation in Europe: The Market Makers]]></title>
-      <link>https://doi.org/10.1177/01956574261506123</link>
-      <guid isPermaLink="false">crossref:10.1177/01956574261506123</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[The Energy Journal]]></category>
-      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 41.1 ｜ 上线 2026-11-27（0 天前） · 在线 2026-11-26</p><p>This paper develops a historical account of electricity market creation in Britain, Norway and the Netherlands, focusing on the role of ‘market makers’ as situated agents of change. Through comparative case studies of Stephen Littlechild, Einar Hope and Bert den Ouden, the paper shows that market creation was not the implementation of abstract theory, but a pragmatic process of problem-solving, negotiation and compromise. Drawing on the socio-technical systems perspective, the paper frames market makers as actors who forged new connections between technical systems, economic ideas and institutional arrangements to make competitive electricity markets workable. By framing market-making as a form of socio-technical innovation, the paper offers insights relevant to contemporary debates on electricity market reform. JEL Classification: A14, Sociology of Economics; A11, Role of Economics; Role of Economists; Market for Economists</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Cross-Border Participation: A False Hope for Fixing Capacity Market Externalities?]]></title>
-      <link>https://doi.org/10.1177/01956574261498629</link>
-      <guid isPermaLink="false">crossref:10.1177/01956574261498629</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[The Energy Journal]]></category>
-      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-27（0 天前） · 在线 2026-11-26</p><p>As national capacity markets gain momentum in Europe, their cross-border externalities might become a growing issue. With the hope of mitigating such externalities, EU regulation mandates explicit cross-border participation. In this paper, we assess the effectiveness of this rule in addressing the externalities of a national capacity market on a neighboring energy-only market, using a stylized optimization model. We have two conclusions, based on three findings. First finding, cross-border participation does not entirely mitigate the cross-border externalities. Second finding, implicit and explicit cross-border participation yield equivalent results. Third finding, capacity markets’ cross-border externalities might prevent them from ensuring security of supply. Based on the first and third findings, we conclude for the medium-term, that we may need to evolve from a national toward a European adequacy approach. Based on the second finding, we conclude that in the short-term, implicit cross-border participation could be tolerated, contributing to the Commission’s streamlining objectives. JEL Classification: C39, Multiple or Simultaneous Equation Models; Multiple Variables: Other</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[The Polarization Paradox: Why More Connections Can Divide Us]]></title>
       <link>https://doi.org/10.1093/qje/qjag062</link>
       <guid isPermaLink="false">crossref:10.1093/qje/qjag062</guid>
@@ -1536,68 +1592,12 @@
       <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 23.4 ｜ 上线 2026-11-26（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Inferential Theory for Pricing Errors with Latent Factors and Firm Characteristics]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.04971</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.04971</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 48.6 ｜ 上线 2026-11-26（1 天前）</p><p>We study factor models that combine latent factors with firm characteristics and propose a new framework for modeling, estimating, and inferring pricing errors. Following Zhang (2024), our approach decomposes mispricing into two distinct components: inside alpha, explained by firm characteristics but orthogonal to factor exposures, and outside alpha, orthogonal to both factors and characteristics. Our model generalizes those developed recently such as Kelly et al. (2019) and Zhang (2024), resolving issues of orthogonality, basis dependence, and unit sensitivity. Methodologically, we develop estimators grounded in low-rank methods with explicit debiasing, providing closed-form solutions and a rigorous inferential theory that accommodates a growing number of characteristics and relaxes standard assumptions on sample dimensions. Empirically, using U.S. stock returns from 2000 to 2019, we document strong evidence of both inside and outside alphas, with the former showing industry-level comovements and the latter reflecting idiosyncratic shocks beyond firm fundamentals. Our framework thus unifies statistical and characteristic-based approaches to factor modeling, offering both theoretical advances and new insights into the structure of pricing errors. This paper was accepted by Lukas Schmid, finance. Funding: This research was supported by the National Science Foundation [Grant DMS-2052955]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.04971 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Correcting the Unobserved Textual Confounding Factors in Regression by BERT and Partially Linear Regression]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.04758</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.04758</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 40.4 ｜ 上线 2026-11-26（1 天前）</p><p>In the last decade, there has been a surge of text-mining applications in the information systems literature. In these applications, researchers typically construct independent variables from documents by various text-mining techniques. The most prominent example could be using online review sentiments to investigate online word-of-mouth issues. Typically, most documents contain information richer than the independent variable, and researchers may construct control variables from the same documents to alleviate endogeneity issues. However, researchers need to manually craft these variables, and this process may not guarantee that all the important confounding factors are extracted and included in the regression model with a correct functional form. If useful textual information is overlooked and a valid identification strategy is not available, the omitted variable bias may occur. To solve this challenge, we propose a novel model that utilizes text embedding based on the state-of-the-art neural network language model (i.e., bidirectional encoder representations from transformers (BERT)) to automatically create a new control variable vector for controlling latent confounding factors in the absence of a valid identification strategy. Moreover, our approach can be considered a semiparametric approach in that our model contains a linear term of the key independent variable and an unknown functional term of the textual control variables. Our approach extends the semiparametric framework, double machine learning, by introducing a novel Neyman-orthogonal loss function in an integrated deep neural network to minimize the estimation bias. Our experiments demonstrate the effectiveness of controlling textual control variables by text embedding and improving the estimation performance by the novel loss function. This paper was accepted by Anindya Ghose, information systems. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04758 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Reducing Risk Through Trade Credit: Theory and Evidence from Dual-Channel Suppliers]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.03142</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03142</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-26（1 天前）</p><p>Trade credit is traditionally viewed as increasing supplier risk, because delayed payments expose suppliers to buyer uncertainties. Using a stylized game-theoretic model, we show that this conventional wisdom can be overturned when a supplier is dual channel: operating a direct channel that sells to end customers in addition to an indirect channel that sells to an industry peer who serves the same market. Compared with zero trade credit provision where the supplier requires cash on delivery (COD), we observe empirically that high trade credit provision can lead to lower risk for the dual-channel supplier. We propose a possible mechanism for this risk mitigation effect—pooling: When the market overlap between the supplier and its peer buyer is sufficiently high, the random split of the overlapping market creates negative association between the supplier’s direct channel sales and the buyer’s trade credit payment. Trade credit does not always mitigate risk for dual-channel suppliers. If the supplier’s debt level is high, our theory predicts that trade credit exacerbates risk. We find empirical evidence consistent with our theoretical predictions using data on U.S. manufacturing firms that sell to their industry peers. The positive association between trade credit provision and bankruptcy risk is dampened or even reversed once a supplier begins selling to peer firms. This risk mitigation effect is stronger among suppliers with lower leverage and greater market overlap with their buyers. For highly financially constrained suppliers, trade credit provision is associated with an increase in bankruptcy risk after the supplier becomes dual channel. This paper was accepted by Jayashankar Swaminathan, operations management. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.03142 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Income and gender disparities in electricity expenditure and appliance ownership: Evidence from three household surveys in South and Central Asia]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109741</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109741</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-11-26（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Echoes of Discord: The Effects of Global Conflicts and Disputes on Entrepreneurship]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.04559</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.04559</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-11-26（1 天前）</p><p>Mixed-nationality founding teams bring together heterogeneous, hard-to-replicate bundles of human capital and country-specific ties through their cross-national networks, providing a distinctive foundation for building successful ventures. Yet these connections may be vulnerable to nonmarket shocks. This study examines whether geopolitical conflicts and disputes between the countries of origin of immigrant founders affect the formation of new ventures. Leveraging data on the founders of start-ups established in Great Britain and global information on conflicts and disputes, I find that such tensions reduce the likelihood that nationals of hostile countries cofound firms together. The evidence is more consistent with social mechanisms and, particularly, the erosion of interpersonal relationships than with diminished access to cross-country resources or the loss of entrepreneurial opportunities. Start-ups of both low and high quality are affected, including in sectors that depend heavily on skilled human capital, such as high-tech and business services. The negative effect is substantially attenuated for nationality pairs that are heavily colocated across local areas and for founders with prior social exposure to individuals from the opposing nationality, indicating that interpersonal ties can buffer against geopolitical shocks. Conflicts do not affect the exit of existing firms, and the decline in mixed-nationality entrepreneurship is not offset by alternative team configurations such as solo ventures or those formed with conationals, natives, or individuals from third-party countries. This paper was accepted by Alfonso Gambardella, business strategy. Funding: I gratefully acknowledge funding from the Institute for Leadership and Social Impact at Georgia Institute of Technology. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.04559 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Like green and dislike brown: How do public environmental attitudes impact corporate greenwashing?]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109743</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109743</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-11-26（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Unravelling interconnected pathways of national energy security across diverse energy systems]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109737</link>
       <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109737</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Energy Economics]]></category>
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 25.7 ｜ 上线 2026-11-25（4 天前） · 在线 2026-11-24 · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Firms’ Perceived Cost of Capital]]></title>
-      <link>https://doi.org/10.1093/qje/qjag056</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag056</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 47.4 ｜ 上线 2026-11-25（2 天前） · 在线 2026-11-26</p><p>Abstract We analyze firms’ perceptions of their cost of capital using hand-collected data. The perceived cost of capital is associated with the allocation of capital across firms. In a model with inefficient financial markets, firms can maximize their current market value by setting their perceived cost of capital equal to the expected returns on their debt and equity. In the data, little variation in firms’ perceived cost of capital can be justified by variation in expected returns, suggesting that firms do not follow this market-value maximization benchmark. Alternatively, firms may aim to maximize their “fair value” corrected for financial market inefficiencies. In the data, a fair-value benchmark (based on the CAPM) can justify half the variation in the perceived cost of capital. However, most of the variation can be justified by the beliefs of financial analysts about expected returns. Using a quantitative model, we find that the observed distortions in the perceived cost of capital can substantially impact capital allocation and thereby reduce aggregate productivity.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Displacement or extinction? The biodiversity effects of large-scale photovoltaic expansion in China]]></title>
