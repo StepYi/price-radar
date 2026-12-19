@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19 05:31:35",
+  "stats": {
+    "journals": 17,
+    "fetched": 310,
+    "candidates": 25,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 4,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 14,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 6,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 19,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 71,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 3,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 39,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 3,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 26,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 64,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 5,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 0,
+      "cap_relaxed": false,
+      "relaxed": false,
+      "filled": true,
+      "relaxed_pool": 0
+    },
+    "abstract_coverage": 0.04,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1016%2Fj.jfineco.2026.104422%7C10.1016%2Fj.eneco.2026.109756%7C10.1016%2Fj.eneco.2026.109767%7C10.1016%2Fj.eneco.2026.109725%7C10.1016%2Fj.jeem.2026.103461%7C10.1016%2Fj.jeem.2026.103462%7C10.1016%2Fj.foodpol.2026.103239%7C10.1016%2Fj.foodpol.2026.103234&per-page=8&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1177/01956574261505756",
+      "doi": "10.1177/01956574261505756",
+      "title": "From Tank to Odometer: Winners and Losers from a Gas-to-VMT Tax Shift",
+      "abstract": "Increased fuel efficiency and penetration of hybrid and electric vehicles have contributed to a steady decline in federal gasoline tax revenue. This has led to interest in possibly replacing the gasoline tax with a vehicle-miles traveled (VMT) tax. Using machine learning techniques, we analyze a VMT-Gasoline Tax swap at the census tract level. We find that rural and Republican-leaning areas generally benefit from this tax swap, while urban and Democrat-leaning areas generally experience higher taxation. We also show that vehicles benefit from a revenue-neutral VMT-gasoline tax swap solely on the basis of the vehicle’s fuel economy relative to the national average. Finally, we provide an analysis of an annual fee on EVs and PHEVs that was initially considered by Congress in 2025. JEL Classification: H22, Taxation and Subsidies: Incidence; H23, Taxation and Subsidies: Externalities; Redistributive Effects; Environmental Taxes and Subsidies; Q48, Energy: Government Policy; R48, Transportation Economics: Government Pricing and Policy",
+      "publication_date": "2026-12-18",
+      "created_date": "2026-12-18",
+      "issue_date": "2026-12-18",
+      "journal": "The Energy Journal",
+      "journal_display": "The Energy Journal",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Christopher R. Knittel",
+        "Gilbert E. Metcalf",
+        "Shereein Saraf"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1177/01956574261505756",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 38.57,
+      "rank": 1,
+      "relevance_raw": 2.0,
+      "relevance_level": "weak",
+      "keywords": [
+        "pricing",
+        "gasoline",
+        "basis"
+      ],
+      "reasons": [
+        "相关性 14/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）",
+        "期刊权重 50/100（The Energy Journal）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（machine learning）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "pricing"
+        ],
+        "context_title": [],
+        "context_abstract": [
+          "gasoline",
+          "basis"
+        ],
+        "method": [
+          "machine learning"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407625000880",
+      "doi": "",
+      "title": "Granular betas and risk premium functions",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Tim Bollerslev",
+        "Andrew J. Patton",
+        "Rogier Quaedvlieg"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407625000880",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 2,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（risk premium）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "risk premium"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407625002015",
+      "doi": "",
+      "title": "Long-term volatility shapes the stock market’s sensitivity to news",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Christian Conrad",
+        "Julius Theodor Schoelkopf",
+        "Nikoleta Tushteva"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407625002015",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 3,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（volatility）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "volatility"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S030440762600120X",
+      "doi": "",
+      "title": "Shaping forecast models for arbitrary choice of bandwidth",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Ekaterina Smetanina",
+        "Allan Timmermann",
+        "Yinchu Zhu"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S030440762600120X",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 4,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（forecast）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626000138",
+      "doi": "",
+      "title": "The comovement of voter preferences: Insights from U.S. presidential election prediction markets beyond polls",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Mikhail Chernov",
+        "Vadim Elenev",
+        "Dongho Song"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626000138",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（prediction）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "prediction"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626000369",
+      "doi": "",
+      "title": "The factor structure of jump risk",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Torben G. Andersen",
+        "Yi Ding",
+        "Viktor Todorov",
+        "Seunghyeon Yu"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626000369",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（jump）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "jump"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407625001447",
+      "doi": "",
+      "title": "Time-varying parameter MIDAS models: Application to nowcasting US Real GDP",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Joshua C.C. Chan",
+        "Aubrey Poon",
+        "Dan Zhu"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407625001447",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 29.17,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 25/100（nowcasting）"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "nowcasting"
+        ]
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109767",
+      "doi": "10.1016/j.eneco.2026.109767",
+      "title": "Green technology adoption over the life cycle: Heat pumps in the U.K.",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-18",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Francesca Crucitti",
+        "Matthias Mersch",
+        "Alexander Michaelides",
+        "Anastasiya Ostrovnaya"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109767",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 28.93,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407626000643",
+      "doi": "",
+      "title": "Clustered network connectedness: A new measurement framework with application to global equity markets",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Bastien Buchwalter",
+        "Francis X. Diebold",
+        "Kamil Yilmaz"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407626000643",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 26.67,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-19"
+    },
+    {
+      "id": "rss:https://www.sciencedirect.com/science/article/pii/S0304407625001319",
+      "doi": "",
+      "title": "Tensor PCA for factor models",
+      "abstract": "",
+      "publication_date": "2027-03-01",
+      "created_date": "2026-12-19",
+      "issue_date": "",
+      "journal": "Journal of Econometrics",
+      "journal_display": "Journal of Econometrics",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Andrii Babii",
+        "Eric Ghysels",
+        "Junsu Pan"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://www.sciencedirect.com/science/article/pii/S0304407625001319",
+      "topics": [],
+      "language": "",
+      "source_origin": "rss",
+      "abstract_source": "",
+      "score": 26.67,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 58/100（Journal of Econometrics）",
+        "时效 100/100（上线 0 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 0,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-19"
+    }
+  ]
+}

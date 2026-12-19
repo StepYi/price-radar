@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>价格研究日报 · 2026-12-19</title>
+<style>
+:root{
+  --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --line:#2a2f3a;
+  --fg:#e8ecf3; --muted:#98a2b3; --accent:#4f9cf9; --accent2:#22c55e;
+  --warn:#f59e0b; --chip:#242a35;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{padding:28px 32px 18px;border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,#171a21,#0f1115)}
+h1{margin:0 0 8px;font-size:24px;letter-spacing:.5px}
+.sub{color:var(--muted);font-size:13.5px}
+.wrap{display:flex;gap:22px;padding:22px 32px 60px;align-items:flex-start}
+main{flex:1;min-width:0}
+aside{width:250px;flex:none;position:sticky;top:22px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+input[type=search]{flex:1;min-width:220px;padding:10px 13px;border-radius:9px;
+  border:1px solid var(--line);background:var(--panel);color:var(--fg);font-size:14px}
+.chip{background:var(--chip);border:1px solid var(--line);color:var(--muted);
+  padding:6px 12px;border-radius:999px;font-size:12.5px;cursor:pointer;user-select:none}
+.chip.on{background:#1d3a5c;border-color:#2f6ea8;color:#cfe4ff}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:18px 20px;margin-bottom:14px}
+.card:hover{border-color:#38414f}
+.rank{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
+  border-radius:8px;background:#1d3a5c;color:#cfe4ff;font-size:13px;font-weight:600;margin-right:9px}
+.title{font-size:17px;font-weight:600;line-height:1.45;color:#f2f6fc}
+.meta{color:var(--muted);font-size:12.8px;margin:9px 0 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.badge{background:#1c2430;border:1px solid var(--line);border-radius:6px;padding:2px 7px;font-size:11.5px}
+.badge.t1{background:#2a2113;border-color:#5b421a;color:#f0c674}
+.badge.score{background:#0f2e1c;border-color:#1f5c3a;color:#7ee2a8;font-weight:600}
+.badge.oa{background:#122a3d;border-color:#245273;color:#8ec9f0}
+.badge.rel-strong{background:#3a1a1a;border-color:#7a3030;color:#ffb3b3}
+.badge.noabs{background:#2b260f;border-color:#5c521f;color:#e0d08a}
+.abs{color:#c6cddb;font-size:13.8px;margin:12px 0 0}
+details.absbox{margin-top:12px}
+details.absbox summary{cursor:pointer;color:var(--accent);font-size:13px;outline:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.kw{background:var(--chip);border:1px solid var(--line);border-radius:999px;
+  padding:2px 9px;font-size:11.5px;color:#a9b4c6}
+.why{margin-top:12px;border-left:2px solid #2f4a6b;padding-left:12px;
+  color:var(--muted);font-size:12.6px}
+.why ul{margin:4px 0 0;padding-left:16px}
+.links{margin-top:13px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.hist{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.hist h3{margin:0 0 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.6px}
+.hist a{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;
+  border-bottom:1px dashed #232833;color:#c6cddb}
+.hist a:last-child{border-bottom:none}
+.hist .n{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);padding:30px;text-align:center;background:var(--panel);
+  border:1px dashed var(--line);border-radius:14px}
+footer{color:var(--muted);font-size:12.4px;padding:0 32px 40px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left}
+th{color:var(--muted);font-weight:600}
+code{background:#20242e;border-radius:5px;padding:1px 6px;font-size:12.6px}
+</style></head>
+<body>
+<header>
+  <h1>📈 价格研究日报 · 2026-12-19</h1>
+  <div class="sub">
+    覆盖 17 本顶刊 ｜ 抓取 310 篇 ｜ 新候选 25 篇 ｜
+    本期推送 10 篇 ｜ 生成于 2026-12-19 05:31:35
+  </div>
+</header>
+<div class="wrap">
+  <main>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索标题 / 摘要 / 作者 / 关键词…（按 / 聚焦）">
+      <span class="chip" data-group="能源资源">能源资源</span><span class="chip" data-group="计量预测">计量预测</span>
+      <span class="chip" id="counter">10 / 10 篇</span>
+    </div>
+    <article class="card" data-group="能源资源" data-blob="from tank to odometer: winners and losers from a gas-to-vmt tax shift increased fuel efficiency and penetration of hybrid and electric vehicles have contributed to a steady decline in federal gasoline tax revenue. this has led to interest in possibly replacing the gasoline tax with a vehicle-miles traveled (vmt) tax. using machine learning techniques, we analyze a vmt-gasoline tax swap at the census tract level. we find that rural and republican-leaning areas generally benefit from this tax swap, while urban and democrat-leaning areas generally experience higher taxation. we also show that vehicles benefit from a revenue-neutral vmt-gasoline tax swap solely on the basis of the vehicle’s fuel economy relative to the national average. finally, we provide an analysis of an annual fee on evs and phevs that was initially considered by congress in 2025. jel classification: h22, taxation and subsidies: incidence; h23, taxation and subsidies: externalities; redistributive effects; environmental taxes and subsidies; q48, energy: government policy; r48, transportation economics: government pricing and policy the energy journal pricing gasoline basis christopher r. knittel gilbert e. metcalf shereein saraf"><div><span class="rank">1</span><a class="title" href="https://doi.org/10.1177/01956574261505756" target="_blank" rel="noopener">From Tank to Odometer: Winners and Losers from a Gas-to-VMT Tax Shift</a></div><div class="meta"><span class="badge">The Energy Journal</span><span class="badge">上线 2026-12-18（1 天前）</span><span class="badge t1">T2</span><span class="badge score">38.6 分</span><span>Christopher R. Knittel、Gilbert E. Metcalf、Shereein Saraf</span></div><div class="abs">Increased fuel efficiency and penetration of hybrid and electric vehicles have contributed to a steady decline in federal gasoline tax revenue. This has led to interest in possibly replacing the gasoline tax with a vehicle-miles traveled (VMT) tax. Using machine learning techniques, we analyze a VMT-Gasoline Tax swap at the census tract level. We find that rural and Republican-leaning areas generally benefit from this tax swap, while urban and Democrat-lea…<details class="absbox"><summary>展开完整摘要</summary><div class="abs">Increased fuel efficiency and penetration of hybrid and electric vehicles have contributed to a steady decline in federal gasoline tax revenue. This has led to interest in possibly replacing the gasoline tax with a vehicle-miles traveled (VMT) tax. Using machine learning techniques, we analyze a VMT-Gasoline Tax swap at the census tract level. We find that rural and Republican-leaning areas generally benefit from this tax swap, while urban and Democrat-leaning areas generally experience higher taxation. We also show that vehicles benefit from a revenue-neutral VMT-gasoline tax swap solely on the basis of the vehicle’s fuel economy relative to the national average. Finally, we provide an analysis of an annual fee on EVs and PHEVs that was initially considered by Congress in 2025. JEL Classification: H22, Taxation and Subsidies: Incidence; H23, Taxation and Subsidies: Externalities; Redistributive Effects; Environmental Taxes and Subsidies; Q48, Energy: Government Policy; R48, Transportation Economics: Government Pricing and Policy</div></details></div><div class="chips"><span class="kw">pricing</span><span class="kw">gasoline</span><span class="kw">basis</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 14/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）</li><li>期刊权重 50/100（The Energy Journal）</li><li>时效 93/100（上线 1 天前）</li><li>方法匹配 25/100（machine learning）</li><li>有摘要，可快速判断</li></ul></div><div class="links"><a href="https://doi.org/10.1177/01956574261505756" target="_blank" rel="noopener">DOI / 原文 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="granular betas and risk premium functions  journal of econometrics  tim bollerslev andrew j. patton rogier quaedvlieg"><div><span class="rank">2</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407625000880" target="_blank" rel="noopener">Granular betas and risk premium functions</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Tim Bollerslev、Andrew J. Patton、Rogier Quaedvlieg</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（risk premium）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407625000880" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="long-term volatility shapes the stock market’s sensitivity to news  journal of econometrics  christian conrad julius theodor schoelkopf nikoleta tushteva"><div><span class="rank">3</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407625002015" target="_blank" rel="noopener">Long-term volatility shapes the stock market’s sensitivity to news</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Christian Conrad、Julius Theodor Schoelkopf、Nikoleta Tushteva</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（volatility）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407625002015" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="shaping forecast models for arbitrary choice of bandwidth  journal of econometrics  ekaterina smetanina allan timmermann yinchu zhu"><div><span class="rank">4</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S030440762600120X" target="_blank" rel="noopener">Shaping forecast models for arbitrary choice of bandwidth</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Ekaterina Smetanina、Allan Timmermann、Yinchu Zhu</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（forecast）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S030440762600120X" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="the comovement of voter preferences: insights from u.s. presidential election prediction markets beyond polls  journal of econometrics  mikhail chernov vadim elenev dongho song"><div><span class="rank">5</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407626000138" target="_blank" rel="noopener">The comovement of voter preferences: Insights from U.S. presidential election prediction markets beyond polls</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Mikhail Chernov、Vadim Elenev、Dongho Song</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（prediction）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407626000138" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="the factor structure of jump risk  journal of econometrics  torben g. andersen yi ding viktor todorov seunghyeon yu"><div><span class="rank">6</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407626000369" target="_blank" rel="noopener">The factor structure of jump risk</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Torben G. Andersen、Yi Ding、Viktor Todorov 等 4 人</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（jump）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407626000369" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="time-varying parameter midas models: application to nowcasting us real gdp  journal of econometrics  joshua c.c. chan aubrey poon dan zhu"><div><span class="rank">7</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407625001447" target="_blank" rel="noopener">Time-varying parameter MIDAS models: Application to nowcasting US Real GDP</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">29.2 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Joshua C.C. Chan、Aubrey Poon、Dan Zhu</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 25/100（nowcasting）</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407625001447" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="能源资源" data-blob="green technology adoption over the life cycle: heat pumps in the u.k.  energy economics  francesca crucitti matthias mersch alexander michaelides anastasiya ostrovnaya"><div><span class="rank">8</span><a class="title" href="https://doi.org/10.1016/j.eneco.2026.109767" target="_blank" rel="noopener">Green technology adoption over the life cycle: Heat pumps in the U.K.</a></div><div class="meta"><span class="badge">Energy Economics</span><span class="badge">上线 2026-12-18（1 天前）</span><span class="badge t1">T2</span><span class="badge score">28.9 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Francesca Crucitti、Matthias Mersch、Alexander Michaelides 等 4 人</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 75/100（Energy Economics）</li><li>时效 93/100（上线 1 天前）</li><li>方法匹配 0/100</li></ul></div><div class="links"><a href="https://doi.org/10.1016/j.eneco.2026.109767" target="_blank" rel="noopener">DOI / 原文 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="clustered network connectedness: a new measurement framework with application to global equity markets  journal of econometrics  bastien buchwalter francis x. diebold kamil yilmaz"><div><span class="rank">9</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407626000643" target="_blank" rel="noopener">Clustered network connectedness: A new measurement framework with application to global equity markets</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">26.7 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Bastien Buchwalter、Francis X. Diebold、Kamil Yilmaz</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 0/100</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407626000643" target="_blank" rel="noopener">原文页面 ↗</a></div></article><article class="card" data-group="计量预测" data-blob="tensor pca for factor models  journal of econometrics  andrii babii eric ghysels junsu pan"><div><span class="rank">10</span><a class="title" href="https://www.sciencedirect.com/science/article/pii/S0304407625001319" target="_blank" rel="noopener">Tensor PCA for factor models</a></div><div class="meta"><span class="badge">Journal of Econometrics</span><span class="badge">上线 2026-12-19（0 天前） · 在线 2027-03-01</span><span class="badge t1">T2</span><span class="badge score">26.7 分</span><span class="badge rel-strong">强相关</span><span class="badge noabs">无摘要</span><span>Andrii Babii、Eric Ghysels、Junsu Pan</span></div><div class="why"><strong>为什么推荐</strong><ul><li>相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）</li><li>期刊权重 58/100（Journal of Econometrics）</li><li>时效 100/100（上线 0 天前）</li><li>方法匹配 0/100</li></ul></div><div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0304407625001319" target="_blank" rel="noopener">原文页面 ↗</a></div></article>
+    <div class="card"><h3 style="margin:0 0 6px;font-size:15px">抓取覆盖情况</h3><table><thead><tr><th>期刊</th><th>方向</th><th>窗口内新文</th><th>本期入选</th></tr></thead><tbody><tr><td>Energy Economics</td><td>能源资源</td><td>71</td><td>1</td></tr><tr><td>International Journal of Forecasting</td><td>计量预测</td><td>64</td><td>0</td></tr><tr><td>Journal of Environmental Economics and Management</td><td>能源资源</td><td>39</td><td>0</td></tr><tr><td>Food Policy</td><td>农业商品</td><td>26</td><td>0</td></tr><tr><td>Management Science</td><td>金融经济</td><td>19</td><td>0</td></tr><tr><td>Resource and Energy Economics</td><td>能源资源</td><td>18</td><td>0</td></tr><tr><td>Journal of Commodity Markets</td><td>农业商品</td><td>18</td><td>0</td></tr><tr><td>Journal of Econometrics</td><td>计量预测</td><td>18</td><td>8</td></tr><tr><td>Journal of Financial Economics</td><td>金融经济</td><td>14</td><td>0</td></tr><tr><td>Review of Financial Studies</td><td>金融经济</td><td>6</td><td>0</td></tr><tr><td>Journal of Forecasting</td><td>计量预测</td><td>5</td><td>0</td></tr><tr><td>The Journal of Finance</td><td>金融经济</td><td>4</td><td>0</td></tr><tr><td>The Energy Journal</td><td>能源资源</td><td>3</td><td>1</td></tr><tr><td>American Journal of Agricultural Economics</td><td>农业商品</td><td>3</td><td>0</td></tr><tr><td>The Quarterly Journal of Economics</td><td>金融经济</td><td>2</td><td>0</td></tr><tr><td>American Economic Review</td><td>金融经济</td><td>0</td><td>0</td></tr><tr><td>Econometrica</td><td>金融经济</td><td>0</td><td>0</td></tr></tbody></table></div>
+  </main>
+  <aside>
+    <div class="hist"><h3>历史日报</h3><a href="2026-12-19.html"><span>2026-12-19</span><span class="n">10 篇</span></a><a href="2026-12-18.html"><span>2026-12-18</span><span class="n">10 篇</span></a><a href="2026-12-17.html"><span>2026-12-17</span><span class="n">10 篇</span></a><a href="2026-12-16.html"><span>2026-12-16</span><span class="n">10 篇</span></a><a href="2026-12-15.html"><span>2026-12-15</span><span class="n">10 篇</span></a><a href="2026-12-14.html"><span>2026-12-14</span><span class="n">10 篇</span></a><a href="2026-12-13.html"><span>2026-12-13</span><span class="n">10 篇</span></a><a href="2026-12-12.html"><span>2026-12-12</span><span class="n">10 篇</span></a><a href="2026-12-11.html"><span>2026-12-11</span><span class="n">10 篇</span></a><a href="2026-12-10.html"><span>2026-12-10</span><span class="n">10 篇</span></a><a href="2026-12-09.html"><span>2026-12-09</span><span class="n">10 篇</span></a><a href="2026-12-08.html"><span>2026-12-08</span><span class="n">10 篇</span></a><a href="2026-12-07.html"><span>2026-12-07</span><span class="n">10 篇</span></a><a href="2026-12-06.html"><span>2026-12-06</span><span class="n">10 篇</span></a><a href="2026-12-05.html"><span>2026-12-05</span><span class="n">10 篇</span></a><a href="2026-12-04.html"><span>2026-12-04</span><span class="n">10 篇</span></a><a href="2026-12-02.html"><span>2026-12-02</span><span class="n">10 篇</span></a><a href="2026-12-01.html"><span>2026-12-01</span><span class="n">10 篇</span></a><a href="2026-11-30.html"><span>2026-11-30</span><span class="n">10 篇</span></a><a href="2026-11-29.html"><span>2026-11-29</span><span class="n">10 篇</span></a><a href="2026-11-28.html"><span>2026-11-28</span><span class="n">10 篇</span></a><a href="2026-11-27.html"><span>2026-11-27</span><span class="n">10 篇</span></a><a href="2026-11-26.html"><span>2026-11-26</span><span class="n">10 篇</span></a><a href="2026-11-25.html"><span>2026-11-25</span><span class="n">10 篇</span></a><a href="2026-11-24.html"><span>2026-11-24</span><span class="n">10 篇</span></a><a href="2026-11-23.html"><span>2026-11-23</span><span class="n">10 篇</span></a><a href="2026-11-22.html"><span>2026-11-22</span><span class="n">10 篇</span></a><a href="2026-11-21.html"><span>2026-11-21</span><span class="n">10 篇</span></a><a href="2026-11-20.html"><span>2026-11-20</span><span class="n">10 篇</span></a><a href="2026-11-19.html"><span>2026-11-19</span><span class="n">10 篇</span></a></div>
+    <div class="hist" style="margin-top:14px">
+      <h3>怎么用</h3>
+      <div class="sub" style="font-size:12.6px;line-height:1.7">
+        每天自动生成。<code>index.html</code> 永远是最新一期。<br>
+        点标题直达 DOI 原文；有「开放获取」标记的可免费读全文。
+      </div>
+    </div>
+  </aside>
+</div>
+<footer>
+  数据源 OpenAlex / Crossref ｜ 打分规则见 <code>config.toml</code> 与 <code>priceradar/score.py</code> ｜
+  每日推送上限 10 篇
+</footer>
+<script>
+const q=document.getElementById('q'), cards=[...document.querySelectorAll('.card')];
+const chips=[...document.querySelectorAll('.chip[data-group]')];
+let active=new Set();
+function apply(){
+  const term=(q.value||'').trim().toLowerCase();
+  cards.forEach(c=>{
+    const okText=!term||c.dataset.blob.includes(term);
+    const g=c.dataset.group||'';
+    const okGroup=active.size===0||active.has(g);
+    c.style.display=(okText&&okGroup)?'':'none';
+  });
+  const vis=cards.filter(c=>c.style.display!=='none').length;
+  const counter=document.getElementById('counter');
+  if(counter) counter.textContent=vis+' / '+cards.length+' 篇';
+}
+if(q){q.addEventListener('input',apply)}
+chips.forEach(ch=>ch.addEventListener('click',()=>{
+  const g=ch.dataset.group;
+  if(active.has(g)){active.delete(g);ch.classList.remove('on')}
+  else{active.add(g);ch.classList.add('on')}
+  apply();
+}));
+document.addEventListener('keydown',e=>{if(e.key==='/'&&q){e.preventDefault();q.focus()}});
+</script>
+</body></html>
