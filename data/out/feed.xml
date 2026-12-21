@@ -6,7 +6,31 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:27:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:59:02 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[The Impact of CBAM on the International Competitiveness of Manufacturing Across Countries: Evidence from the Global Input-Output Price Model]]></title>
+      <link>https://doi.org/10.1177/01956574261512982</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261512982</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 55.0 ｜ 上线 2026-12-21（0 天前） · 在线 2026-12-20</p><p>By raising carbon-related costs on imports, the European Union’s Carbon Border Adjustment Mechanism (CBAM) may raise carbon-related costs and reshape the international competitiveness of manufacturing across countries. This paper employs the global input-output price model and structural decomposition analysis approach to explore the impact mechanisms of the CBAM on the international competitiveness of manufacturing in forty-four countries. The results show that: (1) The CBAM does not necessarily strengthen EU manufacturing. Due to the influence of global value chains, it weakens several EU manufacturing sectors such as “Machinery and Equipment,” with stronger impacts when steel- and aluminum-intensive downstream products are included. (2) The changes in the international competitiveness of manufacturing induced by the CBAM are mainly driven by the domestic value-added rate effect and industrial linkage effect of other economies. (3) Compared with the Critical Raw Materials Act, the CBAM offers weaker protection for EU manufacturing and may even weaken it. JEL Classification : F18, Trade and Environment; Q58, Environmental Economics: Government Policy</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Farmer‐led conservation programs and nonpoint source pollution abatement]]></title>
+      <link>https://doi.org/10.1002/ajae.70113</link>
+      <guid isPermaLink="false">crossref:10.1002/ajae.70113</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Journal of Agricultural Economics]]></category>
+      <description><![CDATA[<p><strong>American Journal of Agricultural Economics</strong> ｜ 综合分 36.8 ｜ 上线 2026-12-21（0 天前） · 在线 2026-12-20</p><p>Abstract Nonpoint source pollution from agriculture is the leading cause of nutrient pollution in the United States. We investigate whether localized, farmer‐led programs can cost‐effectively reduce nonpoint source pollution by increasing the adoption of agricultural conservation practices. We study this in the context of an innovative program in Wisconsin that incentivizes farmers to take collective leadership of improving water quality in their local watersheds. Using a shift‐share instrumental variables design, we find that a 10 percentage point increase in a subwatershed&#x27;s participating acreage in these programs leads to a 0.03 mg/L reduction (14%) in ambient phosphorus concentrations in local streams and rivers. We also show that a higher share of participating acreage in local watershed programs causes an increase in the adoption of cover crops, conservation tillage, and more diverse crop rotations. Importantly, this localized approach achieves water quality and conservation improvements at a substantially lower cost than existing federal subsidy programs, demonstrating the potential for bottom‐up approaches to address nonpoint source pollution in other contexts.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Values as leverage points for strengthening policy relevant to Indigenous food security: a culturally grounded case study from Australia]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103247</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103247</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 18.9 ｜ 上线 2026-12-20（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Smoothing retail electricity prices in Spain’s PVPC: Hourly expenditure dispersion and system effects]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109770</link>
@@ -1462,86 +1486,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 47.2 ｜ 上线 2026-11-30（1 天前）</p><p>In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets. This paper was accepted by Wolfram Wiesemann, data science. Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen). Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .</p><p><a href="https://arxiv.org/pdf/2405.06866">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Advancing sustainable food systems cooperation in trade agreements: Lessons from Chile]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001545</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001545</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Are farmers algorithm-averse? The case of decision support tools in crop management]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001624</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001624</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Digital governance of cropland: a critical lever for food security in the age of algorithms]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001570</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001570</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Drought-index insurance, advisory services and farm productivity in Ghana]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001764</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001764</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Employment effects of the Farmers to Families Food Box program on small businesses]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001739</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001739</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Food security at the crossroads of conflict and economic priorities: the case of Bukavu, DRC]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001776</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001776</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Fragmented urban food governance and impacts on the marginalisation of indigenous crops in Ghana]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001399</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001399</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[From factories to farms: The impact of industrial environmental regulation on land quality]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001363</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001363</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Implementing multisectoral food systems governance: lessons from Mexico’s GISAMAC]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001727</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001727</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-11-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Informality in food environments: a systematic scoping review of nutrition, livelihood, and sociopolitical outcomes and implications for food policy]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001661</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001661</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-11-30（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[A Sparsity Test of the Factor Loading Matrix: A Diagnostic Tool in Asset Pricing]]></title>
