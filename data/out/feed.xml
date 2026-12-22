@@ -6,7 +6,79 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:59:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:57:04 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Policy mix and employment effects in the green and digital transition: Evidence from low-carbon pilot cities and big data comprehensive pilot zones]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109782</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109782</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.9 ｜ 上线 2026-12-22（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Forecasting Realized Volatility and Trading Volume in China With Fractional Ornstein–Uhlenbeck Processes]]></title>
+      <link>https://doi.org/10.1002/for.70254</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70254</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 37.1 ｜ 上线 2026-12-22（0 天前） · 在线 2026-12-21</p><p>ABSTRACT We forecast realized volatility for five Chinese cash indices and trading volume for five index ETFs using a spectral implementation of the fractional Ornstein–Uhlenbeck model, finding rough dynamics in both types of series. Across all series, the predictor remains in the 90% model confidence set under residual mean squared error at one‐, five‐, and 22‐day horizons. For forecasts of average future realized variance, accounting for the nonlinear transformation from log volatility to variance reduces QLIKE by 8% to 25% on average across indices relative to the original mapping. The corrected predictor also belongs to every QLIKE model confidence set, although HAR remains competitive on CSI 300 and SSE 50. Trading volume forecasts improve on the 22‐day moving average benchmark, with day‐ahead mean squared error lower by 21% to 39% across the five ETFs.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Data center-generator cooperation through direct renewable electricity supply under uncertainty: cooperative surplus formation and sharing]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109783</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109783</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-12-21（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Does Knowledge Protection Spur Common Ownership?]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00184</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00184</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-12-21（1 天前）</p><p>This paper examines whether the quest for information sharing drives the rise in common ownership. Our empirical setting exploits a state-level trade secret protection law that creates information frictions by restricting the mobility of knowledgeable workers across firms. Using a difference-in-differences framework, we find that these information frictions significantly increase common ownership, particularly in industries with greater human capital dependence, employee mobility, and technology spillover potential. The effect is driven predominantly by long-term and active investors, who have stronger incentives to influence corporate strategies. We further show that increased common ownership under the Inevitable Disclosure Doctrine (IDD) is associated with improved innovation outcomes, stronger operating performance, and greater interfirm knowledge diffusion. Overall, our findings suggest that the need for information sharing can be an important driver of common ownership. This paper was accepted by Maria Guadalupe, business strategy Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00184 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Revisiting the Cause of Algorithm Aversion: Algorithm Feedback Asymmetry in the Field and Lab]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.01338</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01338</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-12-21（1 天前）</p><p>Algorithm aversion captures the idea that people may avoid algorithms even when the algorithm generally performs better than oneself. Other authors have theorized and presented experimental evidence that a cause of algorithm aversion is algorithm feedback asymmetry: People lose confidence in algorithms more quickly than in themselves after seeing them make the same mistake. We interpret and test this hypothesis using field data from more than 221,000 insulin-dosing decisions and fail to find support for it, with suggestive evidence instead in the opposite direction: Patients decrease algorithm use less after an algorithm mistake than they increase it after their own mistake. Two laboratory experiments reconcile this apparent contradiction by showing that these results reflect two phenomena. In one-shot decisions, we replicate the previous result that initial exposure to performance feedback reduces subsequent algorithm use relative to no feedback, which we call algorithm feedback-exposure asymmetry. In repeated decisions, however, we find no evidence of a corresponding dynamic algorithm feedback asymmetry against algorithms: People do not respond more negatively to the algorithm’s prior-period performance than to their own and may weakly favor the algorithm. Moreover, the algorithm feedback-exposure effect varies with elicited prior beliefs about the algorithm: It is strongest among participants with relatively favorable beliefs and is statistically insignificant among those with relatively low beliefs. Our findings suggest that people’s response to performance feedback does not uniformly generate algorithm aversion. Instead, its effects vary with decision context and prior beliefs, and in repeated settings, people may weakly favor the algorithm over the self. This paper was accepted by Elena Katok, operations management. Funding: This work was supported by the Ministry of Education of the Republic of Korea and the National Research Foundation of Korea (NRF-2025S1A3A2A07022526), as well as by the Institute of Management Research at Seoul National University. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.01338 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Switchback Experiments Under Geometric Mixing]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.05538</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.05538</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-12-21（1 天前）</p><p>The switchback is an experimental design that measures treatment effects by repeatedly turning an intervention on and off for a whole system. Switchback experiments are a robust way to overcome cross-unit spillover effects; however, they are vulnerable to bias from temporal carryovers. In this paper, we consider properties of switchback experiments in Markovian systems that mix at a geometric rate. We find that, in this setting, standard switchback designs suffer considerably from carryover bias: their estimation error decays as [Formula: see text] in terms of the experiment horizon T, whereas in the absence of carryovers, a faster rate of [Formula: see text] would have been possible. We also show, however, that judicious use of burn-in periods can considerably improve the situation and enable errors that decay as [Formula: see text]. Our formal results are mirrored in an empirical evaluation. This paper was accepted by Vivek Farias, data science. Funding: This work was supported by the National Science Foundation [Grant SES-2242876]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05538 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A multi-layer reactive power procurement mechanism with Vickrey-Clarke-Groves-type payments for systems with high penetration of distributed generation]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109771</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109771</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-21（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Green in name or green in action? Evidence from Chinese mutual funds]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109779</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109779</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-21（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The composition and affordability of Indian diets: Analysis of household consumption expenditure data]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103245</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103245</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 18.9 ｜ 上线 2026-12-21（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[The Impact of CBAM on the International Competitiveness of Manufacturing Across Countries: Evidence from the Global Input-Output Price Model]]></title>
       <link>https://doi.org/10.1177/01956574261512982</link>
@@ -102,6 +174,14 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Econometrics]]></category>
       <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 26.7 ｜ 上线 2026-12-19（0 天前） · 在线 2027-03-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Lending by Servicing: Monetary Policy Transmission through Shadow Banks]]></title>
+      <link>https://doi.org/10.1093/rfs/hhag111</link>
+      <guid isPermaLink="false">crossref:10.1093/rfs/hhag111</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Review of Financial Studies]]></category>
+      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 37.4 ｜ 上线 2026-12-18（4 天前） · 在线 2026-12-21</p><p>Abstract We propose a new conceptual framework for monetary policy transmission through shadow banks that highlights the role of mortgage servicing. Mortgage servicing acts as a natural hedge against interest rate shocks: higher rates reduce prepayments, increasing the collateral value of servicing assets and servicing cash flow. Shadow banks with greater servicing exposure can therefore obtain more funding and sustain lending following monetary tightening. This channel is weaker for traditional banks due to their reliance on deposit funding and the capital charge on servicing assets. Our estimates suggest that the servicing channel has dampened monetary policy transmission to aggregate mortgage lending. (JEL E52, G21, G23)</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Poor and unequal US counties are more vulnerable to hurricane damage]]></title>
@@ -1376,62 +1456,6 @@
       <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 35.3 ｜ 上线 2026-12-01（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0095069626001749/pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Investment, Emissions, and Reliability in Electricity Markets]]></title>
-      <link>https://doi.org/10.1257/aer.20240168</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20240168</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 82.4 ｜ 上线 2026-12-01（0 天前）</p><p>This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Inflation Accelerator]]></title>
-      <link>https://doi.org/10.1257/aer.20250446</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20250446</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 55.3 ｜ 上线 2026-12-01（0 天前）</p><p>We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, E32, E43, E52)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Default and Interest Rate Shocks: Renegotiation Matters]]></title>
-      <link>https://doi.org/10.1257/aer.20241072</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20241072</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 49.6 ｜ 上线 2026-12-01（0 天前）</p><p>We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government&#x27;s budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Optimal Monetary Policy during a Cost of Living Crisis]]></title>
-      <link>https://doi.org/10.1257/aer.20240338</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20240338</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 41.7 ｜ 上线 2026-12-01（0 天前）</p><p>How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade]]></title>
-      <link>https://doi.org/10.1257/aer.20240699</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20240699</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 41.4 ｜ 上线 2026-12-01（0 天前）</p><p>This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Difference-in-Differences with a Continuous Treatment]]></title>
-      <link>https://doi.org/10.1257/aer.20240137</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20240137</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 41.0 ｜ 上线 2026-12-01（0 天前）</p><p>This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Patient Costs and Physicians’ Information]]></title>
-      <link>https://doi.org/10.1257/aer.20231717</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20231717</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.9 ｜ 上线 2026-12-01（0 天前）</p><p>Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Data-Innovation Complementarity and Firm Growth]]></title>
       <link>https://doi.org/10.1287/mnsc.2025.05255</link>
       <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05255</guid>
@@ -1470,30 +1494,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Finance]]></category>
       <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 35.3 ｜ 上线 2026-11-30（2 天前）</p><p>ABSTRACT We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can stimulate borrower consumption even when policy rates are constrained by a lower bound or set in a monetary union.</p><p><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.70102">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Factor Analysis for Large Nonstationary Panels with Endogenous Missingness and Applications to Causal Inference]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07616</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07616</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 49.4 ｜ 上线 2026-11-30（1 天前）</p><p>This paper studies the imputation and inference for large-dimensional nonstationary panel data with general missing observations. Our novel method, within-transform-principal component analysis (wi-PCA), transforms the data under endogenous missingness to remove nonstationarities and heterogeneous mean effects before estimating an approximate latent factor structure with PCA. This within-transformation is equivalent to estimating two-way nonstationary fixed effects separately from the latent factor structure. Our approach allows for one of the most general and broadly applicable models for data generation and missing patterns in the factor modeling literature. We provide entry-wise inferential theory for the values imputed with wi-PCA. The key application of wi-PCA is the estimation of counterfactuals on causal panels, where we allow for two-way endogenous treatment effects, time trends, and general latent confounders. In an empirical study of the liberalization of marijuana, we show that wi-PCA yields more accurate estimates of treatment effects and more credible economic conclusions compared with its two special cases of conventional difference-in-differences and PCA. This paper has been accepted by Will Cong for the Virtual Special Issue on AI for Finance and Business Decisions. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07616 .</p><p><a href="http://dx.doi.org/10.2139/ssrn.4823360">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.06457</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.06457</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 47.2 ｜ 上线 2026-11-30（1 天前）</p><p>In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets. This paper was accepted by Wolfram Wiesemann, data science. Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen). Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .</p><p><a href="https://arxiv.org/pdf/2405.06866">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[A Sparsity Test of the Factor Loading Matrix: A Diagnostic Tool in Asset Pricing]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag102</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag102</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 48.9 ｜ 上线 2026-11-29（2 天前） · 在线 2026-11-30</p><p>Abstract We propose a novel test for sparsity in the factor loading matrix of characteristic-based asset pricing models. The test assesses whether cross-sectional return comovement can be explained by a small number of factors or requires a high-dimensional factor structure. Applying the test to a broad range of models, we find that at least 15 to 110 factors are needed, far exceeding conventional expectations. Our findings provide strong evidence against sparsity in factor loading matrices and challenge the prevailing view that a few factors suffice to explain asset returns, highlighting the importance of rich factor structures in asset pricing.</p><p><a href="https://doi.org/10.2139/ssrn.4730259">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[The Polarization Paradox: Why More Connections Can Divide Us]]></title>
