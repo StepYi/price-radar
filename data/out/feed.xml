@@ -6,7 +6,79 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:57:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:25:51 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Financial Twins: Adapting Long-Term Contract Designs to New Electricity Systems]]></title>
+      <link>https://doi.org/10.1177/01956574261506122</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261506122</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 61.1 ｜ 上线 2026-12-22（1 天前）</p><p>The energy transition requires investments in low-carbon generation and storage, but risk-averse, private investors face growing, hard-to-hedge risks in incomplete electricity markets. Hybrid market designs that add Capacity Remuneration Mechanisms, Contracts for Difference (CfDs) and other instruments improve risk sharing, but their efficiency in systems with high shares of renewables and storage remains under-quantified. This paper fills this gap by introducing Financial Twins: financial contracts that generalise Financial CfDs to all assets – including storage and demand – and replicate each asset’s profit stream. We show that a hybrid power market design with one Financial Twin per technology is first-best in a two-stage stochastic equilibrium model with investment and contracting under uncertainty followed by spot trading. In an application to the Spanish market, we rank instruments using Shapley values and find that Financial Twins for generation and demand create more value than those for storage, suggesting policy priority for these technologies. JEL Classification: C72, Noncooperative Games; C73, Stochastic and Dynamic Games; Evolutionary Games; Repeated Games; D81, Criteria for Decision-Making under Risk and Uncertainty; Q41, Energy: Demand and Supply; Prices</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Reduction in CO2 emissions from energy use of residential buildings: Cost estimate and policy design]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109768</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109768</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 46.8 ｜ 上线 2026-12-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion]]></title>
+      <link>https://doi.org/10.1111/jofi.70111</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70111</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 44.2 ｜ 上线 2026-12-22（1 天前） · 在线 2026-12-21</p><p>ABSTRACT Financial institutions facilitate access to financing not only by providing funding, but also by acting as monitors of securities issuers. When an issuer&#x27;s default damages the reputation of its monitor, contagion may spread to other securities sharing the same monitor. This paper empirically documents that shared monitors can be an important source of contagion. Exploiting features of early sovereign bond markets (where underwriters acted as monitors of sovereigns) and new bond‐level data on defaults and prices, I find significant contagion: There is an additional 43% pass‐through of a defaulting bond&#x27;s price decline to nondefaulting bonds when sharing an underwriter.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Synergistic effects of carbon trading and digital infrastructure pilots on urban energy intensity: A double machine learning analysis of Chinese cities]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109780</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109780</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 40.4 ｜ 上线 2026-12-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Supply-chain spillovers of carbon market regulation: Evidence from corporate cost of debt]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109784</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109784</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.9 ｜ 上线 2026-12-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Investor activism and the green transition]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104427</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104427</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2026-12-22（1 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Firm export, energy performance and pro-environmental initiatives in transition economies]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109774</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109774</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Multi-objective optimization of provincial direct air capture task allocation in China: synergies and trade-offs among efficiency, environment and equity]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109775</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109775</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-22（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A China shock in cattle markets: Evidence from Brazil]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103243</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103243</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 27.9 ｜ 上线 2026-12-22（1 天前） · 期号 2027-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Policy mix and employment effects in the green and digital transition: Evidence from low-carbon pilot cities and big data comprehensive pilot zones]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109782</link>
@@ -1320,30 +1392,6 @@
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 31.5 ｜ 上线 2026-12-02（3 天前）</p><p>When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions. This paper was accepted by Dmitri Kuksov, marketing. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .</p><p><a href="https://doi.org/10.2139/ssrn.4936056">开放获取全文</a></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Market-based storage dispatch and capacity accreditation in electricity markets]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109739</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109739</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 47.9 ｜ 上线 2026-12-02（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Who predicts whom? A lead-lag analysis of industry stocks and commodities]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109747</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109747</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 41.4 ｜ 上线 2026-12-02（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?]]></title>
-      <link>https://doi.org/10.1287/mnsc.2023.04262</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.04262</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-02（0 天前）</p><p>In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios. This paper was accepted by Jeannette Song, operations management. Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[AMERICAN FINANCE ASSOCIATION]]></title>
       <link>https://doi.org/10.1111/jofi.70057</link>
       <guid isPermaLink="false">crossref:10.1111/jofi.70057</guid>
@@ -1416,46 +1464,6 @@
       <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-01（3 天前）</p><p>Giorcelli (2019) studies a management training program in post-WWII Italy, claiming it was limited to five Italian provinces and allowed 1,275 managers to participate in study trips to the United States. Drawing on the secondary literature and the archives cited in the paper, I find no evidence supporting these claims: The program was substantially smaller, with no sign of geographic limitation. The archival records on the participating firms and individuals could not be located. Several images of 1950s documents provided by the author in response to this comment show features of digital typesetting; in one, the letterforms match a computer font. (JEL D24, M11, M53, N34, N64, N74, O33)</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08402</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08402</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 41.9 ｜ 上线 2026-12-01（1 天前）</p><p>Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .</p><p><a href="https://doi.org/10.2139/ssrn.5009572">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation]]></title>
-      <link>https://doi.org/10.1257/aer.20230586</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20230586</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 38.2 ｜ 上线 2026-12-01（1 天前）</p><p>Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)</p><p><a href="https://documents.worldbank.org/curated/en/589171637156811373/pdf/Becoming-Legible-to-the-State-The-Role-of-Identification-and-Collection-Capacity-in-Taxation.pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures]]></title>
-      <link>https://doi.org/10.1257/aer.20231366</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20231366</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 37.4 ｜ 上线 2026-12-01（1 天前）</p><p>We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.03138</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03138</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.2 ｜ 上线 2026-12-01（1 天前）</p><p>Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection. This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis. Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The economics and psychology of carbon tax acceptance: Evidence from a randomized survey experiment]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103454</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103454</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 35.3 ｜ 上线 2026-12-01（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0095069626001749/pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Data-Innovation Complementarity and Firm Growth]]></title>
       <link>https://doi.org/10.1287/mnsc.2025.05255</link>
       <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05255</guid>
@@ -1478,22 +1486,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.8 ｜ 上线 2026-11-30（5 天前）</p><p>This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market. This paper was accepted by Raphael Thomadsen, marketing. Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Higher education expansion and regional carbon intensity in China: Evidence on local educational capacity]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109742</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109742</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 37.5 ｜ 上线 2026-11-30（2 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.7123268">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Last Mile of Monetary Policy: Inattention, Reminders, and the Refinancing Channel]]></title>
-      <link>https://doi.org/10.1111/jofi.70102</link>
-      <guid isPermaLink="false">crossref:10.1111/jofi.70102</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Finance]]></category>
-      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 35.3 ｜ 上线 2026-11-30（2 天前）</p><p>ABSTRACT We test whether targeted communication can reduce attention frictions that inhibit monetary policy transmission to the household sector. Analyzing a field experiment with 12,000 Irish households, we find that the most effective reminder letter and disclosure treatment increases refinancing by 76%, from 8.9% to 15.7%, in contrast to small effects of disclosure design alone. Extending a model of inattentive financial decision‐making with experimental treatment effects, we estimate reminders increase borrower attentiveness by over 60%. Our results illustrate that direct communication can stimulate borrower consumption even when policy rates are constrained by a lower bound or set in a monetary union.</p><p><a href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.70102">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[The Polarization Paradox: Why More Connections Can Divide Us]]></title>
