@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:34:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:42:49 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[0DTE Option Pricing]]></title>
+      <link>https://doi.org/10.1111/jofi.70112</link>
+      <guid isPermaLink="false">crossref:10.1111/jofi.70112</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Finance]]></category>
+      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 69.9 ｜ 上线 2026-12-24（1 天前） · 在线 2026-12-23</p><p>ABSTRACT We provide a local‐in‐time pricing approach, relying on Edgeworth‐like expansions of the return characteristic function, explicitly suited to value ultra‐short‐tenor options. The expansions yield skewness and kurtosis adjustments that depend on the underlying nonaffine return characteristics in closed form. We document significant improvements in the pricing and hedging of zero‐days‐to‐expiry (0DTE) options as compared to state‐of‐the‐art models. By estimating structurally 0DTE‐based return and variance risk premia, we also offer suggestive evidence of nearly instantaneous predictability.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Geopolitical risk, corporate carbon emissions, and firm value: international evidence]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109778</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109778</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 55.7 ｜ 上线 2026-12-24（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Dancing to the Same Tune: Commonality in Securities Lending Fees]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07802</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07802</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 48.6 ｜ 上线 2026-12-24（1 天前）</p><p>We document the existence of commonality in equity lending fees and show that it represents an important limit to arbitrage. The common component of loan fees explains a large share of variation in borrowing costs, and high loan fees are especially sensitive to this common component. Loan fee commonality is associated with several asset pricing and macroeconomic variables, suggesting that it reflects economically meaningful states of the world. We further document a strong relationship between systematic loan fee volatility and both low future returns and reduced price efficiency. Decomposing loan fee commonality into demand and supply components reveals that both forces contribute materially to systematic movements in borrowing costs, validating a fee-based measurement approach that naturally aggregates information from both sides of the lending market. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07802 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Aggregated Equity Risk Premium]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.01613</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01613</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 48.6 ｜ 上线 2026-12-24（1 天前）</p><p>This paper introduces a bottom-up approach to predicting the equity risk premium that first estimates expected returns on individual stocks before aggregating them to the market level. Traditional approaches aggregate firm-level predictors before forecasting, discarding the conditional variation that makes firm-level prediction powerful. Our deep-learning combination forecast (DLCF) avoids this information loss by averaging stock-level return predictions from neural networks of varying complexity, trained on a comprehensive two-dimensional feature set of postpublication firm-level characteristics and macroeconomic variables. The DLCF achieves an out-of-sample [Formula: see text] of 2.74% from 2000 to 2021, a period over which standard aggregate predictors and their combinations largely fail to beat the historical average. A simple DLCF-based market-timing strategy yields a net cumulative return more than double that of buy-and-hold, with gains concentrated during economic downturns and high-friction regimes. This paper was accepted by Kay Giesecke, finance. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2025.01613 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.05405</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05405</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.6 ｜ 上线 2026-12-24（1 天前）</p><p>We study how cookie-consent design affects consumer welfare using a framed field experiment that randomizes consent banners. We examine three margins: visual nudges, defaults when users dismiss banners, and whether consent is set at the website or browser level. Visual changes have little effect, but deliberate obstruction such as hiding “reject all” substantially shifts choices. Because many users close banners, welfare depends on both the website default and users’ beliefs about defaults. We estimate a model of consumer choice. The model estimates show that, when consent is requested on a site-by-site basis, the optimal design eliminates obstructions and aligns defaults with the majority preference. Relative to this optimum, typical U.S. consent practices cost 20% of surplus through obstruction, and typical European Union consent practices decrease surplus by 6%. Correcting users’ beliefs about website default raises surplus by 15% compared with the optimal site-by-site consent. The largest welfare gains, however, come from replacing site-by-site consent with browser-level consent as this helps consumers avoid the time costs of making repeated consent decisions. This paper was accepted by Duncan Simester, marketing. Funding: This work was supported by the Internet Society Foundation [Grant G-202110-05094] and Boston University’s Digital Business Institute. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05405 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Taking It Easy: Choosing Practice of Suboptimal Difficulty]]></title>
+      <link>https://doi.org/10.1287/mnsc.2022.04076</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2022.04076</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-12-24（1 天前）</p><p>New technologies increase opportunities and pressures to learn new skills. Research on “desirable difficulties” has shown, however, that learners are often poor judges of the efficacy of alternative strategies for learning—for example, they fail to appreciate that spacing experiences with a task out over time will enhance learning. Focusing specifically on task difficulty, we examine whether learners choose tasks of appropriate difficulty to maximize learning, and if not—as we find—why they fail to do so. Study 1 (n = 1,810) shows that easy practice is the most common choice in a mirror-tracing task, even though hard practice produces better postpractice performance. Study 2 (n = 1,916), which varies the financial returns to task performance, finds little evidence that effort aversion is the main driver of suboptimal choice of practice tasks. Studies 3 (n = 1,164) and 4 (n = 1,449) show that, on average, participants believe easier practice will produce better performance, contrary to the actual returns to difficulty. When judging others’ practice rather than their own, most participants also fail to identify hard practice as most effective, and their explanations are consistent with mistaking subjective fluency for learning (Study 5; n = 278). Experimentally shifting beliefs about the returns to hard practice increases hard-practice choice, providing causal evidence that beliefs shape practice decisions (Study 6; n = 723). Finally, allowing learners to adjust difficulty over time does not lead to greater performance improvements than practicing with hard tasks from the start (Study 7; n = 760). This paper was accepted by Yan Chen, behavioral economics and decision analysis. Funding: A. L. Duckworth acknowledges support from the Walton Family Foundation. The authors thank the Wharton Behavioral Lab for financial support for this research. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2022.04076 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Introduction and Personal Reflections]]></title>
+      <link>https://doi.org/10.1177/01956574261516416</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261516416</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 31.1 ｜ 上线 2026-12-24（1 天前）</p><p>This Introduction reflects on Stephen Littlechild’s contribution to economics, regulation and public policy over a career spanning more than six decades and introduces the papers collected in this Special Issue in his honour. It argues that a consistent feature of Littlechild’s work has been a concern to understand how markets, firms, consumers and regulatory institutions actually operate, rather than to begin from predetermined institutional solutions. This disposition can be seen in his early theoretical and operational research, his engagement with Austrian ideas of competition as a discovery process, his development and application of incentive regulation, his advocacy of competition in electricity generation and retail supply and his later exploration of customer involvement and negotiated settlements. Drawing also on personal recollections and the experiences of colleagues, the Introduction highlights Littlechild’s intellectual curiosity, pragmatism and willingness to reconsider established approaches in the light of experience. The ten papers in the Special Issue develop different aspects of this legacy, including competition and market design, incentive regulation and benchmarking, consumer participation, negotiated settlement, transmission investment and the use of artificial intelligence to preserve and apply an economist’s accumulated body of thought. JEL Classification: B31, History of Economic Thought: Individuals; L51, Economics of Regulation; L94, Electric Utilities; L43, Legal Monopolies and Regulation or Deregulation</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Bargaining Under Monopoly: Negotiated Settlement, Customer Bargaining and Australian Energy Networks]]></title>
+      <link>https://doi.org/10.1177/01956574261512983</link>
+      <guid isPermaLink="false">crossref:10.1177/01956574261512983</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[The Energy Journal]]></category>
+      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-24（1 天前）</p><p>This paper examines whether negotiated settlement could have a larger role to play in the economic regulation of Australian energy networks. Settlement is a form of regulatory contracting, not deregulation. It is likely to be valuable where the gains from revealing customer preferences, trading across interdependent issues, securing commitment and adapting over time exceed the costs of representation, negotiation, verification and public-interest approval. Experience at FERC, in Florida, in Canada, in Australian access regimes, in GB energy and in Scottish water suggests that settlement requires capable representation, a credible adjudicative fallback and a regulator willing to review packages rather than relitigate every component. Australia’s Better Resets process has moved in a useful direction, but engagement is not the same as bargaining. The paper therefore proposes a cautious Australian pilot, beginning with agreed facts and partial settlements before any full revenue-package settlement is attempted. JEL Classification : L51, Economics of Regulation; L94, Electric Utilities; L95, Gas Utilities; Pipelines; Water Utilities; K23, Regulated Industries and Administrative Law; D23, Organisational Behaviour; Transaction Costs; Property Rights</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Enhancing predictive selection of sell-side analyst reports via learning to rank and reinforcement learning]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.007</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.007</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.4 ｜ 上线 2026-12-24（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The effect of air pollution on GDP: evidence from India]]></title>
+      <link>https://doi.org/10.1016/j.jeem.2026.103465</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103465</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
+      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 25.6 ｜ 上线 2026-12-24（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Marginal Curtailment and the Efficient Cost of Clean Electricity]]></title>
       <link>https://doi.org/10.1177/01956574261512988</link>
@@ -1272,52 +1352,12 @@
       <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 31.1 ｜ 上线 2026-12-05（1 天前）</p><p>ABSTRACT We introduce a novel classification‐based framework for predicting future winners and losers in the cross‐section of US stocks. Our approach builds upon the traditional Fama–MacBeth setup by extending it to a cross‐sectional smoothed‐parameter multinomial logit model. We investigate the predictive ability of various classical return‐based anomalies and find significant asymmetric effects between winners and losers, and time‐varying patterns in these predictive relationships. Our results demonstrate that portfolio strategies based on direct winner and loser forecasts generate higher long–short returns than the linear benchmark, generating 2.74% greater annualized returns over the whole sample. Moreover, the classification approach generates a monthly alpha of 1.06% with respect to the Fama–French five‐factor model, compared with an alpha of 0.77% for the linear benchmark. We further show that these enhancements largely stem from our framework&#x27;s ability to capture tail‐specific return effects, which is a perspective mechanically ruled out by traditional linear specifications.</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Price-Based Carbon Policy with Energy Storage]]></title>
-      <link>https://doi.org/10.1177/01956574261473491</link>
-      <guid isPermaLink="false">crossref:10.1177/01956574261473491</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[The Energy Journal]]></category>
-      <description><![CDATA[<p><strong>The Energy Journal</strong> ｜ 综合分 82.9 ｜ 上线 2026-12-05（0 天前） · 在线 2026-12-04</p><p>Policymakers are contending with designing mechanisms to decarbonize electricity systems. Economic theory suggests that, subject to structural assumptions, price-based mechanisms can be economically efficient means of achieving such goals. This paper examines the interplay among price-based carbon policy, market structure, and energy storage. Using a stylized two-period model and a Stackelberg framework, we compare a first-best central-planning solution to market outcomes if there is a perfectly competitive generation sector or if market power is exercised by the carbon-based-generation sector. A price-based mechanism can signal the social cost of carbon to carbon-based generation by increasing the private cost of emissions equally during all time periods. However, it distorts the incentives for efficient energy-storage use vis-à-vis a first-best central-planning outcome. Interestingly, this distortion persists even with a perfectly competitive electricity-supply sector, as energy-storage output shifts toward the off-peak period. Somewhat counterintuitively, a market structure wherein carbon-based generation exercises market power can yield an outcome that is closer to first best than perfect competition does, due to the propensity of the carbon-based generator to withhold its output to exercise market power, thereby attenuating the temporal incentive of energy-storage operations. Despite this finding, we do not advocate for the exercise of market power as a means of addressing the distortionary impact of price-based carbon policy. JEL Classification: C61, Optimization Techniques; Programming Models; Dynamic Analysis; C72, Noncooperative Games; C73, Stochastic and Dynamic Games; Evolutionary Games; Repeated Games; D21, Firm Behavior: Theory; D40, Market Structure, Pricing, and Design: General; D60, Welfare Economics: General; H23, Taxation and Subsidies: Externalities; Redistributive Effects; Environmental Taxes and Subsidies; L10, Market Structure, Firm Strategy, and Market Performance: General; L94, Electric Utilities; Q40, Energy: General</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Forecasting and the Information Flow in German Real Estate Markets ‐ A Transfer Entropy and Granger Causality Analysis]]></title>
-      <link>https://doi.org/10.1002/for.70232</link>
-      <guid isPermaLink="false">crossref:10.1002/for.70232</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 36.1 ｜ 上线 2026-12-05（0 天前） · 在线 2026-12-04</p><p>ABSTRACT This study examines information flows between different German real estate market indicators using both Granger causality tests and transfer entropy analysis. We analyze monthly time series data from January 2008 to May 2025, focusing on three time series—namely, the Europace House Price Index, Deutsche Hypo&#x27;s general real estate climate index (Immobilienklima), and the residential climate sub‐index (Wohnklima). Using the Toda–Yamamoto approach for Granger causality testing, we detect unidirectional linear causality from the residential climate index to house prices, while no significant relationship was found between the general real estate climate and prices. A transfer entropy analysis reveals a more complex bidirectional and nonlinear information flow structure: Here, we also find the strongest transfer from residential sentiment to house prices (TE = 0.1149, p = 0.0003). Above that, further information transfers are uncovered and discussed. Our findings demonstrate that residential market sentiment acts as a leading indicator for German house prices, with both methodologies confirming this central relationship while revealing different aspects of the underlying dynamics.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Energy inequality and deforestation in developing countries]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0140988326005967</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0140988326005967</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-05（0 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[2026 Management Science Service Awards]]></title>
       <link>https://doi.org/10.1287/mnsc.2026.servawards.v72.n12</link>
       <guid isPermaLink="false">crossref:10.1287/mnsc.2026.servawards.v72.n12</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 20.4 ｜ 上线 2026-12-04（8 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[A real-time framework for forecasting metal prices]]></title>
-      <link>https://doi.org/10.1016/j.ijforecast.2026.11.004</link>
-      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.004</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 56.8 ｜ 上线 2026-12-04（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Higher‐Moment Risk]]></title>
-      <link>https://doi.org/10.1111/jofi.70107</link>
-      <guid isPermaLink="false">crossref:10.1111/jofi.70107</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Finance]]></category>
-      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 38.5 ｜ 上线 2026-12-04（1 天前）</p><p>ABSTRACT We study time variation in the shape of the distribution of stock returns. In a global sample covering 17 countries, returns are more left‐skewed and fat‐tailed during good times than during bad times. This pattern creates procyclical variation in conditional tail risk, which is the risk of losing several conditional standard deviations of returns. The variation in higher‐moment risk is hard to reconcile with the idea that disaster risk is elevated in bad times, which is otherwise a basic premise of leading disaster‐based asset pricing models.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[How does digital transformation empower the green transition of listed healthcare companies? A persistent green innovation perspective]]></title>
@@ -1352,22 +1392,6 @@
       <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 27.1 ｜ 上线 2026-12-02（5 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.4024356">开放获取全文</a></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[A generalized argmax theorem]]></title>
-      <link>https://doi.org/10.1016/j.jeconom.2026.106357</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeconom.2026.106357</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Econometrics]]></category>
-      <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 31.7 ｜ 上线 2026-12-02（3 天前） · 在线 2027-02-01</p><p>The argmax theorem is a useful result for deriving the limiting distribution of estimators in many models. The conclusion of the argmax theorem states that the argmax of a sequence of stochastic processes converges in distribution to the argmax of a limiting stochastic process. This paper states a generalization of the argmax theorem that allows the maximization to take place over a sequence of subsets of the domain. If the sequence of subsets converges to a limiting subset, then the conclusion of the argmax theorem continues to hold. We demonstrate the usefulness of this generalization in three example models: estimating a structural break, estimating a parameter on the boundary of the parameter space, and estimating a weakly identified parameter. The generalized argmax theorem simplifies the proofs for existing results and can be used to prove new results in these literatures.</p><p><a href="https://arxiv.org/pdf/2209.08793">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Invitation to Search or Purchase? Optimal Multiattribute Advertising]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07404</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07404</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 31.5 ｜ 上线 2026-12-02（3 天前）</p><p>When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions. This paper was accepted by Dmitri Kuksov, marketing. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .</p><p><a href="https://doi.org/10.2139/ssrn.4936056">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[AMERICAN FINANCE ASSOCIATION]]></title>
       <link>https://doi.org/10.1111/jofi.70057</link>
       <guid isPermaLink="false">crossref:10.1111/jofi.70057</guid>
@@ -1400,22 +1424,6 @@
       <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.8 ｜ 上线 2026-12-01（6 天前）</p><p>Time Series Foundation Models have demonstrated that pretraining on diverse datasets enables effective transfer to new forecasting tasks. Classical methods like ARIMA, however, remain configured and trained independently for each series, discarding knowledge from previous experiments. Consequently, selecting and training an ARIMA configuration remains challenging and often relies on heuristic approaches based on in-sample goodnessof-fit measures. We propose MetaARIMA, a pretrained configuration policy based on metalearning that brings transfer learning to classical statistical forecasting at the configuration level rather than the model level. The policy learns from historical experiments which ARIMA configurations achieve top-quantile performance, and recommends promising candidates for new series while preserving interpretability and local estimation. At inference, it selects a diverse set of candidates via maximal marginal relevance and efficiently identifies the final configuration using successive halving. Experiments in a transfer learning setting, training on M4 and evaluating on M1, M3, and Tourism, show that MetaARIMA outperforms AutoARIMA and other classical methods while being more dataefficient. In a comparison with recent zero-shot foundation models, MetaARIMA remains competitive with Chronos2, Moirai2, and TimesFM. The experiments are publicly available at https://github.com/vcerqueira/experiments-metaarima.</p><p><a href="https://doi.org/10.1016/j.ijforecast.2026.11.003">开放获取全文</a></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Disentangling Exploration from Exploitation]]></title>
-      <link>https://doi.org/10.1257/aer.20241283</link>
-      <guid isPermaLink="false">crossref:10.1257/aer.20241283</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Economic Review]]></category>
-      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 31.7 ｜ 上线 2026-12-01（4 天前）</p><p>Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Strategic Uncertainty and Probabilistic Sophistication]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.08816</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08816</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.5 ｜ 上线 2026-12-01（4 天前）</p><p>This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty. This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis. Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka University Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .</p><p><a href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3782130">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Data-Innovation Complementarity and Firm Growth]]></title>
       <link>https://doi.org/10.1287/mnsc.2025.05255</link>
       <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05255</guid>
@@ -1430,14 +1438,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 28.3 ｜ 上线 2026-11-30（6 天前）</p><p>We examine how idiosyncratic product failures in the form of false-positive results affect the usage of novel screening technologies through both direct experience and social interactions. Screening technologies are frequently designed to detect high-consequence but low-probability events, which makes the technology’s benefits difficult to observe in the early stages of adoption. Our setting is a large-scale workplace screening initiative using rapid antigen tests (RATs) during the COVID-19 pandemic in Canada. At the time, RATs were a novel technology: inexpensive and fast, but with uncertain performance. Using rich data covering 200,271 individuals and more than one million tests, we analyze changes in propensity to screen after exposure to a false-positive result, either directly or through a coworker’s experience. Leveraging quasi-experimental variation in test outcomes, we find three main results. First, personally receiving a false positive leads to a persistent decline in screening. Second, indirect exposure to false positives through a coworker’s false positive decreases screening in smaller workplaces. Third, negative effects are significantly mitigated in workplaces that had recently experienced true positives, suggesting that salient local evidence of technology benefits offsets the perceived costs of failure. These findings suggest that rare but salient failures can reduce usage of novel screening technologies, even when such failures are predictable. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Social Sciences and Humanities Research Council of Canada. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02654 .</p><p><a href="https://doi.org/10.2139/ssrn.5331672">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.04384</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.04384</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 30.8 ｜ 上线 2026-11-30（5 天前）</p><p>This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market. This paper was accepted by Raphael Thomadsen, marketing. Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .</p>]]></description>
     </item>
     <item>
       <title><![CDATA[The Polarization Paradox: Why More Connections Can Divide Us]]></title>
