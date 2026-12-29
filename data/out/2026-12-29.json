@@ -1,0 +1,689 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 07:34:47",
+  "stats": {
+    "journals": 17,
+    "fetched": 328,
+    "candidates": 26,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 15,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 1,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 23,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 85,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 7,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 41,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 3,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 31,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 19,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 61,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 2,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 1,
+      "cap_relaxed": false,
+      "relaxed": true,
+      "filled": true,
+      "relaxed_pool": 5
+    },
+    "abstract_coverage": 0.346,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1016%2Fj.eneco.2026.109776%7C10.1016%2Fj.eneco.2026.109756%7C10.1016%2Fj.eneco.2026.109725%7C10.1016%2Fj.foodpol.2026.103254%7C10.1016%2Fj.jeconom.2026.106371%7C10.1016%2Fj.ijforecast.2026.11.008%7C10.1016%2Fj.ijforecast.2026.12.003&per-page=7&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1016/j.ijforecast.2026.12.003",
+      "doi": "10.1016/j.ijforecast.2026.12.003",
+      "title": "Isotonic Quantile Regression Averaging for uncertainty quantification of electricity price forecasts",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-01",
+      "journal": "International Journal of Forecasting",
+      "journal_display": "International Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Arkadiusz Lipiecki",
+        "Bartosz Uniejewski"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.ijforecast.2026.12.003",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 56.79,
+      "rank": 1,
+      "relevance_raw": 8.5,
+      "relevance_level": "strong",
+      "keywords": [
+        "price",
+        "electricity price",
+        "electricity"
+      ],
+      "reasons": [
+        "相关性 61/100（价格词 ×2题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 50/100（International Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecast）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [
+          "price",
+          "electricity price"
+        ],
+        "core_abstract": [],
+        "context_title": [
+          "electricity"
+        ],
+        "context_abstract": [],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.02851",
+      "doi": "10.1287/mnsc.2025.02851",
+      "title": "Mortgage Regulation in Segmented Housing Markets with Search Frictions",
+      "abstract": "This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Yushi Peng"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.02851",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 46.5,
+      "rank": 2,
+      "relevance_raw": 2.4,
+      "relevance_level": "medium",
+      "keywords": [
+        "price",
+        "prices",
+        "house price"
+      ],
+      "reasons": [
+        "相关性 17/100（价格词 ×0题名 / ×3摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（structural、counterfactual）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "price",
+          "prices",
+          "house price"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "structural",
+          "counterfactual"
+        ]
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.03443",
+      "doi": "10.1287/mnsc.2025.03443",
+      "title": "Homomorphic Encrypted Revenue Management",
+      "abstract": "We develop a novel homomorphic-encryption approach to dynamic personalized pricing for Generalized Linear Demand Models. In each period, the firm learns demand from past interactions and computes a price for the incoming customer. Our fully encrypted algorithm computes the incoming customer’s price from encrypted features, so the firm need not receive those features in plaintext. This differs from statistics-based methods in the literature, which protect historical customers by perturbing their reports, learned statistics, or subsequent prices but ordinarily computes the incoming customer’s price from that customer’s plaintext features. After the transaction, the customer’s feature vector, price, quantity, and the sufficient statistics used later in demand learning are stored as ciphertexts (the price and quantity of the incoming customer remain informative outputs observed by the firm during the customer’s own transaction). The ciphertexts generated from the incoming feature input and historical transaction records, together with their homomorphic evaluations, satisfy computational [Formula: see text]-indistinguishable differential privacy for any [Formula: see text] and sufficiently large security parameter [Formula: see text]. The fully encrypted algorithm achieves near-optimal regret [Formula: see text], matching nonprivate algorithms up to logarithmic factors, but incurs substantial computational overhead. We therefore develop a hybrid method that combines homomorphic encryption with noisy aggregate statistics, reducing computation while retaining lower regret than the statistics-based benchmark in our theoretical and numerical comparisons. The linear Hybrid algorithm also provides computational [Formula: see text] joint differential privacy against the pooled observation of other customers. The main body presents the linear model; online appendices extend the framework to generalized linear demand models and sparse high-dimensional features. Numerical experiments on synthetic data illustrate the privacy-revenue-computation trade-off. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03443 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Mojtaba Abdolmaleki",
+        "Ruslan Momot"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.03443",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 41.5,
+      "rank": 3,
+      "relevance_raw": 2.4,
+      "relevance_level": "medium",
+      "keywords": [
+        "price",
+        "prices",
+        "pricing"
+      ],
+      "reasons": [
+        "相关性 17/100（价格词 ×0题名 / ×3摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "price",
+          "prices",
+          "pricing"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.01867",
+      "doi": "10.1287/mnsc.2025.01867",
+      "title": "GSE Restrictions, Credit Supply, and Rental Market Spillovers",
+      "abstract": "In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01867 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Natee Amornsiripanitch",
+        "Philip Strahan",
+        "Song Zhang",
+        "Xiang Zheng"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.01867",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 38.64,
+      "rank": 4,
+      "relevance_raw": 1.6,
+      "relevance_level": "medium",
+      "keywords": [
+        "rent",
+        "rents"
+      ],
+      "reasons": [
+        "相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "rent",
+          "rents"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2026.00195",
+      "doi": "10.1287/mnsc.2026.00195",
+      "title": "The Dissemination of Short-Sellers’ Information",
+      "abstract": "Why would a savvy investor give away her edge? This paper examines the paradox of informed traders who publicly disclose superior information about firms. We develop a dynamic model in which a short-sighted, risk-averse and atomistic raider strategically decides whether to reveal her private information about a firm’s fundamentals. Under these conditions, we show that disclosure is optimal when the information is either positive or sufficiently negative, as doing so allows the raider to steer prices in her favor. Our analysis further highlights the central role of trading constraints in shaping disclosure incentives. When short-selling constraints are tight, the raider is less likely to disclose negative information; when she does, disclosure typically signals exceptionally bad news. These insights align with an empirical analysis of damning reports issued by dedicated short-bias funds between 2010 and 2021: the worse the information they convey and the tighter the constraints, the sharper the market reaction. This paper was accepted by Xavier Vives, finance. Funding: P. Colla acknowledges financial support from the BAFFI research center. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00195 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Paolo Colla",
+        "Paolo Vitale"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2026.00195",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 38.64,
+      "rank": 5,
+      "relevance_raw": 1.6,
+      "relevance_level": "medium",
+      "keywords": [
+        "price",
+        "prices"
+      ],
+      "reasons": [
+        "相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "price",
+          "prices"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.01358",
+      "doi": "10.1287/mnsc.2025.01358",
+      "title": "Goodbye My Friends and Goodbye My Career: Evidence from the Movie Industry",
+      "abstract": "This study analyzes the causal impact of professional network connections on individual career trajectories in project-based labor markets. Using comprehensive filmography and performance data from the U.S. movie industry (1995–2014), we exploit the exogenous timing of director and producer deaths as a network-disrupting shock. This identification strategy isolates variation in network size that is independent of an actor’s intrinsic ability. We find that losing such a connection leads to a 38% decline in subsequent annual movie output per actor. Given their pre-shock mean output of 0.21 movies per year, this corresponds to an annual reduction of approximately 0.08 movies. This negative effect disproportionately harms less productive actors and grows in magnitude in the years after the death shock. Our analyses identify two mechanisms driving this decline: job referrals and career mentorship. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Nanyang Technological University (Start-up Grant). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01358 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Xinlong Li",
+        "Andrew T. Ching"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.01358",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 37.93,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（identification、causal）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "identification",
+          "causal"
+        ]
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.05806",
+      "doi": "10.1287/mnsc.2024.05806",
+      "title": "Detecting Corporate Fraud with Noisy Labels",
+      "abstract": "Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional supervised models and heuristic label-cleaning approaches in out-of-sample prediction. It is particularly effective at identifying fraud involving core financial statement accounts, which is more difficult to detect and typically associated with longer disclosure delays. By explicitly accounting for partial observability created by regulatory disclosure lags, the model estimates ex ante fraud risk using only information available at the prediction date, providing a practical tool for investors, auditors, and regulators. This paper was accepted by D. J. Wu, information systems. Funding: This work was supported by the Australian Research Council [Grants DP240100277 and DP230101671]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05806 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Min Zhu",
+        "Liu Yang",
+        "Daniel Ahfock",
+        "You-Gan Wang",
+        "Geoffrey McLachlan"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.05806",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.43,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（prediction）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "prediction"
+        ]
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.08118",
+      "doi": "10.1287/mnsc.2024.08118",
+      "title": "Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies",
+      "abstract": "We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of compensation falls by 7 percentage points for women, whereas men’s share increases slightly. These differences are not explained by firm restatement risk, firm visibility, restatement severity, or market expectations about future performance. Our findings extend evidence on gender punishment gaps to settings where institutional features create strong incentives for performance-based evaluation. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08118 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Grace E. Arnold",
+        "Meredith E. Rhodes"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.08118",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.07,
+      "rank": 8,
+      "relevance_raw": 0.6,
+      "relevance_level": "strong",
+      "keywords": [
+        "future"
+      ],
+      "reasons": [
+        "相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "future"
+        ],
+        "method": []
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1002/for.70250",
+      "doi": "10.1002/for.70250",
+      "title": "Explainable Artificial Intelligence Driven Hybrid Modelling for Financial Market Return Movement Prediction",
+      "abstract": "ABSTRACT Financial market return direction forecasting remains a formidable challenge due to inherent non‐linearity, non‐stationarity, noise, and high‐dimensional feature spaces that exacerbate the curse of dimensionality and limit the adoption of black‐box models in regulated environments. This study proposes a multi‐stage hybrid forecasting framework that systematically integrates comprehensive feature engineering, importance‐guided feature selection using light gradient boosting machine (LGBM), a stacked tree ensemble architecture comprising random forest (RF), extreme gradient boosting (XGB), categorical boosting (CB), and LGBM as base learners with extra trees (ET) as the meta‐learner, and hierarchical SHAP‐based interpretability analysis. The framework is evaluated on six major global equity indices spanning developed and emerging markets: FTSE 100, SSEC, S&P 500, DAX, NYSE, and HSI. A rigorous experimental protocol employs time‐series‐aware cross‐validation and chronological hold‐out splits to preserve temporal order and prevent lookahead bias. The proposed framework consistently outperforms eleven baseline classifiers, with statistical significance confirmed through paired t ‐tests. Economic significance is validated through backtesting simulations employing a long‐short trading strategy, where the Stacking Hybrid generates superior risk‐adjusted returns while maintaining lower maximum drawdowns compared with buy‐and‐hold and alternative models. Robustness analysis across business cycles, bullish and bearish market regimes, and extended weekly and monthly forecasting horizons confirms predictive stability during periods of heightened volatility and uncertainty. SHAP‐based hierarchical explanations provide transparent attributions from base learners to the meta‐learner, aligning with established financial theory regarding the influence of momentum and oscillator indicators. The framework addresses the curse of dimensionality, enhances predictive performance, ensures rigorous temporal evaluation, and provides interpretable explanations, establishing it as a valuable tool for systematic trading, portfolio management, and risk assessment in practical financial applications.",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Journal of Forecasting",
+      "journal_display": "Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "John Kamwele Mutinda",
+        "Li Yong",
+        "Ma Rundong"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1002/for.70250",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 33.93,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 25/100（Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 100/100（forecasting、prediction、predictive、volatility）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "forecasting",
+          "prediction",
+          "predictive",
+          "volatility"
+        ]
+      },
+      "pushed_date": "2026-12-29"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.00881",
+      "doi": "10.1287/mnsc.2025.00881",
+      "title": "Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma",
+      "abstract": "Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or skip a safety check while backed up by a redundant automated operator. The paradigm minimizes cognitive and task demands while enabling systematic study across redundancy designs. We evaluate three systems: Serial (automation’s decision disclosed before the human decides), Parallel (disclosed afterward), and Serial-Reveal with verifiable case-level coverage. Across three studies (n = 967), Serial increased automation shirking and accident risk. Nevertheless, when given a choice between designs, most participants preferred and recommended the Serial system. In contrast, Parallel preserved independent engagement and reduced accident risk. When case-level coverage was made verifiable in Serial-Reveal, operators shifted effort to rounds with no automated checks, yielding the lowest accident risk observed. A simple opportunity-cost model explains these patterns: imperfect predecision safety signals lower the perceived marginal benefit of checking, shifting effort away, whereas postdecision or transparent designs sustain checking where it is most valuable. The findings show that opaque Serial designs can undermine redundancy. Serial-Reveal performed best with accurate, timely, and usable coverage disclosure. Without dependable disclosure, Parallel better preserves independent engagement. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00881 .",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2026-12-28",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Doron Cohen",
+        "Yefim Roth",
+        "Jörg Rieskamp",
+        "Markus Schöbel"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.00881",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 32.93,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-29"
+    }
+  ]
+}

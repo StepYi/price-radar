@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:11:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:34:47 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Isotonic Quantile Regression Averaging for uncertainty quantification of electricity price forecasts]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.12.003</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.12.003</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 56.8 ｜ 上线 2026-12-28（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Mortgage Regulation in Segmented Housing Markets with Search Frictions]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.02851</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.02851</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 46.5 ｜ 上线 2026-12-28（1 天前）</p><p>This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Homomorphic Encrypted Revenue Management]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.03443</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03443</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 41.5 ｜ 上线 2026-12-28（1 天前）</p><p>We develop a novel homomorphic-encryption approach to dynamic personalized pricing for Generalized Linear Demand Models. In each period, the firm learns demand from past interactions and computes a price for the incoming customer. Our fully encrypted algorithm computes the incoming customer’s price from encrypted features, so the firm need not receive those features in plaintext. This differs from statistics-based methods in the literature, which protect historical customers by perturbing their reports, learned statistics, or subsequent prices but ordinarily computes the incoming customer’s price from that customer’s plaintext features. After the transaction, the customer’s feature vector, price, quantity, and the sufficient statistics used later in demand learning are stored as ciphertexts (the price and quantity of the incoming customer remain informative outputs observed by the firm during the customer’s own transaction). The ciphertexts generated from the incoming feature input and historical transaction records, together with their homomorphic evaluations, satisfy computational [Formula: see text]-indistinguishable differential privacy for any [Formula: see text] and sufficiently large security parameter [Formula: see text]. The fully encrypted algorithm achieves near-optimal regret [Formula: see text], matching nonprivate algorithms up to logarithmic factors, but incurs substantial computational overhead. We therefore develop a hybrid method that combines homomorphic encryption with noisy aggregate statistics, reducing computation while retaining lower regret than the statistics-based benchmark in our theoretical and numerical comparisons. The linear Hybrid algorithm also provides computational [Formula: see text] joint differential privacy against the pooled observation of other customers. The main body presents the linear model; online appendices extend the framework to generalized linear demand models and sparse high-dimensional features. Numerical experiments on synthetic data illustrate the privacy-revenue-computation trade-off. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03443 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[GSE Restrictions, Credit Supply, and Rental Market Spillovers]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.01867</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01867</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-28（1 天前）</p><p>In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01867 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Dissemination of Short-Sellers’ Information]]></title>
+      <link>https://doi.org/10.1287/mnsc.2026.00195</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2026.00195</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-28（1 天前）</p><p>Why would a savvy investor give away her edge? This paper examines the paradox of informed traders who publicly disclose superior information about firms. We develop a dynamic model in which a short-sighted, risk-averse and atomistic raider strategically decides whether to reveal her private information about a firm’s fundamentals. Under these conditions, we show that disclosure is optimal when the information is either positive or sufficiently negative, as doing so allows the raider to steer prices in her favor. Our analysis further highlights the central role of trading constraints in shaping disclosure incentives. When short-selling constraints are tight, the raider is less likely to disclose negative information; when she does, disclosure typically signals exceptionally bad news. These insights align with an empirical analysis of damning reports issued by dedicated short-bias funds between 2010 and 2021: the worse the information they convey and the tighter the constraints, the sharper the market reaction. This paper was accepted by Xavier Vives, finance. Funding: P. Colla acknowledges financial support from the BAFFI research center. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00195 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Goodbye My Friends and Goodbye My Career: Evidence from the Movie Industry]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.01358</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01358</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 37.9 ｜ 上线 2026-12-28（1 天前）</p><p>This study analyzes the causal impact of professional network connections on individual career trajectories in project-based labor markets. Using comprehensive filmography and performance data from the U.S. movie industry (1995–2014), we exploit the exogenous timing of director and producer deaths as a network-disrupting shock. This identification strategy isolates variation in network size that is independent of an actor’s intrinsic ability. We find that losing such a connection leads to a 38% decline in subsequent annual movie output per actor. Given their pre-shock mean output of 0.21 movies per year, this corresponds to an annual reduction of approximately 0.08 movies. This negative effect disproportionately harms less productive actors and grows in magnitude in the years after the death shock. Our analyses identify two mechanisms driving this decline: job referrals and career mentorship. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Nanyang Technological University (Start-up Grant). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01358 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Detecting Corporate Fraud with Noisy Labels]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.05806</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.05806</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.4 ｜ 上线 2026-12-28（1 天前）</p><p>Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional supervised models and heuristic label-cleaning approaches in out-of-sample prediction. It is particularly effective at identifying fraud involving core financial statement accounts, which is more difficult to detect and typically associated with longer disclosure delays. By explicitly accounting for partial observability created by regulatory disclosure lags, the model estimates ex ante fraud risk using only information available at the prediction date, providing a practical tool for investors, auditors, and regulators. This paper was accepted by D. J. Wu, information systems. Funding: This work was supported by the Australian Research Council [Grants DP240100277 and DP230101671]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05806 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.08118</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08118</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.1 ｜ 上线 2026-12-28（1 天前）</p><p>We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of compensation falls by 7 percentage points for women, whereas men’s share increases slightly. These differences are not explained by firm restatement risk, firm visibility, restatement severity, or market expectations about future performance. Our findings extend evidence on gender punishment gaps to settings where institutional features create strong incentives for performance-based evaluation. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08118 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Explainable Artificial Intelligence Driven Hybrid Modelling for Financial Market Return Movement Prediction]]></title>
+      <link>https://doi.org/10.1002/for.70250</link>
+      <guid isPermaLink="false">crossref:10.1002/for.70250</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 33.9 ｜ 上线 2026-12-28（1 天前）</p><p>ABSTRACT Financial market return direction forecasting remains a formidable challenge due to inherent non‐linearity, non‐stationarity, noise, and high‐dimensional feature spaces that exacerbate the curse of dimensionality and limit the adoption of black‐box models in regulated environments. This study proposes a multi‐stage hybrid forecasting framework that systematically integrates comprehensive feature engineering, importance‐guided feature selection using light gradient boosting machine (LGBM), a stacked tree ensemble architecture comprising random forest (RF), extreme gradient boosting (XGB), categorical boosting (CB), and LGBM as base learners with extra trees (ET) as the meta‐learner, and hierarchical SHAP‐based interpretability analysis. The framework is evaluated on six major global equity indices spanning developed and emerging markets: FTSE 100, SSEC, S&amp;P 500, DAX, NYSE, and HSI. A rigorous experimental protocol employs time‐series‐aware cross‐validation and chronological hold‐out splits to preserve temporal order and prevent lookahead bias. The proposed framework consistently outperforms eleven baseline classifiers, with statistical significance confirmed through paired t ‐tests. Economic significance is validated through backtesting simulations employing a long‐short trading strategy, where the Stacking Hybrid generates superior risk‐adjusted returns while maintaining lower maximum drawdowns compared with buy‐and‐hold and alternative models. Robustness analysis across business cycles, bullish and bearish market regimes, and extended weekly and monthly forecasting horizons confirms predictive stability during periods of heightened volatility and uncertainty. SHAP‐based hierarchical explanations provide transparent attributions from base learners to the meta‐learner, aligning with established financial theory regarding the influence of momentum and oscillator indicators. The framework addresses the curse of dimensionality, enhances predictive performance, ensures rigorous temporal evaluation, and provides interpretable explanations, establishing it as a valuable tool for systematic trading, portfolio management, and risk assessment in practical financial applications.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00881</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00881</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.9 ｜ 上线 2026-12-28（1 天前）</p><p>Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or skip a safety check while backed up by a redundant automated operator. The paradigm minimizes cognitive and task demands while enabling systematic study across redundancy designs. We evaluate three systems: Serial (automation’s decision disclosed before the human decides), Parallel (disclosed afterward), and Serial-Reveal with verifiable case-level coverage. Across three studies (n = 967), Serial increased automation shirking and accident risk. Nevertheless, when given a choice between designs, most participants preferred and recommended the Serial system. In contrast, Parallel preserved independent engagement and reduced accident risk. When case-level coverage was made verifiable in Serial-Reveal, operators shifted effort to rounds with no automated checks, yielding the lowest accident risk observed. A simple opportunity-cost model explains these patterns: imperfect predecision safety signals lower the perceived marginal benefit of checking, shifting effort away, whereas postdecision or transparent designs sustain checking where it is most valuable. The findings show that opaque Serial designs can undermine redundancy. Serial-Reveal performed best with accurate, timely, and usable coverage disclosure. Without dependable disclosure, Parallel better preserves independent engagement. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00881 .</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Impact of Ownership Type on Electricity Distribution Utility Performance under Revenue Cap Regulation: Evidence Using Value for Money Perceptions of Swedish Consumers]]></title>
       <link>https://doi.org/10.1016/j.reseneeco.2026.101623</link>
@@ -1096,92 +1176,12 @@
       <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 26.4 ｜ 上线 2026-12-09（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Eliciting Expectations]]></title>
-      <link>https://doi.org/10.1111/jofi.70109</link>
-      <guid isPermaLink="false">crossref:10.1111/jofi.70109</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Finance]]></category>
-      <description><![CDATA[<p><strong>The Journal of Finance</strong> ｜ 综合分 42.4 ｜ 上线 2026-12-09（0 天前）</p><p>ABSTRACT We document how variation in question format used to elicit beliefs of percentage changes (e.g., return expectations) influences reported beliefs. We provide a ground truth distribution and vary whether participants directly report beliefs or build a distribution. Participants accurately report differences in means and volatilities irrespective of method. For levels , directly asking for means induces large positive bias and significant noise. Volatilities from confidence intervals are unreliable. Reporting full distributions yields more accurate means and volatilities. Our analysis highlights the validity and limitations of survey evidence for finance applications and helps researchers effectively design surveys and interpret their results.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Robust estimation of willingness-to-pay for environmental policies]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109746</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109746</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前） · 在线 2026-12-08</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Forecasting Japanese elections: A nonlinear machine-learning approach]]></title>
-      <link>https://doi.org/10.1016/j.ijforecast.2026.08.005</link>
-      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.08.005</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The livelihood impacts of Newcastle disease vaccine delivery: experimental evidence from Tanzania]]></title>
-      <link>https://doi.org/10.1002/ajae.70111</link>
-      <guid isPermaLink="false">crossref:10.1002/ajae.70111</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[American Journal of Agricultural Economics]]></category>
-      <description><![CDATA[<p><strong>American Journal of Agricultural Economics</strong> ｜ 综合分 30.0 ｜ 上线 2026-12-09（0 天前） · 在线 2026-12-08</p><p>Abstract Poultry farming is widely regarded as a low‐cost, high‐reward opportunity for rural households in Africa. A major constraint in smallholder poultry production is Newcastle disease. We use a cluster randomized controlled trial to evaluate the impact of facilitating access to Newcastle disease vaccination for smallholders in Tanzania, based on a community‐vaccinator delivery strategy. Although levels of Newcastle disease vaccination declined during the trial, overall our intervention increased the uptake of Newcastle disease vaccines, which reduced chicken mortality, increased average flock size by 12%–16%, increased chicken consumption and income from chicken sales, and increased the average number of meals consumed per day. However, this did not translate into improvements in other nutrition outcomes or noticeable increases in overall household income. Chickens are also not used as a pathway to other business or economic activities. Instead, they are a flexible asset and are sold to meet predicted and unexpected cash needs. Overall, we find small impacts on poverty as measured using the Poverty Probability Index for Tanzania, though poultry production remains a small‐scale, low‐input backyard activity. We document two additional notable findings. First, the intervention invites some husbands to displace their spouses as the main reported chicken manager. Second, it was difficult to incentivize community‐vaccinators to continue delivering services. The adoption level in treatment villages drops from 63% in the first vaccination round to 40% after six rounds of vaccination.</p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Hydrogen infrastructure, fuel cell electric vehicles, and indirect network effects: Evidence from Japan]]></title>
       <link>https://doi.org/10.1016/j.reseneeco.2026.101621</link>
       <guid isPermaLink="false">crossref:10.1016/j.reseneeco.2026.101621</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Resource and Energy Economics]]></category>
       <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 33.1 ｜ 上线 2026-12-08（3 天前）</p><p>Contrary to expectations in business and policy circles, progress in the adoption of fuel cell electric vehicles (FCEVs) and the expansion of hydrogen charging stations (HCSs) has been slow in developed countries, raising concerns about the viability of hydrogen mobility. To address this challenge, this study examines the indirect network effects in Japan’s FCEV market. We estimate the impact of HCS deployment on FCEV adoption using vehicle registration data from 2013 to 2020 and a staggered difference-in-differences research design. Additionally, we assess the effect of FCEV stock on HCS deployment using a system generalized method of moments estimator in a dynamic panel model. The results indicate positive and statistically significant indirect network effects on both sides of the market; however, the size of the network effects remains insufficient to generate positive feedback loops. Weak indirect network effects are also reflected in event-study results, demonstrating that the effect of HCS deployment on FCEV adoption diminishes over time. Our study suggests that developing HCS networks at an early stage is financially unsustainable without strong demand-side growth. This study broadens the understanding of zero-emission vehicle markets by providing the first evidence on indirect network effects in the FCEV market, while highlighting key distinctions from the battery electric vehicle market.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Mismatch by design? Imbalance penalty parameters in electricity markets]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109749</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109749</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-08（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.5384198">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag107</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag107</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 38.1 ｜ 上线 2026-12-08（1 天前）</p><p>Abstract We analyze the effects of capital controls on corporate debt and associated real effects. For identification, we exploit a tax on foreign currency (FX) debt inflows in Colombia, the Global Financial Crisis, and firm-level and loan-level administrative data sets. Around the policy change, capital controls reduce FX debt inflows. Firms that borrowed FX from foreign banks cannot fully substitute FX debt with local debt, thereby reducing total corporate debt and imports in the boom. However, results suggest that, by preemptively reducing corporate debt, capital controls boost exports during the subsequent Global Financial Crisis, especially for financially constrained firms. Moreover, capital controls do not alter credit allocation across differently productive firms.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Approximating Choice Data by Discrete Choice Models]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.01286</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.01286</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.2 ｜ 上线 2026-12-08（1 天前）</p><p>Random-coefficient discrete choice models, including mixed logit, are commonly used in empirical choice analysis for their ability to capture rich substitution patterns with applications in demand prediction, revenue management, and merger analysis. We ask when these models are sufficiently flexible to approximate any nonparametric random utility model arbitrarily well across choice sets. We show that the necessary and sufficient condition is the affine independence of the characteristic vectors. When the condition fails, we identify strict preference rankings that are difficult to approximate and propose algorithms to quantify the resulting approximation error. Applying the framework to a data set on DVD sales, we show that widely used random-coefficient models substantially restrict substitution patterns and may lead to suboptimal assortment decisions. We offer practical guidance for diagnosing and mitigating these problems. This paper was accepted by Aurelien Baillon, behavioral economics and decision analysis. Funding: K. Saito acknowledges the financial support of the National Science Foundation [Grant SES-1919263]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01286 .</p><p><a href="https://arxiv.org/pdf/2205.01882">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Social Media, Music Consumption, and Cross-Platform Spillover Effects]]></title>
-      <link>https://doi.org/10.1287/mnsc.2024.07720</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07720</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 36.2 ｜ 上线 2026-12-08（1 天前）</p><p>Platforms allow users to consume digital content such as music or videos, but at the same time, they may also play a vital role in popularizing content that users consume through other platforms or channels. In this paper, we study the spillover effects of Universal Music Group’s (Universal’s) withdrawal of its licenses from TikTok in early 2024 on consumption of its songs on Spotify. Using as a control group songs by Sony and Warner that continued to be on TikTok, we demonstrate a decline in streams of Universal songs on Spotify. We suggest that this pattern is a result of platform complementarities: users discover songs on TikTok, which then increases streams on Spotify. To support this interpretation, we show that the frequency of identification of Universal songs on Shazam, a music discovery app, declined following the withdrawal and that newer songs, which benefit more from incremental exposure, experienced a stronger decline, both consistent with TikTok serving as a promotional channel. Our results point to the role of platform complementarities in popularizing digital content and demonstrate spillover effects between platforms. This paper was accepted by J. P. Dube, marketing. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07720 .</p><p><a href="https://doi.org/10.2139/ssrn.4959753">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Domestic Climate Policy and Cross-Border Lending]]></title>
-      <link>https://doi.org/10.1287/mnsc.2025.03376</link>
-      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.03376</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Management Science]]></category>
-      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 35.8 ｜ 上线 2026-12-08（1 天前）</p><p>We document that banks respond to higher domestic climate policy stringency by extending relatively more cross-border lending. Using loan fixed effects to control for loan demand, we find that the positive effect increases as the borrower country becomes less stringent and is absent if the borrower country is more stringent, consistent with a race to the bottom. Furthermore, climate policy stringency decreases loan supply to domestic borrowers with high carbon risk while increasing loan supply to high-risk borrowers abroad. Our results suggest that cross-border lending enables lenders to exploit the lack of global coordination in climate policies. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03376 .</p><p><a href="https://doi.org/10.2139/ssrn.4075737">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Understanding carbon leakage]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103457</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103457</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 34.5 ｜ 上线 2026-12-08（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Crop diversity as natural insurance against drought: Evidence from rural Uganda]]></title>
