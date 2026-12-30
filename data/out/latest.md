@@ -1,203 +1,138 @@
-# 价格研究日报 · 2026-12-29
+# 价格研究日报 · 2026-12-30
 
-> 覆盖 17 本顶刊 ｜ 抓取 328 篇 ｜ 新候选 26 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-29 07:34:47
+> 覆盖 17 本顶刊 ｜ 抓取 336 篇 ｜ 新候选 26 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-30 06:59:36
 
-## 1. Isotonic Quantile Regression Averaging for uncertainty quantification of electricity price forecasts
+## 1. Unlocking CCUS-ready coal power investments: a spatial real options approach
 
-**International Journal of Forecasting** · 上线 2026-12-28（1 天前） · T2 · Arkadiusz Lipiecki、Bartosz Uniejewski · 综合分 **56.8** · 强相关
+**Energy Economics** · 上线 2026-12-29（1 天前） · T2 · Yun-Long Zhang、Jia-Ning Kang、Lan-Cui Liu、Yi-Zhuo Ji 等 6 人 · 综合分 **55.7** · 中等相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
-标签：`price` `electricity price` `electricity`
+标签：`option` `options` `coal`
 
 **为什么推荐**
 
-- 相关性 61/100（价格词 ×2题名 / ×0摘要；商品期货词 ×1题名）
-- 期刊权重 50/100（International Journal of Forecasting）
+- 相关性 54/100（价格词 ×0题名 / ×0摘要；商品期货词 ×3题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109792)
+
+---
+
+## 2. Robot installations and industrial CO2 emissions in Europe: Evidence from wavelet analysis and machine learning
+
+**Energy Economics** · 上线 2026-12-29（1 天前） · T2 · Muhammad Waqas Khalid、Lea Nicita · 综合分 **49.3** · 中等相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+标签：`emission` `emissions`
+
+**为什么推荐**
+
+- 相关性 36/100（价格词 ×0题名 / ×0摘要；商品期货词 ×2题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（machine learning）
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109795)
+
+---
+
+## 3. Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact
+
+**Management Science** · 上线 2026-12-29（1 天前） · T1 · Bin Li、Megan Zhang · 综合分 **44.0** · 强相关
+
+标签：`oil` `carbon` `emission` `emissions`
+
+**摘要**
+
+How does policy uncertainty influence resource extraction and its environmental consequences? We examine this question by exploiting the 2020 Supreme Court decision in McGirt v. Oklahoma, which substantially increased policy uncertainty in eastern Oklahoma while leaving the western part of the state unaffected. Using a difference-in-differences design, we find that drilling activity and oil production rose substantially following the ruling, suggesting that firms accelerated extraction under heightened uncertainty. High-resolution spatial emissions data reveal significant environmental costs: both methane and carbon dioxide emissions increased, as did emission intensity, indicating that environmental performance deteriorated even after accounting for higher output. Despite this surge in production, local residents obtained only modest economic benefits in employment and per capita income, whereas public health outcomes worsened. Our findings suggest that policy uncertainty can motivate firms to prioritize short-term economic gains over environmental performance. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.07354 .
+
+**为什么推荐**
+
+- 相关性 17/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 25/100（difference in differences）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07354)
+
+---
+
+## 4. The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies
+
+**Management Science** · 上线 2026-12-29（1 天前） · T1 · Chen Wang、Gregory Weitzner · 综合分 **43.3** · 中等相关
+
+标签：`yield` `yields` `future`
+
+**摘要**
+
+An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the consensus. This optimism leads to lower initial yields and lower subsequent returns for newly issued bonds. Firms respond to this mispricing by increasing their debt, leverage, and investment, where the effects are concentrated among rated firms. Finally, rating agencies become more optimistic as their head economists’ property values increase. Our analysis shows how subjective beliefs drive aggregate financing and investment behavior through mispricing in credit markets. This paper was accepted by Camelia Kuhnen, finance. Funding: C. Wang acknowledges financial support from a Whitebox Advisors research grant from the International Center for Finance at Yale School of Management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08847 .
+
+**为什么推荐**
+
+- 相关性 16/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
+- 期刊权重 70/100（Management Science）
 - 时效 93/100（上线 1 天前）
 - 方法匹配 25/100（forecast）
-
-[DOI / 原文](https://doi.org/10.1016/j.ijforecast.2026.12.003)
-
----
-
-## 2. Mortgage Regulation in Segmented Housing Markets with Search Frictions
-
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Yushi Peng · 综合分 **46.5** · 中等相关
-
-标签：`price` `prices` `house price`
-
-**摘要**
-
-This paper investigates how mortgage regulation affects demand, house prices, and liquidity in segmented housing markets with search frictions. Using unique transaction data from China, I estimate a structural model of home listing, selling, and purchasing for heterogeneous housing products that captures the housing market microstructure. Through counterfactual experiments, I quantify the impact of changes in mortgage credit conditions on house prices and market liquidity. The results show that mortgage credit tightening has asymmetric effects across housing segments: demand shifts away from larger and urban properties toward smaller and suburban ones, and market frictions amplify these cross-segment spillovers. The findings suggest that policies designed to stabilize housing markets may also affect affordability at the lower end. This paper was accepted by Tomasz Piskorski, finance. Funding: This work was supported by the Swiss National Science Foundation [Grant P2ZHP1_199478]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02851 .
-
-**为什么推荐**
-
-- 相关性 17/100（价格词 ×0题名 / ×3摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 50/100（structural、counterfactual）
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.02851)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.08847)
 
 ---
 
-## 3. Homomorphic Encrypted Revenue Management
+## 5. Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny
 
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Mojtaba Abdolmaleki、Ruslan Momot · 综合分 **41.5** · 中等相关
+**Management Science** · 上线 2026-12-29（1 天前） · T1 · Shirley Tang · 综合分 **40.8** · 中等相关
 
-标签：`price` `prices` `pricing`
+标签：`rent` `rents` `shale`
 
 **摘要**
 
-We develop a novel homomorphic-encryption approach to dynamic personalized pricing for Generalized Linear Demand Models. In each period, the firm learns demand from past interactions and computes a price for the incoming customer. Our fully encrypted algorithm computes the incoming customer’s price from encrypted features, so the firm need not receive those features in plaintext. This differs from statistics-based methods in the literature, which protect historical customers by perturbing their reports, learned statistics, or subsequent prices but ordinarily computes the incoming customer’s price from that customer’s plaintext features. After the transaction, the customer’s feature vector, price, quantity, and the sufficient statistics used later in demand learning are stored as ciphertexts (the price and quantity of the incoming customer remain informative outputs observed by the firm during the customer’s own transaction). The ciphertexts generated from the incoming feature input and historical transaction records, together with their homomorphic evaluations, satisfy computational [Formula: see text]-indistinguishable differential privacy for any [Formula: see text] and sufficiently large security parameter [Formula: see text]. The fully encrypted algorithm achieves near-optimal regret [Formula: see text], matching nonprivate algorithms up to logarithmic factors, but incurs substantial computational overhead. We therefore develop a hybrid method that combines homomorphic encryption with noisy aggregate statistics, reducing computation while retaining lower regret than the statistics-based benchmark in our theoretical and numerical comparisons. The linear Hybrid algorithm also provides computational [Formula: see text] joint differential privacy against the pooled observation of other customers. The main body presents the linear model; online appendices extend the framework to generalized linear demand models and sparse high-dimensional features. Numerical experiments on synthetic data illustrate the privacy-revenue-computation trade-off. This paper was accepted by Wolfram Wiesemann, data science. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03443 .
+Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicity, I exploit state–year variation in public scrutiny to compare wells drilled in the same shale formations and time periods but exposed to different scrutiny environments. Heightened scrutiny is associated with lower use of toxic chemicals, and conservative bounds analyses indicate that this pattern is not explained solely by relabeling toxic ingredients as secrets. The transparency response, however, depends on appropriability conditions. Scrutiny is associated with fewer redactions only when disclosure presents lower imitation risks: in more concentrated local markets or when operators possess localized complementary assets that protect innovation rents without reliance on secrecy. By developing the concept of accountable secrecy, this paper bridges stakeholder governance, innovation strategy, and the resource-based view and identifies a critical boundary of stakeholder governance: whereas external pressure can force the internalization of social costs, transparency over process knowledge remains bounded by the need to protect competitive advantage. For policy, the implication is that effective disclosure regimes must make hazard-relevant conduct auditable and simultaneously maintain incentives to invest in process innovation. This paper was accepted by Anita McGahan, business strategy. Funding: This work is supported by Strategy Research Foundation (SRF) Dissertation Grant. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06060 .
 
 **为什么推荐**
 
-- 相关性 17/100（价格词 ×0题名 / ×3摘要；商品期货词 ×0题名）
+- 相关性 16/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
 - 期刊权重 70/100（Management Science）
 - 时效 93/100（上线 1 天前）
 - 方法匹配 0/100
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.03443)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.06060)
 
 ---
 
-## 4. GSE Restrictions, Credit Supply, and Rental Market Spillovers
+## 6. Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship
 
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Natee Amornsiripanitch、Philip Strahan、Song Zhang、Xiang Zheng · 综合分 **38.6** · 中等相关
-
-标签：`rent` `rents`
+**Management Science** · 上线 2026-12-29（1 天前） · T1 · Yuheng Ding · 综合分 **35.4** · 强相关
 
 **摘要**
 
-In 2021, the U.S. Treasury capped the amount of second home and investment property mortgages that Fannie Mae and Freddie Mac can buy. The policy lowered credit supply of affected mortgages. Bank and nonbank lenders display a similar supply response, suggesting that deposits offer no advantage in mortgage lending. Lenders adjust credit supply at both the portfolio and market levels, suggesting that lenders manage credit provision market by market. Rental housing supply declines and rents increase, consistent with higher financing costs in supplying rental units. This paper was accepted by Tomasz Piskorski, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01867 .
-
-**为什么推荐**
-
-- 相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.01867)
-
----
-
-## 5. The Dissemination of Short-Sellers’ Information
-
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Paolo Colla、Paolo Vitale · 综合分 **38.6** · 中等相关
-
-标签：`price` `prices`
-
-**摘要**
-
-Why would a savvy investor give away her edge? This paper examines the paradox of informed traders who publicly disclose superior information about firms. We develop a dynamic model in which a short-sighted, risk-averse and atomistic raider strategically decides whether to reveal her private information about a firm’s fundamentals. Under these conditions, we show that disclosure is optimal when the information is either positive or sufficiently negative, as doing so allows the raider to steer prices in her favor. Our analysis further highlights the central role of trading constraints in shaping disclosure incentives. When short-selling constraints are tight, the raider is less likely to disclose negative information; when she does, disclosure typically signals exceptionally bad news. These insights align with an empirical analysis of damning reports issued by dedicated short-bias funds between 2010 and 2021: the worse the information they convey and the tighter the constraints, the sharper the market reaction. This paper was accepted by Xavier Vives, finance. Funding: P. Colla acknowledges financial support from the BAFFI research center. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00195 .
-
-**为什么推荐**
-
-- 相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2026.00195)
-
----
-
-## 6. Goodbye My Friends and Goodbye My Career: Evidence from the Movie Industry
-
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Xinlong Li、Andrew T. Ching · 综合分 **37.9** · 强相关
-
-**摘要**
-
-This study analyzes the causal impact of professional network connections on individual career trajectories in project-based labor markets. Using comprehensive filmography and performance data from the U.S. movie industry (1995–2014), we exploit the exogenous timing of director and producer deaths as a network-disrupting shock. This identification strategy isolates variation in network size that is independent of an actor’s intrinsic ability. We find that losing such a connection leads to a 38% decline in subsequent annual movie output per actor. Given their pre-shock mean output of 0.21 movies per year, this corresponds to an annual reduction of approximately 0.08 movies. This negative effect disproportionately harms less productive actors and grows in magnitude in the years after the death shock. Our analyses identify two mechanisms driving this decline: job referrals and career mentorship. This paper was accepted by Raphael Thomadsen, marketing. Funding: This work was supported by Nanyang Technological University (Start-up Grant). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01358 .
+How does growing knowledge interdependence in firm innovation activities affect potential entrepreneurs’ decision to start their own business ventures? To answer this question, I adopt an abductive approach and leverage matched employee-employer data from the U.S. Census Bureau between 2000 and 2014. Results show that higher knowledge interdependence is negatively associated with employee entrepreneurship, and the negative effect is stronger among the highest-performing individuals. This indicates that knowledge interdependence does not merely create frictions that raise the bar for entry. Instead, because extreme performers act as central nodes connecting highly interdependent knowledge components, they face exceptionally high opportunity costs and a substantial value creation gap if they leave to form a new venture. Consequently, this structural barrier not only deters mobility but also creates positive selection in the quality and survival of startups founded by extreme performers. This paper was accepted by Alfonso Gambardella, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02905 .
 
 **为什么推荐**
 
 - 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
 - 期刊权重 70/100（Management Science）
 - 时效 93/100（上线 1 天前）
-- 方法匹配 50/100（identification、causal）
+- 方法匹配 25/100（structural）
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.01358)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2023.02905)
 
 ---
 
-## 7. Detecting Corporate Fraud with Noisy Labels
+## 7. Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information
 
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Min Zhu、Liu Yang、Daniel Ahfock、You-Gan Wang 等 5 人 · 综合分 **35.4** · 强相关
-
-**摘要**
-
-Detecting accounting fraud in real time is challenging because regulatory enforcement actions are disclosed only after lengthy and variable delays, leaving many fraudulent financial statements temporarily unlabeled. We develop a two-process positive–unlabeled learning framework for Accounting and Auditing Enforcement Releases–based fraud detection that models fraud commission and regulatory detection separately, together with a direct marginal-likelihood estimator for joint estimation. Using U.S. public firms from 1990 to 2019, we show that the framework consistently outperforms conventional supervised models and heuristic label-cleaning approaches in out-of-sample prediction. It is particularly effective at identifying fraud involving core financial statement accounts, which is more difficult to detect and typically associated with longer disclosure delays. By explicitly accounting for partial observability created by regulatory disclosure lags, the model estimates ex ante fraud risk using only information available at the prediction date, providing a practical tool for investors, auditors, and regulators. This paper was accepted by D. J. Wu, information systems. Funding: This work was supported by the Australian Research Council [Grants DP240100277 and DP230101671]. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05806 .
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（prediction）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.05806)
-
----
-
-## 8. Gender Differences in Labor Outcomes: Evidence from Executives at Publicly Traded Companies
-
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Grace E. Arnold、Meredith E. Rhodes · 综合分 **35.1** · 强相关
-
-标签：`future`
+**Management Science** · 上线 2026-12-29（1 天前） · T1 · Yingfei Wang、Hamed Mamani、David G. Coffey、Zhijin Zhou · 综合分 **32.9** · 强相关
 
 **摘要**
 
-We examine gender differences in labor market outcomes for chief executive officers and chief financial officers (CFOs) following financial restatements at publicly traded U.S. companies from 2004 to 2022. Although fiduciary duties, public disclosure, and regulatory accountability should minimize gender-based disparities, we find that female executives experience more adverse outcomes. Female executives are 15 percentage points more likely to experience turnover around restatement announcements, with the effect concentrated among CFOs. Among the executives who remain, the noncash share of compensation falls by 7 percentage points for women, whereas men’s share increases slightly. These differences are not explained by firm restatement risk, firm visibility, restatement severity, or market expectations about future performance. Our findings extend evidence on gender punishment gaps to settings where institutional features create strong incentives for performance-based evaluation. This paper was accepted by Camelia Kuhnen, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08118 .
-
-**为什么推荐**
-
-- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.08118)
-
----
-
-## 9. Explainable Artificial Intelligence Driven Hybrid Modelling for Financial Market Return Movement Prediction
-
-**Journal of Forecasting** · 上线 2026-12-28（1 天前） · T3 · John Kamwele Mutinda、Li Yong、Ma Rundong · 综合分 **33.9** · 强相关
-
-**摘要**
-
-ABSTRACT Financial market return direction forecasting remains a formidable challenge due to inherent non‐linearity, non‐stationarity, noise, and high‐dimensional feature spaces that exacerbate the curse of dimensionality and limit the adoption of black‐box models in regulated environments. This study proposes a multi‐stage hybrid forecasting framework that systematically integrates comprehensive feature engineering, importance‐guided feature selection using light gradient boosting machine (LGBM), a stacked tree ensemble architecture comprising random forest (RF), extreme gradient boosting (XGB), categorical boosting (CB), and LGBM as base learners with extra trees (ET) as the meta‐learner, and hierarchical SHAP‐based interpretability analysis. The framework is evaluated on six major global equity indices spanning developed and emerging markets: FTSE 100, SSEC, S&P 500, DAX, NYSE, and HSI. A rigorous experimental protocol employs time‐series‐aware cross‐validation and chronological hold‐out splits to preserve temporal order and prevent lookahead bias. The proposed framework consistently outperforms eleven baseline classifiers, with statistical significance confirmed through paired t ‐tests. Economic significance is validated through backtesting simulations employing a long‐short trading strategy, where the Stacking Hybrid generates superior risk‐adjusted returns while maintaining lower maximum drawdowns compared with buy‐and‐hold and alternative models. Robustness analysis across business cycles, bullish and bearish market regimes, and extended weekly and monthly forecasting horizons confirms predictive stability during periods of heightened volatility and uncertainty. SHAP‐based hierarchical explanations provide transparent attributions from base learners to the meta‐learner, aligning with established financial theory regarding the influence of momentum and oscillator indicators. The framework addresses the curse of dimensionality, enhances predictive performance, ensures rigorous temporal evaluation, and provides interpretable explanations, establishing it as a valuable tool for systematic trading, portfolio management, and risk assessment in practical financial applications.
-
-**为什么推荐**
-
-- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 25/100（Journal of Forecasting）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 100/100（forecasting、prediction、predictive、volatility）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1002/for.70250)
-
----
-
-## 10. Designing Human-Automation Redundancy: Information, Incentives, and the Operator’s Dilemma
-
-**Management Science** · 上线 2026-12-28（1 天前） · T1 · Doron Cohen、Yefim Roth、Jörg Rieskamp、Markus Schöbel · 综合分 **32.9** · 强相关
-
-**摘要**
-
-Operational control is increasingly shared between humans and redundant automated agents in domains such as process industries, trading, healthcare, and defense. Yet principles for designing and managing redundancy systems remain underdeveloped, and their impact on operator behavior remains poorly understood. In some cases, these systems can encourage automation shirking: suboptimal nonchecking under perceived automated redundancy that can increase accident risk. To study this phenomenon, we introduce the Operator’s Dilemma, a paradigm in which a human operator decides whether to perform or skip a safety check while backed up by a redundant automated operator. The paradigm minimizes cognitive and task demands while enabling systematic study across redundancy designs. We evaluate three systems: Serial (automation’s decision disclosed before the human decides), Parallel (disclosed afterward), and Serial-Reveal with verifiable case-level coverage. Across three studies (n = 967), Serial increased automation shirking and accident risk. Nevertheless, when given a choice between designs, most participants preferred and recommended the Serial system. In contrast, Parallel preserved independent engagement and reduced accident risk. When case-level coverage was made verifiable in Serial-Reveal, operators shifted effort to rounds with no automated checks, yielding the lowest accident risk observed. A simple opportunity-cost model explains these patterns: imperfect predecision safety signals lower the perceived marginal benefit of checking, shifting effort away, whereas postdecision or transparent designs sustain checking where it is most valuable. The findings show that opaque Serial designs can undermine redundancy. Serial-Reveal performed best with accurate, timely, and usable coverage disclosure. Without dependable disclosure, Parallel better preserves independent engagement. This paper was accepted by Elena Katok, operations management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00881 .
+Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment selection as a Bayesian contextual bandit, with the goal of maximizing overall survival outcomes. We develop a multilevel Bayesian linear Thompson sampling policy to learn patients’ heterogeneous responses to treatment decisions, which allows us to account for patient- and line of therapy–level heterogeneity with limited observations. To address the challenge of evaluating adaptive policies from observational data, we develop a clinically grounded patient-trajectory simulator based on a hidden Markov model, which captures latent disease progression and simulates progression-free survival (PFS) under alternative treatment actions. We evaluate the performance of our policy on clinical data collected from 803 patients treated over 17 years at Seattle Cancer Care Alliance. Our model-based analysis suggests that the proposed policy achieves a 16.14% predicted improvement in average PFS per line of therapy per patient relative to observed clinical practice, with larger predicted gains for older or high-risk patients with more complications. The proposed policy also significantly outperforms other benchmark policies. Results remain consistent across multiple off-policy evaluation methods. This paper was accepted by Vivek Farias, data science. Funding: D. Coffey was supported by the National Institutes of Health [Grant 2K12CA076930-16A1]. Clinical data abstraction was funded by financial support from the Seattle Translational Tumor Research group at the Fred Hutchinson Cancer Research Center, Seattle, WA. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07381 .
 
 **为什么推荐**
 
@@ -207,7 +142,58 @@ Operational control is increasingly shared between humans and redundant automate
 - 方法匹配 0/100
 - 有摘要，可快速判断
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.00881)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07381)
+
+---
+
+## 8. Shared culture and technological innovation: Evidence from corporate R&D teams
+
+**Journal of Financial Economics** · 上线 2026-12-29（1 天前） · 期号 2027-01 · T1 · Tristan Fitzgerald、Xiaoding Liu · 综合分 **30.6** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 83/100（Journal of Financial Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.jfineco.2026.104426)
+
+---
+
+## 9. The macroeconomics of hydrogen sourcing strategies in a stock-flow consistent input-output model for Germany
+
+**Energy Economics** · 上线 2026-12-29（1 天前） · T2 · Jonas Eschmann、Thomas Baldauf、Patrick Jochem · 综合分 **28.9** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109781)
+
+---
+
+## 10. You say you are green
+
+**Energy Economics** · 上线 2026-12-28（2 天前） · 期号 2027-02 · T2 · Marcella Lucchetta · 综合分 **27.9** · 强相关
+
+> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 75/100（Energy Economics）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 0/100
+
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109776)
 
 ---
 
@@ -215,22 +201,22 @@ Operational control is increasingly shared between humans and redundant automate
 
 | 期刊 | 方向 | 窗口内新文 | 本期入选 |
 | --- | --- | --- | --- |
-| Energy Economics | 能源资源 | 85 | 0 |
-| International Journal of Forecasting | 计量预测 | 61 | 1 |
+| Energy Economics | 能源资源 | 88 | 4 |
+| International Journal of Forecasting | 计量预测 | 61 | 0 |
 | Journal of Environmental Economics and Management | 能源资源 | 41 | 0 |
-| Food Policy | 农业商品 | 31 | 0 |
-| Management Science | 金融经济 | 23 | 8 |
+| Food Policy | 农业商品 | 32 | 0 |
+| Management Science | 金融经济 | 26 | 5 |
 | Journal of Econometrics | 计量预测 | 19 | 0 |
 | Resource and Energy Economics | 能源资源 | 18 | 0 |
 | Journal of Commodity Markets | 农业商品 | 18 | 0 |
-| Journal of Financial Economics | 金融经济 | 15 | 0 |
+| Journal of Financial Economics | 金融经济 | 16 | 1 |
 | The Energy Journal | 能源资源 | 7 | 0 |
 | American Journal of Agricultural Economics | 农业商品 | 3 | 0 |
 | The Journal of Finance | 金融经济 | 2 | 0 |
 | The Quarterly Journal of Economics | 金融经济 | 2 | 0 |
-| Journal of Forecasting | 计量预测 | 2 | 1 |
+| Journal of Forecasting | 计量预测 | 2 | 0 |
 | Review of Financial Studies | 金融经济 | 1 | 0 |
 | American Economic Review | 金融经济 | 0 | 0 |
 | Econometrica | 金融经济 | 0 | 0 |
 
-数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-29 07:34:47。
+数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-30 06:59:36。

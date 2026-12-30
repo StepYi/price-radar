@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 06:59:36",
+  "stats": {
+    "journals": 17,
+    "fetched": 336,
+    "candidates": 26,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 1,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 26,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 88,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 7,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 41,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 3,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 32,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 19,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 61,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 2,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 0,
+      "cap_relaxed": false,
+      "relaxed": true,
+      "filled": true,
+      "relaxed_pool": 4
+    },
+    "abstract_coverage": 0.192,
+    "enrich": {
+      "s2_filled": 0,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1016%2Fj.jfineco.2026.104426%7C10.1016%2Fj.eneco.2026.109795%7C10.1016%2Fj.eneco.2026.109792%7C10.1016%2Fj.eneco.2026.109781%7C10.1016%2Fj.eneco.2026.109776%7C10.1016%2Fj.eneco.2026.109756%7C10.1016%2Fj.eneco.2026.109725%7C10.1016%2Fj.foodpol.2026.103258%7C10.1016%2Fj.foodpol.2026.103254%7C10.1016%2Fj.jeconom.2026.106371%7C10.1016%2Fj.ijforecast.2026.11.008&per-page=11&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109792",
+      "doi": "10.1016/j.eneco.2026.109792",
+      "title": "Unlocking CCUS-ready coal power investments: a spatial real options approach",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Yun-Long Zhang",
+        "Jia-Ning Kang",
+        "Lan-Cui Liu",
+        "Yi-Zhuo Ji",
+        "Song Peng",
+        "Yi-Ming Wei"
+      ],
+      "author_count": 6,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109792",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 55.71,
+      "rank": 1,
+      "relevance_raw": 7.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "option",
+        "options",
+        "coal"
+      ],
+      "reasons": [
+        "相关性 54/100（价格词 ×0题名 / ×0摘要；商品期货词 ×3题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "option",
+          "options",
+          "coal"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109795",
+      "doi": "10.1016/j.eneco.2026.109795",
+      "title": "Robot installations and industrial CO2 emissions in Europe: Evidence from wavelet analysis and machine learning",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Muhammad Waqas Khalid",
+        "Lea Nicita"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109795",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 49.29,
+      "rank": 2,
+      "relevance_raw": 5.0,
+      "relevance_level": "medium",
+      "keywords": [
+        "emission",
+        "emissions"
+      ],
+      "reasons": [
+        "相关性 36/100（价格词 ×0题名 / ×0摘要；商品期货词 ×2题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（machine learning）"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "emission",
+          "emissions"
+        ],
+        "context_abstract": [],
+        "method": [
+          "machine learning"
+        ]
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.07354",
+      "doi": "10.1287/mnsc.2024.07354",
+      "title": "Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact",
+      "abstract": "How does policy uncertainty influence resource extraction and its environmental consequences? We examine this question by exploiting the 2020 Supreme Court decision in McGirt v. Oklahoma, which substantially increased policy uncertainty in eastern Oklahoma while leaving the western part of the state unaffected. Using a difference-in-differences design, we find that drilling activity and oil production rose substantially following the ruling, suggesting that firms accelerated extraction under heightened uncertainty. High-resolution spatial emissions data reveal significant environmental costs: both methane and carbon dioxide emissions increased, as did emission intensity, indicating that environmental performance deteriorated even after accounting for higher output. Despite this surge in production, local residents obtained only modest economic benefits in employment and per capita income, whereas public health outcomes worsened. Our findings suggest that policy uncertainty can motivate firms to prioritize short-term economic gains over environmental performance. This paper was accepted by Caroline Flammer, sustainability. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.07354 .",
+      "publication_date": "2026-12-29",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-29",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Bin Li",
+        "Megan Zhang"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.07354",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 44.0,
+      "rank": 3,
+      "relevance_raw": 2.4,
+      "relevance_level": "strong",
+      "keywords": [
+        "oil",
+        "carbon",
+        "emission",
+        "emissions"
+      ],
+      "reasons": [
+        "相关性 17/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（difference in differences）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "oil",
+          "carbon",
+          "emission",
+          "emissions"
+        ],
+        "method": [
+          "difference in differences"
+        ]
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.08847",
+      "doi": "10.1287/mnsc.2024.08847",
+      "title": "The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies",
+      "abstract": "An open question in finance and economics is how the beliefs of agents affect the credit cycle and real economic activity. We analyze the impact of beliefs on credit markets in the context of credit rating agencies. We create a measure of rating agencies’ subjective beliefs based on the difference between their forecast of future aggregate credit spreads and the consensus of other financial institutions. When rating agencies become more optimistic, they issue higher credit ratings even though their forecasts do not contain additional information about future aggregate credit spreads beyond the consensus. This optimism leads to lower initial yields and lower subsequent returns for newly issued bonds. Firms respond to this mispricing by increasing their debt, leverage, and investment, where the effects are concentrated among rated firms. Finally, rating agencies become more optimistic as their head economists’ property values increase. Our analysis shows how subjective beliefs drive aggregate financing and investment behavior through mispricing in credit markets. This paper was accepted by Camelia Kuhnen, finance. Funding: C. Wang acknowledges financial support from a Whitebox Advisors research grant from the International Center for Finance at Yale School of Management. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.08847 .",
+      "publication_date": "2026-12-29",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-29",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Chen Wang",
+        "Gregory Weitzner"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.08847",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 43.29,
+      "rank": 4,
+      "relevance_raw": 2.2,
+      "relevance_level": "medium",
+      "keywords": [
+        "yield",
+        "yields",
+        "future"
+      ],
+      "reasons": [
+        "相关性 16/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（forecast）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "yield",
+          "yields"
+        ],
+        "context_title": [],
+        "context_abstract": [
+          "future"
+        ],
+        "method": [
+          "forecast"
+        ]
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.06060",
+      "doi": "10.1287/mnsc.2024.06060",
+      "title": "Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny",
+      "abstract": "Disclosure of granular, process-level information is increasingly used to govern risky technologies, yet it introduces a strategic tension: the same transparency that allows stakeholders to monitor harm also exposes proprietary know-how to rivals. This paper explores the accountability–appropriability trade-off in U.S. hydraulic fracturing, in which regulators require well operators to disclose well-level chemical use but permit trade secret redactions. Linking ingredient-level disclosures for wells completed between 2011 and 2019 to data on drilling permits, productivity, and chemical toxicity, I exploit state–year variation in public scrutiny to compare wells drilled in the same shale formations and time periods but exposed to different scrutiny environments. Heightened scrutiny is associated with lower use of toxic chemicals, and conservative bounds analyses indicate that this pattern is not explained solely by relabeling toxic ingredients as secrets. The transparency response, however, depends on appropriability conditions. Scrutiny is associated with fewer redactions only when disclosure presents lower imitation risks: in more concentrated local markets or when operators possess localized complementary assets that protect innovation rents without reliance on secrecy. By developing the concept of accountable secrecy, this paper bridges stakeholder governance, innovation strategy, and the resource-based view and identifies a critical boundary of stakeholder governance: whereas external pressure can force the internalization of social costs, transparency over process knowledge remains bounded by the need to protect competitive advantage. For policy, the implication is that effective disclosure regimes must make hazard-relevant conduct auditable and simultaneously maintain incentives to invest in process innovation. This paper was accepted by Anita McGahan, business strategy. Funding: This work is supported by Strategy Research Foundation (SRF) Dissertation Grant. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06060 .",
+      "publication_date": "2026-12-29",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-29",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Shirley Tang"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.06060",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 40.79,
+      "rank": 5,
+      "relevance_raw": 2.2,
+      "relevance_level": "medium",
+      "keywords": [
+        "rent",
+        "rents",
+        "shale"
+      ],
+      "reasons": [
+        "相关性 16/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "rent",
+          "rents"
+        ],
+        "context_title": [],
+        "context_abstract": [
+          "shale"
+        ],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2023.02905",
+      "doi": "10.1287/mnsc.2023.02905",
+      "title": "Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship",
+      "abstract": "How does growing knowledge interdependence in firm innovation activities affect potential entrepreneurs’ decision to start their own business ventures? To answer this question, I adopt an abductive approach and leverage matched employee-employer data from the U.S. Census Bureau between 2000 and 2014. Results show that higher knowledge interdependence is negatively associated with employee entrepreneurship, and the negative effect is stronger among the highest-performing individuals. This indicates that knowledge interdependence does not merely create frictions that raise the bar for entry. Instead, because extreme performers act as central nodes connecting highly interdependent knowledge components, they face exceptionally high opportunity costs and a substantial value creation gap if they leave to form a new venture. Consequently, this structural barrier not only deters mobility but also creates positive selection in the quality and survival of startups founded by extreme performers. This paper was accepted by Alfonso Gambardella, business strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.02905 .",
+      "publication_date": "2026-12-29",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-29",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Yuheng Ding"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2023.02905",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.43,
+      "rank": 6,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 25/100（structural）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "structural"
+        ]
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2024.07381",
+      "doi": "10.1287/mnsc.2024.07381",
+      "title": "Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information",
+      "abstract": "Multiple myeloma is a rare, incurable cancer of bone marrow plasma cells with a five-year relative survival rate of approximately 62.4%. The introduction of new drugs has enabled more personalized treatment, potentially improving survival outcomes. However, multiple myeloma’s heterogeneous nature, with its significant genetic, molecular, and clinical variability, results in varied treatment responses. As a result, personalizing recommendations for patients becomes particularly challenging, and the optimal sequence of therapy remains unknown. In this paper, we formulate personalized treatment selection as a Bayesian contextual bandit, with the goal of maximizing overall survival outcomes. We develop a multilevel Bayesian linear Thompson sampling policy to learn patients’ heterogeneous responses to treatment decisions, which allows us to account for patient- and line of therapy–level heterogeneity with limited observations. To address the challenge of evaluating adaptive policies from observational data, we develop a clinically grounded patient-trajectory simulator based on a hidden Markov model, which captures latent disease progression and simulates progression-free survival (PFS) under alternative treatment actions. We evaluate the performance of our policy on clinical data collected from 803 patients treated over 17 years at Seattle Cancer Care Alliance. Our model-based analysis suggests that the proposed policy achieves a 16.14% predicted improvement in average PFS per line of therapy per patient relative to observed clinical practice, with larger predicted gains for older or high-risk patients with more complications. The proposed policy also significantly outperforms other benchmark policies. Results remain consistent across multiple off-policy evaluation methods. This paper was accepted by Vivek Farias, data science. Funding: D. Coffey was supported by the National Institutes of Health [Grant 2K12CA076930-16A1]. Clinical data abstraction was funded by financial support from the Seattle Translational Tumor Research group at the Fred Hutchinson Cancer Research Center, Seattle, WA. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07381 .",
+      "publication_date": "2026-12-29",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-29",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Yingfei Wang",
+        "Hamed Mamani",
+        "David G. Coffey",
+        "Zhijin Zhou"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1287/mnsc.2024.07381",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 32.93,
+      "rank": 7,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1016/j.jfineco.2026.104426",
+      "doi": "10.1016/j.jfineco.2026.104426",
+      "title": "Shared culture and technological innovation: Evidence from corporate R&D teams",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-29",
+      "issue_date": "2027-01-01",
+      "journal": "Journal of Financial Economics",
+      "journal_display": "Journal of Financial Economics",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Tristan Fitzgerald",
+        "Xiaoding Liu"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.jfineco.2026.104426",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 30.6,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 83/100（Journal of Financial Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109781",
+      "doi": "10.1016/j.eneco.2026.109781",
+      "title": "The macroeconomics of hydrogen sourcing strategies in a stock-flow consistent input-output model for Germany",
+      "abstract": "",
+      "publication_date": "",
+      "created_date": "2026-12-29",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Jonas Eschmann",
+        "Thomas Baldauf",
+        "Patrick Jochem"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109781",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 28.93,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109776",
+      "doi": "10.1016/j.eneco.2026.109776",
+      "title": "You say you are green",
+      "abstract": "",
+      "publication_date": "2026-12-28",
+      "created_date": "2026-12-28",
+      "issue_date": "2027-02-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Marcella Lucchetta"
+      ],
+      "author_count": 1,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109776",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 27.86,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2026-12-30"
+    }
+  ]
+}
