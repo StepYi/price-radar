@@ -6,7 +6,87 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:59:36 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:01:36 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Does the carbon Price signal reach inside the firm? Adoption and adjustment of corporate internal carbon prices]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109794</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109794</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 70.0 ｜ 上线 2026-12-30（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark]]></title>
+      <link>https://doi.org/10.1257/aer.20231640</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20231640</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 64.6 ｜ 上线 2026-12-30（1 天前） · 期号 2027-01</p><p>We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Pricing and Informality: Evidence from Energy Theft in Brazil]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00490</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00490</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 64.4 ｜ 上线 2026-12-30（1 天前）</p><p>In certain settings, goods can be consumed outside of formal markets (e.g., theft, counterfeiting, or illegal sharing of subscriptions). When the share of informality is large, firms’ pricing decisions can be substantially affected, because the extensive margin—customers migrating to informal consumption—makes demand more elastic. We study this question in the context of electricity theft in Brazil, where stolen energy can represent more than 50% of the total formal market. We use detailed micro data from a major electric utility to estimate a structural model where consumers choose if they want to be formal or informal and, then, how much to consume. For identification, we leverage a natural experiment where prices increased permanently to a set of consumers. We use the model to simulate counterfactual scenarios where: (i) theft is not possible, and (ii) the firm uses different pricing strategies. We find that the presence of informality increases the elasticity of demand from 0.25 to 0.41 and reduces monopoly optimal prices by 9.7%. Eliminating theft altogether would allow the firm to reduce prices by 18.7%, while keeping profits constant. We also find that price discrimination is an effective tool to reduce informality rates. This paper was accepted by Jean-Pierre Dubé, marketing. Funding: Financial support from Fundação para a Ciência e a Tecnologia [Grants UIDB/00124/2020 and UIDP/00124/2020 and Social Sciences DataLab Grant PINFRA/22209/2016], POR Lisboa and POR Norte [Social Sciences DataLab Grant PINFRA/22209/2016], and Aperfeiçoamento de Pessoal de Nível Superior–Brasil (CAPES) [Finance Code 001] is gratefully acknowledged. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00490 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00836</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00836</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 52.2 ｜ 上线 2026-12-30（1 天前）</p><p>We study how investor attention affects two well-known stock market anomalies: price momentum and earnings momentum. Using a comprehensive set of investor attention measures, we find a striking contrast. Stocks that attract more attention show stronger price momentum but weaker earnings momentum. This suggests attention plays two opposing roles: when investors pay less attention and ignore earnings news, stock prices underreact, leading to stronger earnings momentum; but when attention is high, behavioral biases intensify and fuel overreaction-driven price momentum. We also find that different types of attention—from institutions versus retail investors, and active versus passive attention—have distinct effects. This paper was accepted by Bo Becker, finance. Funded: The authors thank the Institute for Quantitative Research in Finance (Q-Group) for a research grant supporting this project. K. Hou thanks the Dice Center for Research in Financial Economics for financial support. L. Peng thanks the Eugene Lang Junior Faculty Research Fellowship and the PSC-CUNY Research Award for financial support. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.00836 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[What the Iran war teaches us about the price elasticity of oil supply]]></title>
+      <link>https://doi.org/10.1016/j.eneco.2026.109799</link>
+      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109799</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Energy Economics]]></category>
+      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 51.1 ｜ 上线 2026-12-30（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Refugee Return and Conflict: Evidence from a Natural Experiment]]></title>
+      <link>https://doi.org/10.1257/aer.20221434</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20221434</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 42.8 ｜ 上线 2026-12-30（1 天前） · 期号 2027-01</p><p>We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Bargaining Power in the Market for Ideas]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.07459</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.07459</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 41.5 ｜ 上线 2026-12-30（1 天前）</p><p>We study the division of total surplus between buyers and sellers in patent transactions and its impact on the development of ideas. Using comprehensive data on U.S. patent transactions from 1975 to 2012, we estimate gains from trade for both parties based on how their stock prices react to patent transaction news. Additionally, we quantify bargaining shares as the proportion of their gains from trade within the total surplus. We find that firms’ bargaining shares are heterogeneous and proportional to their size relative to their counterparties, starkly contrasting to the conventional assumption of homogeneous and fixed bargaining shares in the literature. We further show that the relationship between relative size and bargaining share is stronger among firms with weaker corporate governance. To study the implications of these findings, we develop a model with size-dependent bargaining power in the patent market. Our analysis shows that the substantial bargaining power of large firms diminishes the incentive for innovation among smaller firms. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: Y. Yu gratefully acknowledges financial support from the National Natural Science Foundation of China [Grant 72495153 and 72522013]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07459 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.05550</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.05550</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 40.4 ｜ 上线 2026-12-30（1 天前）</p><p>The past few years have witnessed a significant expansion in telemedicine adoption by healthcare providers. On the one hand, telemedicine has the potential to increase patients’ access to medical appointments. On the other hand, due to the limitations of remote diagnostic and treatment methods, telemedicine may be insufficient for patients’ treatment needs and may necessitate subsequent in-person follow-up visits. To better understand this tradeoff, we model the healthcare system as a queueing network providing two types of service: telemedicine and in-person consultations. We assume that an in-person visit guarantees successful treatment, whereas a telemedicine visit may fail to meet the patient’s treatment needs with a probability that is contingent on individual patient characteristics. We formulate patients’ strategic choices between these care modalities as a queueing-game, and characterize the game-theoretic equilibrium and the socially optimal patients’ choices. We further examine how improving patients’ understanding of their suitability for telemedicine through predictive analytics during the online triage stage affects system performance. We find that increasing information granularity maximizes the stability region of the system but may not always be optimal in reducing the average waiting time. This limitation, however, can be overcome by simultaneously deploying a priority rule that induces the social optimum under specific conditions. Finally, leveraging real-world data from a large academic hospital in the United States, we perform a comprehensive case study that encompasses both the development of a prediction model for in-person follow-up needs and the implementation of effective information provision and prioritization strategies. This paper was accepted by Nicos Savva, healthcare management. Funding: R. Roet-Green was supported by the United States–Israel Binational Science Foundation (BSF) [Grant 2024038]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05550 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.05068</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.05068</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 40.1 ｜ 上线 2026-12-30（1 天前）</p><p>We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint replenishment problem and test it against the best available benchmarks in a series of test problems. For the problems studied thus far, our method matches or outperforms the best benchmark we could find. In high-dimensional test problems, it significantly outperforms that benchmark, especially when the penalty parameter or the demand variability is moderate to large. The method is computationally feasible up to at least 50 dimensions, that is, 50 stockkeeping units. This paper was accepted by Christoph Loch, stochastic models and simulation. Supplemental Material: The e-companion and data files are available at https://doi.org/10.1287/mnsc.2025.05068 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Market Efficiency When Machines Access Information]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.00442</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.00442</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-30（1 天前）</p><p>As machines become more prevalent in financial markets, how is informational efficiency impacted? Using 2003–2016 U.S. Securities and Exchange Commission (SEC) Electronic Data Gathering, Analysis, and Retrieval (EDGAR) 8-K logs, we distinguish cloud-based automated viewership from both human access and noncloud machine facilities. We find that automation’s efficiency gains concentrate in cloud-originated machine access, which significantly reduces the magnitude of delayed price adjustments following informational events. We use unplanned cloud outages to estimate the effect of cloud availability on postdisclosure price efficiency. These outages are best interpreted as bundled disruptions to cloud-based information infrastructure, encompassing direct EDGAR access, as well as downstream dissemination, analytics, and trading-related channels. Complementary mechanism tests link cloud-based access to informed trading and patterns consistent with sophisticated market participants. Finally, these gains are most pronounced for quantitative and negative disclosures but attenuate for narrative filings that require more human interpretation. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00442 .</p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Unlocking CCUS-ready coal power investments: a spatial real options approach]]></title>
       <link>https://doi.org/10.1016/j.eneco.2026.109792</link>
@@ -1088,30 +1168,6 @@
       <description><![CDATA[<p><strong>Journal of Econometrics</strong> ｜ 综合分 33.1 ｜ 上线 2026-12-11（1 天前） · 期号 2027-02</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Household Responses to Phantom Riches]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag110</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag110</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 39.2 ｜ 上线 2026-12-11（0 天前）</p><p>Abstract We study the consequences of investment fraud victimization using unique administrative data on Ponzi scheme investors. A matched control event-study design shows that the victims experience a 6% annual labor income loss. Income first declines when an investor joins the scheme, consistent with distorted beliefs lowering labor supply. The scheme’s collapse triggers a further decrease, which we attribute to financial stress. Investors also face higher indebtedness and tilt their portfolios away from delegated investments. The income loss persists in the long run, equals twice the direct investment loss, and substantially adds to the social cost of fraud. (JEL G11, G40, G51, J22)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Do Residential solar panels pay? Private, market, and environmental returns in a southwestern U.S. housing market]]></title>
-      <link>https://doi.org/10.1016/j.reseneeco.2026.101620</link>
-      <guid isPermaLink="false">crossref:10.1016/j.reseneeco.2026.101620</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 33.1 ｜ 上线 2026-12-11（0 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Measuring beliefs causes beliefs to change]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0169207026000993</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0169207026000993</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[International Journal of Forecasting]]></category>
-      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-12-11（0 天前） · 在线 2026-11-19</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[From students to households: spillover effects of a school nutrition program on household animal-protein consumption in rural China]]></title>
       <link>https://doi.org/10.1016/j.foodpol.2026.103230</link>
       <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103230</guid>
@@ -1128,68 +1184,12 @@
       <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-10（3 天前） · 在线 2026-12-12</p><p>Abstract We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.</p>]]></description>
     </item>
     <item>
-      <title><![CDATA[The China-U.S. Equity Valuation Gap]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag108</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag108</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 38.5 ｜ 上线 2026-12-10（1 天前） · 在线 2026-12-11</p><p>Abstract The Chinese earnings yield differential relative to U.S. switches from negative to positive around 2009. This aggregate shift masks substantial cross-sectoral variation. Changes in sectoral composition and growth expectations are not important determinants of the variation in China-U.S. valuation differentials. Instead, the key contributors are the cross-sectional and temporal variation in financial openness and ownership structure in China. Financial openness improves the information environment and reduces investor disagreement in China. Ownership structure affects valuation, partly through operating efficiency and speculative trading, whereas the corporate governance channel appears to play a limited role.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana]]></title>
-      <link>https://doi.org/10.1093/qje/qjag063</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag063</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 37.8 ｜ 上线 2026-12-10（1 天前） · 在线 2026-12-11</p><p>Abstract In 2008, we randomly awarded scholarships to a third of approximately 2,000 Ghanaian youths who qualified for secondary school but could not afford enrollment. Drawing on 15 years of follow-up data, we examine effects on education, skills, and labor market outcomes. Scholarships increased the probability of secondary school graduation from 45% to 73%, added 1.3 years of schooling, improved knowledge and skills, and raised the probability of tertiary enrollment from 18% to 25%. Labor market entry was slow as secondary school graduates repeatedly sought tertiary admission. By 2023, labor market participation was high, scholarship recipients were more likely to work for a wage, more likely to hold a public sector job (12.6% vs. 8.7% in the control group), and earned 11% more overall. The implied return to education is similar to the ordinary least squares estimate for one extra year of schooling in the control group (10%), though the experimental estimate is noisier. Effects on secondary attainment, skills, and self-employment are similar for men and women, but impacts on tertiary education and public-sector employment are significantly larger for women. Impacts on well-being diverge sharply: relative to the control group, life satisfaction is significantly higher among women who won a scholarship but lower among men.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Gold-plate or glint: Market structure and capital investment in U.S. Power plants]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103456</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103456</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 34.5 ｜ 上线 2026-12-10（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[The mortgage credit channel of macroeconomic transmission]]></title>
-      <link>https://doi.org/10.1016/j.jfineco.2026.104415</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104415</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Financial Economics]]></category>
-      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 31.4 ｜ 上线 2026-12-10（1 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://doi.org/10.2139/ssrn.2735491">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Retaining population with water? Irrigation policies and depopulation in Spain over the long term]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103458</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103458</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 26.4 ｜ 上线 2026-12-10（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.econstor.eu/bitstream/10419/298604/1/1887149716.pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Unveiling cognitive factor dynamics: How ordering, information, and prior familiarity shape public acceptance for CO2 mitigation strategies]]></title>
       <link>https://doi.org/10.1016/j.reseneeco.2026.101622</link>
       <guid isPermaLink="false">crossref:10.1016/j.reseneeco.2026.101622</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Resource and Energy Economics]]></category>
       <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 14.9 ｜ 上线 2026-12-09（7 天前） · 在线 2027-02-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0928765526000710/pdf">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[U.S. Interest Rate Surprises and Currency Returns]]></title>
-      <link>https://doi.org/10.1093/rfs/hhag109</link>
-      <guid isPermaLink="false">crossref:10.1093/rfs/hhag109</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Review of Financial Studies]]></category>
-      <description><![CDATA[<p><strong>Review of Financial Studies</strong> ｜ 综合分 53.5 ｜ 上线 2026-12-09（2 天前） · 在线 2026-12-11</p><p>Abstract Currencies that are more exposed to U.S. monetary policy yield positive average excess returns. This result holds for both monetary policy shocks and central bank information shocks that are identified via sign restrictions on intraday changes in interest rates around Federal Open Market Committee (FOMC) announcements. Currency characteristics help explain the heterogeneity of exposures to shocks across currencies and time. We build exposure indices to gauge this effect around policy announcements. Long-short trading strategies that condition on such exposure indices display positive average excess returns, which are especially large on FOMC days and remain significant even after controlling for currency and equity risk factors. (JEL F31, G12, G15)</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Hydrogen infrastructure, fuel cell electric vehicles, and indirect network effects: Evidence from Japan]]></title>
-      <link>https://doi.org/10.1016/j.reseneeco.2026.101621</link>
-      <guid isPermaLink="false">crossref:10.1016/j.reseneeco.2026.101621</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Resource and Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Resource and Energy Economics</strong> ｜ 综合分 33.1 ｜ 上线 2026-12-08（3 天前）</p><p>Contrary to expectations in business and policy circles, progress in the adoption of fuel cell electric vehicles (FCEVs) and the expansion of hydrogen charging stations (HCSs) has been slow in developed countries, raising concerns about the viability of hydrogen mobility. To address this challenge, this study examines the indirect network effects in Japan’s FCEV market. We estimate the impact of HCS deployment on FCEV adoption using vehicle registration data from 2013 to 2020 and a staggered difference-in-differences research design. Additionally, we assess the effect of FCEV stock on HCS deployment using a system generalized method of moments estimator in a dynamic panel model. The results indicate positive and statistically significant indirect network effects on both sides of the market; however, the size of the network effects remains insufficient to generate positive feedback loops. Weak indirect network effects are also reflected in event-study results, demonstrating that the effect of HCS deployment on FCEV adoption diminishes over time. Our study suggests that developing HCS networks at an early stage is financially unsustainable without strong demand-side growth. This study broadens the understanding of zero-emission vehicle markets by providing the first evidence on indirect network effects in the FCEV market, while highlighting key distinctions from the battery electric vehicle market.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Crop diversity as natural insurance against drought: Evidence from rural Uganda]]></title>
