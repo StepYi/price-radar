@@ -1,0 +1,683 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 07:24:46",
+  "stats": {
+    "journals": 17,
+    "fetched": 354,
+    "candidates": 35,
+    "pushed": 10,
+    "digest_size": 10,
+    "per_journal": {
+      "Journal of Finance": {
+        "display": "The Journal of Finance",
+        "group": "金融经济",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 2,
+        "error": ""
+      },
+      "Journal of Financial Economics": {
+        "display": "Journal of Financial Economics",
+        "group": "金融经济",
+        "publisher": "Elsevier",
+        "fetched": 16,
+        "error": ""
+      },
+      "Review of Financial Studies": {
+        "display": "Review of Financial Studies",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 1,
+        "error": ""
+      },
+      "American Economic Review": {
+        "display": "American Economic Review",
+        "group": "金融经济",
+        "publisher": "American Economic Association",
+        "fetched": 11,
+        "error": ""
+      },
+      "Quarterly Journal of Economics": {
+        "display": "The Quarterly Journal of Economics",
+        "group": "金融经济",
+        "publisher": "Oxford University Press",
+        "fetched": 2,
+        "error": ""
+      },
+      "Econometrica": {
+        "display": "Econometrica",
+        "group": "金融经济",
+        "publisher": "The Econometric Society",
+        "fetched": 0,
+        "error": "窗口内无新记录"
+      },
+      "Management Science": {
+        "display": "Management Science",
+        "group": "金融经济",
+        "publisher": "Institute for Operations Research and the Management Sciences",
+        "fetched": 33,
+        "error": ""
+      },
+      "Energy Economics": {
+        "display": "Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 91,
+        "error": ""
+      },
+      "The Energy Journal": {
+        "display": "The Energy Journal",
+        "group": "能源资源",
+        "publisher": "SAGE Publications",
+        "fetched": 6,
+        "error": ""
+      },
+      "Journal of Environmental Economics and Management": {
+        "display": "Journal of Environmental Economics and Management",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 41,
+        "error": ""
+      },
+      "Resource and Energy Economics": {
+        "display": "Resource and Energy Economics",
+        "group": "能源资源",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "American Journal of Agricultural Economics": {
+        "display": "American Journal of Agricultural Economics",
+        "group": "农业商品",
+        "publisher": "Wiley (Blackwell Publishing)",
+        "fetched": 1,
+        "error": ""
+      },
+      "Journal of Commodity Markets": {
+        "display": "Journal of Commodity Markets",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 18,
+        "error": ""
+      },
+      "Food Policy": {
+        "display": "Food Policy",
+        "group": "农业商品",
+        "publisher": "Elsevier",
+        "fetched": 33,
+        "error": ""
+      },
+      "Journal of Econometrics": {
+        "display": "Journal of Econometrics",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 19,
+        "error": ""
+      },
+      "International Journal of Forecasting": {
+        "display": "International Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Elsevier",
+        "fetched": 59,
+        "error": ""
+      },
+      "Journal of Forecasting": {
+        "display": "Journal of Forecasting",
+        "group": "计量预测",
+        "publisher": "Wiley (John Wiley & Sons)",
+        "fetched": 3,
+        "error": ""
+      }
+    },
+    "selection_notes": {
+      "strict_pool": 0,
+      "cap_relaxed": false,
+      "relaxed": true,
+      "filled": true,
+      "relaxed_pool": 1
+    },
+    "abstract_coverage": 0.457,
+    "enrich": {
+      "s2_filled": 1,
+      "openalex_filled": 0,
+      "openalex_note": "请求失败（HTTP 400 :: https://api.openalex.org/works?filter=doi%3A10.1257%2Faer.117.1.i%7C10.1016%2Fj.eneco.2026.109800%7C10.1016%2Fj.eneco.2026.109756%7C10.1016%2Fj.foodpol.2026.103257%7C10.1016%2Fj.foodpol.2026.103258%7C10.1016%2Fj.foodpol.2026.103254%7C10.1016%2Fj.jeconom.2026.106371%7C10.1016%2Fj.ijforecast.2026.12.004&per-page=8&select=doi%2Cabstract_inverted_index%2Ccited_by_count%2Cis_oa%2Cbest_oa_location&mailto=2485892471%40qq.com :: {\"error\":\"Invalid query parameters error.\",\"message\":\"is_oa is not a valid select field. Valid fields for select are: id, doi, title, display_name, alternate_titles, relevance_score, rerank_score, pub）"
+    }
+  },
+  "items": [
+    {
+      "id": "crossref:10.1002/for.70248",
+      "doi": "10.1002/for.70248",
+      "title": "Return and Volatility Transmission Across Derivative Tokens and Renewable Energy Markets",
+      "abstract": "ABSTRACT Derivative tokens are a novel and distinct class of digital instruments that remain optimal for portfolio diversification. Past literature mainly centers on conventional energy‐crypto, renewable energy tokens, and green assets. However, due to their infancy, limited research has been carried out to explore their connectedness with other market/asset classes. Subsequently, the transmission of risk and returns between derivative tokens and other financial markets remains largely unexplored. Therefore, drawing on financial integration advocacy, the key concern of this study is to explore the return and volatility connectedness between renewable energy stocks, renewable energy tokens, and derivative tokens. Based on TVP‐VAR, we analyze daily data ranging from December 29, 2020, to January 31, 2025. Key results of the study indicate that return and volatility transmission between our variables of interest remain moderate, and dynamic connectedness remains time‐varying and asymmetric. The results reveal heterogeneous return and volatility transmission, with selected tokens acting as transmitters, while renewable energy ETFs predominantly receive return and volatility shocks. Likewise, our portfolio analysis suggests that derivative tokens offer optimal hedging benefits in the context of renewable energy markets as compared to renewable energy stocks and tokens. Findings of the study imply valuable implications for investors, portfolio managers, and hedge fund managers to navigate the uncertainty of the renewable energy market.",
+      "publication_date": "2026-12-31",
+      "created_date": "2026-12-31",
+      "issue_date": "2026-12-31",
+      "journal": "Journal of Forecasting",
+      "journal_display": "Journal of Forecasting",
+      "group": "计量预测",
+      "tier": 3,
+      "cited_by_count": 0,
+      "authors": [
+        "Muhammad Naveed",
+        "Somaiyah Alalmai",
+        "Ahmed Imran Hunjra",
+        "Muzammal Ilyas Sindhu"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1002/for.70248",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 55.36,
+      "rank": 1,
+      "relevance_raw": 7.4,
+      "relevance_level": "medium",
+      "keywords": [
+        "derivative",
+        "renewable",
+        "hedging",
+        "hedge"
+      ],
+      "reasons": [
+        "相关性 53/100（价格词 ×0题名 / ×0摘要；商品期货词 ×2题名）",
+        "期刊权重 25/100（Journal of Forecasting）",
+        "时效 93/100（上线 1 天前）",
+        "方法匹配 50/100（volatility、var）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 1,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "derivative",
+          "renewable"
+        ],
+        "context_abstract": [
+          "derivative",
+          "renewable",
+          "hedging",
+          "hedge"
+        ],
+        "method": [
+          "volatility",
+          "var"
+        ]
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20250578",
+      "doi": "10.1257/aer.20250578",
+      "title": "Associative Networks in Decision-Making",
+      "abstract": "We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Jiangtao Li",
+        "Rui Tang",
+        "Mu Zhang"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://arxiv.org/pdf/2608.09739",
+      "landing_page": "https://doi.org/10.1257/aer.20250578",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 37.11,
+      "rank": 2,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 25/100（identification）",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "identification"
+        ]
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1016/j.eneco.2026.109800",
+      "doi": "10.1016/j.eneco.2026.109800",
+      "title": "Profitability of retrofitting a biogenic carbon capture technology in a pulp mill: An economic analysis",
+      "abstract": "",
+      "publication_date": "2026-12-30",
+      "created_date": "2026-12-30",
+      "issue_date": "2026-12-01",
+      "journal": "Energy Economics",
+      "journal_display": "Energy Economics",
+      "group": "能源资源",
+      "tier": 2,
+      "cited_by_count": 0,
+      "authors": [
+        "Janne Jääskeläinen",
+        "Jenni Miettinen",
+        "Markku Ollikainen",
+        "Eemeli Hytönen",
+        "Mirja Mikkilä"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1016/j.eneco.2026.109800",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "",
+      "score": 36.79,
+      "rank": 3,
+      "relevance_raw": 2.5,
+      "relevance_level": "medium",
+      "keywords": [
+        "carbon"
+      ],
+      "reasons": [
+        "相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）",
+        "期刊权重 75/100（Energy Economics）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [
+          "carbon"
+        ],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20230557",
+      "doi": "10.1257/aer.20230557",
+      "title": "Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment",
+      "abstract": "Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Klaus M. Miller",
+        "Navdeep S. Sahni",
+        "Avner Strulov-Shlain"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4065098",
+      "landing_page": "https://doi.org/10.1257/aer.20230557",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.75,
+      "rank": 4,
+      "relevance_raw": 0.6,
+      "relevance_level": "strong",
+      "keywords": [
+        "future"
+      ],
+      "reasons": [
+        "相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "future"
+        ],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20240410",
+      "doi": "10.1257/aer.20240410",
+      "title": "Myths, Morals, and Movies",
+      "abstract": "Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Stelios Michalopoulos",
+        "Christopher Rauh"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1257/aer.20240410",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.36,
+      "rank": 5,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 25/100（machine learning）",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "machine learning"
+        ]
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20240584",
+      "doi": "10.1257/aer.20240584",
+      "title": "The Long-Run Effect of Air Pollution on Survival",
+      "abstract": "Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Tatyana Deryugina",
+        "Julian Reif"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": false,
+      "oa_url": "",
+      "landing_page": "https://doi.org/10.1257/aer.20240584",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 36.0,
+      "rank": 6,
+      "relevance_raw": 0.6,
+      "relevance_level": "strong",
+      "keywords": [
+        "wind"
+      ],
+      "reasons": [
+        "相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [
+          "wind"
+        ],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2025.00340",
+      "doi": "10.1287/mnsc.2025.00340",
+      "title": "The Role of Top Managers in the Public Sector: Evidence from the English NHS",
+      "abstract": "Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on performance. These findings suggest that transplanting private sector governance arrangements to large public hospitals may yield limited performance gains. This paper was accepted by Stefan Scholtes, healthcare management. Funding: Financial support for C. Propper was from HealthcareLabour [ERC Advanced Investigator Grant 788529]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00340 .",
+      "publication_date": "2026-12-30",
+      "created_date": "2026-12-30",
+      "issue_date": "2026-12-30",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Katharina Janke",
+        "Carol Propper",
+        "Raffaella Sadun"
+      ],
+      "author_count": 3,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://spiral.imperial.ac.uk/handle/10044/1/140701",
+      "landing_page": "https://doi.org/10.1287/mnsc.2025.00340",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.46,
+      "rank": 7,
+      "relevance_raw": 0.8,
+      "relevance_level": "weak",
+      "keywords": [
+        "yield"
+      ],
+      "reasons": [
+        "相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [
+          "yield"
+        ],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1287/mnsc.2026.00578",
+      "doi": "10.1287/mnsc.2026.00578",
+      "title": "When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers",
+      "abstract": "Influencer marketing has become an important part of marketing strategy. But what makes some influencer content more likely to drive sales? This paper examines the role of perceived empathy. Although empathy is often assumed to boost sales, a multimethod investigation examines whether that is actually the case. First, we analyze purchases from almost 4,000 influencer livestreaming TikTok videos. To do so, we train an interpretable multimodal graph deep-learning model that integrates interactions among audio, linguistic, and visual information to most accurately predict perceived empathy. Second, to directly test causality, we conduct preregistered experiments, including a randomized field experiment among 6,000 customers. Results consistently find an inverted U. Although some perceived empathy can boost sales, too much can backfire (because it suggests that the influencer may just be pretending to be empathetic to push products). Overall, this work offers insights to improve influencer marketing, provides a tool for managers to benchmark and select influencers, and empowers researchers with an interpretable multimodal deep-learning method to concurrently examine audio, textual, and visual cues from video data and how they interact to shape marketing outcomes. This paper was accepted by Duncan Simester, marketing. Funding: Z. Fang acknowledges support received from the National Natural Science Foundation of China [Grant 71925003] and the Double First-Class Initiative of Sichuan University [Grant sgjh-202521]. Z. Huang acknowledges support received from the National Natural Science Foundation of China [Grant 72502160]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00578 .",
+      "publication_date": "2026-12-30",
+      "created_date": "2026-12-30",
+      "issue_date": "2026-12-30",
+      "journal": "Management Science",
+      "journal_display": "Management Science",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Xueming Luo",
+        "Jonah Berger",
+        "Zheng Fang",
+        "Ziyao Huang"
+      ],
+      "author_count": 4,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.7530660",
+      "landing_page": "https://doi.org/10.1287/mnsc.2026.00578",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 35.11,
+      "rank": 8,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 70/100（Management Science）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 25/100（predict）",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": [
+          "predict"
+        ]
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20240108",
+      "doi": "10.1257/aer.20240108",
+      "title": "Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy",
+      "abstract": "This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Julian di Giovanni",
+        "Manuel García-Santana",
+        "Priit Jeenas",
+        "Enrique Moral-Benito",
+        "Josep Pijoan-Mas"
+      ],
+      "author_count": 5,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://www.econstor.eu/bitstream/10419/262056/1/sr1006.pdf",
+      "landing_page": "https://doi.org/10.1257/aer.20240108",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 34.61,
+      "rank": 9,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    },
+    {
+      "id": "crossref:10.1257/aer.20221562",
+      "doi": "10.1257/aer.20221562",
+      "title": "Quota Adjustment Process",
+      "abstract": "In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)",
+      "publication_date": "",
+      "created_date": "2026-12-30",
+      "issue_date": "2027-01-01",
+      "journal": "American Economic Review",
+      "journal_display": "American Economic Review",
+      "group": "金融经济",
+      "tier": 1,
+      "cited_by_count": 0,
+      "authors": [
+        "Taro Kumano",
+        "Morimitsu Kurino"
+      ],
+      "author_count": 2,
+      "type": "journal-article",
+      "is_oa": true,
+      "oa_url": "https://ies.keio.ac.jp/upload/DP2022-016_EN.pdf",
+      "landing_page": "https://doi.org/10.1257/aer.20221562",
+      "topics": [],
+      "language": "",
+      "source_origin": "crossref",
+      "abstract_source": "crossref",
+      "score": 34.61,
+      "rank": 10,
+      "relevance_raw": 0.0,
+      "relevance_level": "strong",
+      "keywords": [],
+      "reasons": [
+        "相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）",
+        "期刊权重 80/100（American Economic Review）",
+        "时效 86/100（上线 2 天前）",
+        "方法匹配 0/100",
+        "有摘要，可快速判断",
+        "有开放获取全文"
+      ],
+      "days_old": 2,
+      "matched": {
+        "core_title": [],
+        "core_abstract": [],
+        "context_title": [],
+        "context_abstract": [],
+        "method": []
+      },
+      "pushed_date": "2027-01-01"
+    }
+  ]
+}

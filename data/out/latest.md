@@ -1,216 +1,217 @@
-# 价格研究日报 · 2026-12-31
+# 价格研究日报 · 2027-01-01
 
-> 覆盖 17 本顶刊 ｜ 抓取 354 篇 ｜ 新候选 41 篇 ｜ 本期推送 10 篇 ｜ 生成于 2026-12-31 07:01:36
+> 覆盖 17 本顶刊 ｜ 抓取 354 篇 ｜ 新候选 35 篇 ｜ 本期推送 10 篇 ｜ 生成于 2027-01-01 07:24:46
 
-## 1. Does the carbon Price signal reach inside the firm? Adoption and adjustment of corporate internal carbon prices
+## 1. Return and Volatility Transmission Across Derivative Tokens and Renewable Energy Markets
 
-**Energy Economics** · 上线 2026-12-30（1 天前） · T2 · Soomin Lee、Bukwon Kim · 综合分 **70.0** · 强相关
+**Journal of Forecasting** · 上线 2026-12-31（1 天前） · T3 · Muhammad Naveed、Somaiyah Alalmai、Ahmed Imran Hunjra、Muzammal Ilyas Sindhu · 综合分 **55.4** · 中等相关
 
-> ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
-
-标签：`price` `prices` `carbon price` `carbon`
-
-**为什么推荐**
-
-- 相关性 82/100（价格词 ×3题名 / ×0摘要；商品期货词 ×1题名）
-- 期刊权重 75/100（Energy Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109794)
-
----
-
-## 2. Eclipse of Rent Sharing: The Effects of Managers’ Business Education on Wages and the Labor Share in the United States and Denmark
-
-**American Economic Review** · 上线 2026-12-30（1 天前） · 期号 2027-01 · T1 · Daron Acemoglu、Alex Xi He、Daniel le Maire · 综合分 **64.6** · 强相关
-
-标签：`wage` `rent`
+标签：`derivative` `renewable` `hedging` `hedge`
 
 **摘要**
 
-We provide evidence that CEOs with a business degree reduce wages and the labor share in the United States and Denmark. Firms appointing business managers are not on differential trends and do not enjoy higher output, investment, or employment growth thereafter. An IV strategy based on the composition of the board of directors at the time of new appointments indicates that these are causal effects. Exploiting exogenous export shocks, we establish that a key mechanism for these wage effects is changes in rent-sharing practices and provide evidence suggesting that these effects are driven by business managers prioritizing shareholder value. (JEL D22, D33, E25, G31, G32, G34, J31)
+ABSTRACT Derivative tokens are a novel and distinct class of digital instruments that remain optimal for portfolio diversification. Past literature mainly centers on conventional energy‐crypto, renewable energy tokens, and green assets. However, due to their infancy, limited research has been carried out to explore their connectedness with other market/asset classes. Subsequently, the transmission of risk and returns between derivative tokens and other financial markets remains largely unexplored. Therefore, drawing on financial integration advocacy, the key concern of this study is to explore the return and volatility connectedness between renewable energy stocks, renewable energy tokens, and derivative tokens. Based on TVP‐VAR, we analyze daily data ranging from December 29, 2020, to January 31, 2025. Key results of the study indicate that return and volatility transmission between our variables of interest remain moderate, and dynamic connectedness remains time‐varying and asymmetric. The results reveal heterogeneous return and volatility transmission, with selected tokens acting as transmitters, while renewable energy ETFs predominantly receive return and volatility shocks. Likewise, our portfolio analysis suggests that derivative tokens offer optimal hedging benefits in the context of renewable energy markets as compared to renewable energy stocks and tokens. Findings of the study imply valuable implications for investors, portfolio managers, and hedge fund managers to navigate the uncertainty of the renewable energy market.
 
 **为什么推荐**
 
-- 相关性 54/100（价格词 ×2题名 / ×2摘要；商品期货词 ×0题名）
+- 相关性 53/100（价格词 ×0题名 / ×0摘要；商品期货词 ×2题名）
+- 期刊权重 25/100（Journal of Forecasting）
+- 时效 93/100（上线 1 天前）
+- 方法匹配 50/100（volatility、var）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1002/for.70248)
+
+---
+
+## 2. Associative Networks in Decision-Making
+
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Jiangtao Li、Rui Tang、Mu Zhang · 综合分 **37.1** · 强相关
+
+**摘要**
+
+We present a model of associative networks that captures how decision-makers expand their consideration set through mental associations between alternatives. Our model provides a tractable approach to study how associations shape choice when some alternatives are available and others are merely observable but unavailable. We characterize the model within a random attention framework and demonstrate unique identification of all parameters. This framework delivers a unified account of several prominent choice anomalies, including classic menu effects and their “phantom” counterparts. We illustrate how associative links serve as a strategic variable in applications such as branding, imitation, and platform design. (JEL D11, D21, D85, D91, M31, M37)
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
 - 期刊权重 80/100（American Economic Review）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（causal）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 25/100（identification）
 - 有摘要，可快速判断
+- 有开放获取全文
 
-[DOI / 原文](https://doi.org/10.1257/aer.20231640)
+[DOI / 原文](https://doi.org/10.1257/aer.20250578) ｜ [开放获取全文](https://arxiv.org/pdf/2608.09739)
 
 ---
 
-## 3. Pricing and Informality: Evidence from Energy Theft in Brazil
+## 3. Profitability of retrofitting a biogenic carbon capture technology in a pulp mill: An economic analysis
 
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Davi Resende、Gabriel Richter、Marcelo Sant’Anna、André Trindade · 综合分 **64.4** · 强相关
-
-标签：`pricing` `price` `prices` `electricity`
-
-**摘要**
-
-In certain settings, goods can be consumed outside of formal markets (e.g., theft, counterfeiting, or illegal sharing of subscriptions). When the share of informality is large, firms’ pricing decisions can be substantially affected, because the extensive margin—customers migrating to informal consumption—makes demand more elastic. We study this question in the context of electricity theft in Brazil, where stolen energy can represent more than 50% of the total formal market. We use detailed micro data from a major electric utility to estimate a structural model where consumers choose if they want to be formal or informal and, then, how much to consume. For identification, we leverage a natural experiment where prices increased permanently to a set of consumers. We use the model to simulate counterfactual scenarios where: (i) theft is not possible, and (ii) the firm uses different pricing strategies. We find that the presence of informality increases the elasticity of demand from 0.25 to 0.41 and reduces monopoly optimal prices by 9.7%. Eliminating theft altogether would allow the firm to reduce prices by 18.7%, while keeping profits constant. We also find that price discrimination is an effective tool to reduce informality rates. This paper was accepted by Jean-Pierre Dubé, marketing. Funding: Financial support from Fundação para a Ciência e a Tecnologia [Grants UIDB/00124/2020 and UIDP/00124/2020 and Social Sciences DataLab Grant PINFRA/22209/2016], POR Lisboa and POR Norte [Social Sciences DataLab Grant PINFRA/22209/2016], and Aperfeiçoamento de Pessoal de Nível Superior–Brasil (CAPES) [Finance Code 001] is gratefully acknowledged. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00490 .
-
-**为什么推荐**
-
-- 相关性 43/100（价格词 ×1题名 / ×3摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 100/100（structural、identification、elasticity、natural experiment）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.00490)
-
----
-
-## 4. A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum
-
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Kewei Hou、Roger K. Loh、Lin Peng、Wei Xiong · 综合分 **52.2** · 强相关
-
-标签：`price` `prices` `stock price`
-
-**摘要**
-
-We study how investor attention affects two well-known stock market anomalies: price momentum and earnings momentum. Using a comprehensive set of investor attention measures, we find a striking contrast. Stocks that attract more attention show stronger price momentum but weaker earnings momentum. This suggests attention plays two opposing roles: when investors pay less attention and ignore earnings news, stock prices underreact, leading to stronger earnings momentum; but when attention is high, behavioral biases intensify and fuel overreaction-driven price momentum. We also find that different types of attention—from institutions versus retail investors, and active versus passive attention—have distinct effects. This paper was accepted by Bo Becker, finance. Funded: The authors thank the Institute for Quantitative Research in Finance (Q-Group) for a research grant supporting this project. K. Hou thanks the Dice Center for Research in Financial Economics for financial support. L. Peng thanks the Eugene Lang Junior Faculty Research Fellowship and the PSC-CUNY Research Award for financial support. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.00836 .
-
-**为什么推荐**
-
-- 相关性 39/100（价格词 ×1题名 / ×3摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 0/100
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.00836)
-
----
-
-## 5. What the Iran war teaches us about the price elasticity of oil supply
-
-**Energy Economics** · 上线 2026-12-30（1 天前） · T2 · Lutz Kilian、Kunal Patel · 综合分 **51.1** · 强相关
+**Energy Economics** · 上线 2026-12-30（2 天前） · T2 · Janne Jääskeläinen、Jenni Miettinen、Markku Ollikainen、Eemeli Hytönen 等 5 人 · 综合分 **36.8** · 中等相关
 
 > ⚠ 该刊未向 Crossref/OpenAlex 提供摘要，本条基于标题判相关性，建议点开原文确认。
 
-标签：`price` `oil`
+标签：`carbon`
 
 **为什么推荐**
 
-- 相关性 39/100（价格词 ×1题名 / ×0摘要；商品期货词 ×1题名）
+- 相关性 18/100（价格词 ×0题名 / ×0摘要；商品期货词 ×1题名）
 - 期刊权重 75/100（Energy Economics）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 25/100（elasticity）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 0/100
 
-[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109799)
+[DOI / 原文](https://doi.org/10.1016/j.eneco.2026.109800)
 
 ---
 
-## 6. Refugee Return and Conflict: Evidence from a Natural Experiment
+## 4. Sophisticated Consumers with Inertia: Long-Term Implications from a Large-Scale Field Experiment
 
-**American Economic Review** · 上线 2026-12-30（1 天前） · 期号 2027-01 · T1 · Christopher W. Blair、David Van Dijcke、Austin L. Wright · 综合分 **42.8** · 弱相关
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Klaus M. Miller、Navdeep S. Sahni、Avner Strulov-Shlain · 综合分 **36.8** · 强相关
 
-标签：`wage`
+标签：`future`
 
 **摘要**
 
-We estimate the causal effect of a large-scale cash assistance program for refugee returnees on conflict in Afghanistan. Leveraging historical returnee settlement patterns and novel combat records, we find that policy-induced return had cross-cutting effects, reducing insurgent violence but increasing social conflict. Cash assistance may have raised reservation wages in returnee-receiving communities, reducing labor-intensive combat, increasing lethality of capital-intensive attacks, and reducing counterinsurgent effectiveness. Social capital and local institutions significantly offset risks of communal violence after repatriation. Together, these results highlight unintended consequences of repatriation assistance programs and clarify conditions under which refugee return affects conflict. (JEL D74, I38, O15, O17, R23, Z13)
+Are consumers aware of their future inertia? We run a field experiment that offers over a million readers of a European newspaper autorenewing or autocanceling contracts. Many consumers are inert, yet most anticipate and account for their inertia: Though offering autorenewing contracts benefits the firm in the short term, it lowers subscriptions take-up by 35 percent and total subscribers by 23 percent over 20 months. Inertia’s impact on market outcomes depends on consumers’ overall awareness of it, which is often ignored by the literature, firms, and policymakers. In our context, consumer sophistication limits the firm from exploiting their behavioral limitations. (JEL C93, D12, D91, L82)
+
+**为什么推荐**
+
+- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 80/100（American Economic Review）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1257/aer.20230557) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.4065098)
+
+---
+
+## 5. Myths, Morals, and Movies
+
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Stelios Michalopoulos、Christopher Rauh · 综合分 **36.4** · 强相关
+
+**摘要**
+
+Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we analyze international movie data and local tales using machine learning to measure a plot’s similarity to traditional motifs. Globally, films mirroring local folklore get wider screenings and earn more. Across US markets, movies matching ancestral stories attract more interest. Films endorsing risk taking, vengeance seeking, and traditional gender roles outperform across markets holding similar norms. Choosing to watch modern adaptations of stories passed down from our ancestors on the big screen reinforces cultural identity. (JEL C45, D91, L82, Z11, Z13)
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 80/100（American Economic Review）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 25/100（machine learning）
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1257/aer.20240410)
+
+---
+
+## 6. The Long-Run Effect of Air Pollution on Survival
+
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Tatyana Deryugina、Julian Reif · 综合分 **36.0** · 强相关
+
+标签：`wind`
+
+**摘要**
+
+Many environmental hazards have long-run health effects, but quasi-experimental studies typically measure outcomes and treatment over short time periods. We develop a new framework for quantifying the effect of air pollution exposure on life expectancy. Using daily changes in wind direction as an instrument for air pollution, we first characterize the dynamic mortality effects of short-run exposure. We then incorporate these estimates into a demographic model to quantify the lifelong effects of a permanent reduction in air pollution exposure. Ninety percent of the survival benefits accrue after the first 50 years of life. (JEL I12, Q51, Q53, Q54)
+
+**为什么推荐**
+
+- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 80/100（American Economic Review）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+
+[DOI / 原文](https://doi.org/10.1257/aer.20240584)
+
+---
+
+## 7. The Role of Top Managers in the Public Sector: Evidence from the English NHS
+
+**Management Science** · 上线 2026-12-30（2 天前） · T1 · Katharina Janke、Carol Propper、Raffaella Sadun · 综合分 **35.5** · 弱相关
+
+标签：`yield`
+
+**摘要**
+
+Governments have reformed public services by adopting private sector governance models that grant top directors greater autonomy, responsibility for meeting key targets, and performance-based rewards. We examine a central plank of this approach—that directors can impact the organizations they run—in the context of English public hospitals, which are complex organizations with multimillion turnover. Our findings reveal that top directors have, at most, modest effects on hospital production. In contrast, pay varies systematically between directors but is not correlated with their effect on performance. These findings suggest that transplanting private sector governance arrangements to large public hospitals may yield limited performance gains. This paper was accepted by Stefan Scholtes, healthcare management. Funding: Financial support for C. Propper was from HealthcareLabour [ERC Advanced Investigator Grant 788529]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00340 .
 
 **为什么推荐**
 
 - 相关性 6/100（价格词 ×0题名 / ×1摘要；商品期货词 ×0题名）
-- 期刊权重 80/100（American Economic Review）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 50/100（causal、natural experiment）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1257/aer.20221434)
-
----
-
-## 7. Bargaining Power in the Market for Ideas
-
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Li Guo、Yang Yu · 综合分 **41.5** · 中等相关
-
-标签：`price` `prices` `stock price`
-
-**摘要**
-
-We study the division of total surplus between buyers and sellers in patent transactions and its impact on the development of ideas. Using comprehensive data on U.S. patent transactions from 1975 to 2012, we estimate gains from trade for both parties based on how their stock prices react to patent transaction news. Additionally, we quantify bargaining shares as the proportion of their gains from trade within the total surplus. We find that firms’ bargaining shares are heterogeneous and proportional to their size relative to their counterparties, starkly contrasting to the conventional assumption of homogeneous and fixed bargaining shares in the literature. We further show that the relationship between relative size and bargaining share is stronger among firms with weaker corporate governance. To study the implications of these findings, we develop a model with size-dependent bargaining power in the patent market. Our analysis shows that the substantial bargaining power of large firms diminishes the incentive for innovation among smaller firms. This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation. Funding: Y. Yu gratefully acknowledges financial support from the National Natural Science Foundation of China [Grant 72495153 and 72522013]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07459 .
-
-**为什么推荐**
-
-- 相关性 17/100（价格词 ×0题名 / ×3摘要；商品期货词 ×0题名）
 - 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
+- 时效 86/100（上线 2 天前）
 - 方法匹配 0/100
 - 有摘要，可快速判断
+- 有开放获取全文
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.07459)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2025.00340) ｜ [开放获取全文](https://spiral.imperial.ac.uk/handle/10044/1/140701)
 
 ---
 
-## 8. The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices
+## 8. When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers
 
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Lin Zang、Yue Hu、Ricky Roet-Green、Shujing Sun · 综合分 **40.4** · 强相关
+**Management Science** · 上线 2026-12-30（2 天前） · T1 · Xueming Luo、Jonah Berger、Zheng Fang、Ziyao Huang · 综合分 **35.1** · 强相关
 
 **摘要**
 
-The past few years have witnessed a significant expansion in telemedicine adoption by healthcare providers. On the one hand, telemedicine has the potential to increase patients’ access to medical appointments. On the other hand, due to the limitations of remote diagnostic and treatment methods, telemedicine may be insufficient for patients’ treatment needs and may necessitate subsequent in-person follow-up visits. To better understand this tradeoff, we model the healthcare system as a queueing network providing two types of service: telemedicine and in-person consultations. We assume that an in-person visit guarantees successful treatment, whereas a telemedicine visit may fail to meet the patient’s treatment needs with a probability that is contingent on individual patient characteristics. We formulate patients’ strategic choices between these care modalities as a queueing-game, and characterize the game-theoretic equilibrium and the socially optimal patients’ choices. We further examine how improving patients’ understanding of their suitability for telemedicine through predictive analytics during the online triage stage affects system performance. We find that increasing information granularity maximizes the stability region of the system but may not always be optimal in reducing the average waiting time. This limitation, however, can be overcome by simultaneously deploying a priority rule that induces the social optimum under specific conditions. Finally, leveraging real-world data from a large academic hospital in the United States, we perform a comprehensive case study that encompasses both the development of a prediction model for in-person follow-up needs and the implementation of effective information provision and prioritization strategies. This paper was accepted by Nicos Savva, healthcare management. Funding: R. Roet-Green was supported by the United States–Israel Binational Science Foundation (BSF) [Grant 2024038]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.05550 .
+Influencer marketing has become an important part of marketing strategy. But what makes some influencer content more likely to drive sales? This paper examines the role of perceived empathy. Although empathy is often assumed to boost sales, a multimethod investigation examines whether that is actually the case. First, we analyze purchases from almost 4,000 influencer livestreaming TikTok videos. To do so, we train an interpretable multimodal graph deep-learning model that integrates interactions among audio, linguistic, and visual information to most accurately predict perceived empathy. Second, to directly test causality, we conduct preregistered experiments, including a randomized field experiment among 6,000 customers. Results consistently find an inverted U. Although some perceived empathy can boost sales, too much can backfire (because it suggests that the influencer may just be pretending to be empathetic to push products). Overall, this work offers insights to improve influencer marketing, provides a tool for managers to benchmark and select influencers, and empowers researchers with an interpretable multimodal deep-learning method to concurrently examine audio, textual, and visual cues from video data and how they interact to shape marketing outcomes. This paper was accepted by Duncan Simester, marketing. Funding: Z. Fang acknowledges support received from the National Natural Science Foundation of China [Grant 71925003] and the Double First-Class Initiative of Sichuan University [Grant sgjh-202521]. Z. Huang acknowledges support received from the National Natural Science Foundation of China [Grant 72502160]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2026.00578 .
 
 **为什么推荐**
 
 - 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
 - 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 75/100（prediction、predictive、equilibrium）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 25/100（predict）
 - 有摘要，可快速判断
+- 有开放获取全文
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2024.05550)
+[DOI / 原文](https://doi.org/10.1287/mnsc.2026.00578) ｜ [开放获取全文](https://doi.org/10.2139/ssrn.7530660)
 
 ---
 
-## 9. A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions
+## 9. Buy Big or Buy Small? Procurement Policies, Firms’ Financing, and the Macroeconomy
 
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Barış Ata、Wouter J. E. C. van Eekelen、Yuan Zhong · 综合分 **40.1** · 强相关
-
-标签：`inventory`
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Julian di Giovanni、Manuel García-Santana、Priit Jeenas、Enrique Moral-Benito 等 5 人 · 综合分 **34.6** · 强相关
 
 **摘要**
 
-We consider a discrete-time formulation for a class of high-dimensional stochastic joint replenishment problems. First, we approximate the problem by a continuous-time impulse control problem. Exploiting connections among the impulse control problem, backward stochastic differential equations with jumps, and the stochastic target problem, we develop a novel, simulation-based computational method that relies on deep neural networks to solve the impulse control problem. Based on that solution, we propose an implementable inventory control policy for the original (discrete-time) stochastic joint replenishment problem and test it against the best available benchmarks in a series of test problems. For the problems studied thus far, our method matches or outperforms the best benchmark we could find. In high-dimensional test problems, it significantly outperforms that benchmark, especially when the penalty parameter or the demand variability is moderate to large. The method is computationally feasible up to at least 50 dimensions, that is, 50 stockkeeping units. This paper was accepted by Christoph Loch, stochastic models and simulation. Supplemental Material: The e-companion and data files are available at https://doi.org/10.1287/mnsc.2025.05068 .
+This paper examines the macroeconomic effects of public procurement. We exploit novel data to show that procurement eases firms’ borrowing constraints and has persistent effects on firm growth. Using a macroeconomic model with heterogeneous firms, asset- and earnings-based borrowing frictions, and government purchasing, we simulate expenditure-neutral reforms that increase the share of small firms in procurement. We find that, despite helping financially constrained firms grow, these policies lead to non-trivial unintended negative effects. On net, the policies lead to a modest decline in GDP. The findings highlight how procurement design influences aggregate outcomes through firm-level financial frictions and reallocation dynamics. (JEL D22, E22, E23, G32, H57, L25)
 
 **为什么推荐**
 
-- 相关性 4/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
-- 方法匹配 50/100（jump、neural network）
-- 有摘要，可快速判断
-
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.05068)
-
----
-
-## 10. Market Efficiency When Machines Access Information
-
-**Management Science** · 上线 2026-12-30（1 天前） · T1 · Leonidas G. Barbopoulos、Rui Dai、Tālis J. Putniņš、Anthony Saunders · 综合分 **38.6** · 中等相关
-
-标签：`price` `price efficiency`
-
-**摘要**
-
-As machines become more prevalent in financial markets, how is informational efficiency impacted? Using 2003–2016 U.S. Securities and Exchange Commission (SEC) Electronic Data Gathering, Analysis, and Retrieval (EDGAR) 8-K logs, we distinguish cloud-based automated viewership from both human access and noncloud machine facilities. We find that automation’s efficiency gains concentrate in cloud-originated machine access, which significantly reduces the magnitude of delayed price adjustments following informational events. We use unplanned cloud outages to estimate the effect of cloud availability on postdisclosure price efficiency. These outages are best interpreted as bundled disruptions to cloud-based information infrastructure, encompassing direct EDGAR access, as well as downstream dissemination, analytics, and trading-related channels. Complementary mechanism tests link cloud-based access to informed trading and patterns consistent with sophisticated market participants. Finally, these gains are most pronounced for quantitative and negative disclosures but attenuate for narrative filings that require more human interpretation. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00442 .
-
-**为什么推荐**
-
-- 相关性 11/100（价格词 ×0题名 / ×2摘要；商品期货词 ×0题名）
-- 期刊权重 70/100（Management Science）
-- 时效 93/100（上线 1 天前）
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 80/100（American Economic Review）
+- 时效 86/100（上线 2 天前）
 - 方法匹配 0/100
 - 有摘要，可快速判断
+- 有开放获取全文
 
-[DOI / 原文](https://doi.org/10.1287/mnsc.2025.00442)
+[DOI / 原文](https://doi.org/10.1257/aer.20240108) ｜ [开放获取全文](https://www.econstor.eu/bitstream/10419/262056/1/sr1006.pdf)
+
+---
+
+## 10. Quota Adjustment Process
+
+**American Economic Review** · 上线 2026-12-30（2 天前） · 期号 2027-01 · T1 · Taro Kumano、Morimitsu Kurino · 综合分 **34.6** · 强相关
+
+**摘要**
+
+In designing priority-based matching problems such as school choice, the quota of each school is, to some extent, a design variable. We define an ex post student-optimal stable matching (ESOSM) as a matching that is stable at some implementable quota distribution and not Pareto dominated by any other stable matching among all implementable quota distributions. We propose a novel mechanism called a quota adjustment process (QAP) that improves existing stable mechanisms by endogenously finding an ESOSM and the corresponding optimal quota distribution for any preference relation. This method has been successfully implemented at the University of Tsukuba in Japan since 2021. (JEL C78, D47, I23, I28)
+
+**为什么推荐**
+
+- 相关性 0/100（价格词 ×0题名 / ×0摘要；商品期货词 ×0题名）
+- 期刊权重 80/100（American Economic Review）
+- 时效 86/100（上线 2 天前）
+- 方法匹配 0/100
+- 有摘要，可快速判断
+- 有开放获取全文
+
+[DOI / 原文](https://doi.org/10.1257/aer.20221562) ｜ [开放获取全文](https://ies.keio.ac.jp/upload/DP2022-016_EN.pdf)
 
 ---
 
@@ -218,22 +219,22 @@ As machines become more prevalent in financial markets, how is informational eff
 
 | 期刊 | 方向 | 窗口内新文 | 本期入选 |
 | --- | --- | --- | --- |
-| Energy Economics | 能源资源 | 91 | 2 |
-| International Journal of Forecasting | 计量预测 | 61 | 0 |
+| Energy Economics | 能源资源 | 91 | 1 |
+| International Journal of Forecasting | 计量预测 | 59 | 0 |
 | Journal of Environmental Economics and Management | 能源资源 | 41 | 0 |
+| Management Science | 金融经济 | 33 | 2 |
 | Food Policy | 农业商品 | 33 | 0 |
-| Management Science | 金融经济 | 32 | 6 |
 | Journal of Econometrics | 计量预测 | 19 | 0 |
 | Resource and Energy Economics | 能源资源 | 18 | 0 |
 | Journal of Commodity Markets | 农业商品 | 18 | 0 |
 | Journal of Financial Economics | 金融经济 | 16 | 0 |
-| American Economic Review | 金融经济 | 11 | 2 |
+| American Economic Review | 金融经济 | 11 | 6 |
 | The Energy Journal | 能源资源 | 6 | 0 |
+| Journal of Forecasting | 计量预测 | 3 | 1 |
 | The Journal of Finance | 金融经济 | 2 | 0 |
 | The Quarterly Journal of Economics | 金融经济 | 2 | 0 |
-| Journal of Forecasting | 计量预测 | 2 | 0 |
 | Review of Financial Studies | 金融经济 | 1 | 0 |
 | American Journal of Agricultural Economics | 农业商品 | 1 | 0 |
 | Econometrica | 金融经济 | 0 | 0 |
 
-数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2026-12-31 07:01:36。
+数据源：OpenAlex（主）+ Crossref（兜底）。抓取时间 2027-01-01 07:24:46。
