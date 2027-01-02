@@ -6,7 +6,39 @@
     <atom:link href="http://localhost:8080/feed.xml" rel="self" type="application/rss+xml"/>
     <description>每日顶刊价格研究文献精选（大宗商品 / 期货 / 能源 / 农产品价格）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:24:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:55:37 GMT</lastBuildDate>
+    <item>
+      <title><![CDATA[Bankruptcy protection and selection in unsecured credit markets: Evidence from a fintech lender]]></title>
+      <link>https://doi.org/10.1016/j.jfineco.2026.104432</link>
+      <guid isPermaLink="false">crossref:10.1016/j.jfineco.2026.104432</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <category><![CDATA[Journal of Financial Economics]]></category>
+      <description><![CDATA[<p><strong>Journal of Financial Economics</strong> ｜ 综合分 30.6 ｜ 上线 2027-01-01（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Charted Territory: Mapping the Cancer Genome and R&D Decisions in the Pharmaceutical Industry]]></title>
+      <link>https://doi.org/10.1287/mnsc.2023.04205</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.04205</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.6 ｜ 上线 2026-12-31（2 天前）</p><p>Public scientific data can uncover unexpected adjacencies across product markets, enabling firms to redefine the value and expand the use of their existing technologies. This paper examines the impact on private sector investment of large-scale public cancer genome mapping studies, which systematically identify the genetic abnormalities in cancer and reveal connections between previously unrelated diseases. Using newly constructed data from such studies and clinical trials, I find that public disclosure of mapping data from 2004 to 2016 increased clinical trial investments in mapped gene-cancer pairs by 66%. These increases were largest for trials repurposing existing technologies for newly linked product markets and among firms with technology-specific expertise. The effects of mapping data vary across product markets and drug development stages, showing that cancer maps are also associated with improvements in firms’ decision making as firms advance trials with a higher likelihood of clinical success. Through revealing new uses for firms’ existing technologies and expertise, public scientific data serve as a complement to private capability, raising its value rather than substituting for it. This paper was accepted by Toby Stuart, entrepreneurship and innovation. Funding: This research was supported by the National Institute on Aging [Grants T32-AG000186 and R24AG048059]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.04205 .</p><p><a href="https://doi.org/10.2139/ssrn.3883041">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms]]></title>
+      <link>https://doi.org/10.1287/mnsc.2025.02205</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2025.02205</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.6 ｜ 上线 2026-12-31（2 天前）</p><p>We examine when and how the adoption of AI chatbot technologies correlates with startup employment. Using data on high-tech software startups, we find that chatbot adoption correlates with an increase in startup employment. This relationship is positive across functions, including customer service, the function most directly exposed to the technology, with the largest point estimates in sales. Furthermore, the positive relationship between chatbot adoption and employment is larger for postproduct startups, startups with greater technological complementarities, less well-funded startups, and startups serving business customers. While our evidence is descriptive, these patterns are difficult to reconcile with the displacement of existing workers and are more consistent with adoption accompanying growth-oriented reorganization, whether through an expansion of what existing employees can accomplish, through the redeployment of savings from support hiring the firm forgoes, or through some combination of the two. Our research generates insights into the relationship between the adoption of AI technologies that automate tasks and firm employment, thus contributing to ongoing debates about the labor implications of these novel technologies. This paper was accepted by Sameer Srivastava, organizations. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02205 .</p><p><a href="https://doi.org/10.2139/ssrn.4973431">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Politicians’ Green Incentives and External Auditing]]></title>
+      <link>https://doi.org/10.1287/mnsc.2024.08575</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2024.08575</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 32.6 ｜ 上线 2026-12-31（2 天前）</p><p>This paper examines whether and how politicians’ green incentives affect external auditing. Specifically, we investigate the effects of China’s Green Audit of Outgoing Officials (GAOO) policy, which directly links environmental performance to public officials’ promotions. Employing a DID approach, we observe a significant reduction in audit fees for high-polluting firms after the implementation of GAOO. The decrease is stronger when firms are located in regions with departing officials, contribute less to the local economy, or have lower levels of state ownership. We explore two channels driving this trend: (1) auditors rely on environmental information generated from intensified governmental efforts, thereby economizing on their efforts (i.e., a substitution effect), and (2) high-polluting firms improve their environmental performance, thus reducing client risk. Additional analyses show that GAOO is not associated with a deterioration in audit quality or a switch to lower-ranked audit firms. This paper was accepted by Ranjani Krishnan, accounting. Funding: This work was supported by the National Natural Science Foundation of China [Grant 72422008]. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2024.08575 .</p><p><a href="https://doi.org/10.2139/ssrn.7524681">开放获取全文</a></p>]]></description>
+    </item>
     <item>
       <title><![CDATA[Return and Volatility Transmission Across Derivative Tokens and Renewable Energy Markets]]></title>
       <link>https://doi.org/10.1002/for.70248</link>
@@ -14,6 +46,46 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Journal of Forecasting]]></category>
       <description><![CDATA[<p><strong>Journal of Forecasting</strong> ｜ 综合分 55.4 ｜ 上线 2026-12-31（1 天前）</p><p>ABSTRACT Derivative tokens are a novel and distinct class of digital instruments that remain optimal for portfolio diversification. Past literature mainly centers on conventional energy‐crypto, renewable energy tokens, and green assets. However, due to their infancy, limited research has been carried out to explore their connectedness with other market/asset classes. Subsequently, the transmission of risk and returns between derivative tokens and other financial markets remains largely unexplored. Therefore, drawing on financial integration advocacy, the key concern of this study is to explore the return and volatility connectedness between renewable energy stocks, renewable energy tokens, and derivative tokens. Based on TVP‐VAR, we analyze daily data ranging from December 29, 2020, to January 31, 2025. Key results of the study indicate that return and volatility transmission between our variables of interest remain moderate, and dynamic connectedness remains time‐varying and asymmetric. The results reveal heterogeneous return and volatility transmission, with selected tokens acting as transmitters, while renewable energy ETFs predominantly receive return and volatility shocks. Likewise, our portfolio analysis suggests that derivative tokens offer optimal hedging benefits in the context of renewable energy markets as compared to renewable energy stocks and tokens. Findings of the study imply valuable implications for investors, portfolio managers, and hedge fund managers to navigate the uncertainty of the renewable energy market.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Nonstationary Bandit Learning via Predictive Sampling]]></title>
+      <link>https://doi.org/10.1287/mnsc.2023.00717</link>
+      <guid isPermaLink="false">crossref:10.1287/mnsc.2023.00717</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Management Science]]></category>
+      <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 33.3 ｜ 上线 2026-12-30（3 天前）</p><p>Thompson sampling has proven effective across a wide range of stationary bandit environments. However, as we demonstrate in this paper, it can perform poorly when applied to nonstationary environments. We show that such failures are attributed to the fact that, when exploring, the algorithm does not differentiate actions based on how quickly the information acquired loses its usefulness because of nonstationarity. Building upon this insight, we propose predictive sampling, an algorithm that deprioritizes acquiring information that quickly loses usefulness. Theoretical guarantee on the performance of predictive sampling is established through a Bayesian regret bound. We provide versions of predictive sampling for which computations tractably scale to complex bandit environments of practical interest. Through numerical simulations, we demonstrate that predictive sampling outperforms Thompson sampling in all nonstationary environments examined. This paper was accepted by Wolfram Wiesemann, data science. Funding: This work was supported by Facebook (Statistics for Improving Insights, Models, and Decisions). Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.00717 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Self-Selection and the Diminishing Returns of Research]]></title>
+      <link>https://doi.org/10.1257/aer.20241592</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20241592</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-30（3 天前） · 期号 2027-01</p><p>We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960 – 2021 US microdata, we find that this composition effect has lowered average researcher ability by between 37 and 53 percent, depending on specification. Adjusting for efficiency units attenuates the decline in researcher productivity by the same proportion, implying significant upward revisions in long-run growth predicted by a broad class of growth models. (JEL I23, J22, J24, O31, O47)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[The Contribution of High-Skilled Immigrants to Innovation in the United States]]></title>
+      <link>https://doi.org/10.1257/aer.20230421</link>
+      <guid isPermaLink="false">crossref:10.1257/aer.20230421</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[American Economic Review]]></category>
+      <description><![CDATA[<p><strong>American Economic Review</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-30（3 天前） · 期号 2027-01</p><p>We characterize the contribution of immigrants to US innovation. Leveraging new data, we use age of SSN assignment to identify immigrant status. Immigrants represent 16 percent of inventors, but authored 23 percent of patents. Immigrant inventors contribute to knowledge diffusion across borders. They disproportionately rely on foreign technologies and inventor collaborations. Using variation from premature inventor deaths, we find immigrant inventors create stronger innovation productivity spillovers on their collaborators, as compared to US-born inventors. A simple model implies immigrants are responsible for 32 percent of aggregate innovation, over half of which is due to human capital externalities on US-born collaborators. (JEL J15, J24, J82, O31, O33, O34)</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Corrected forecast combinations]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.12.004</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.12.004</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 25.0 ｜ 上线 2026-12-30（3 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0169207026001470/pdf">开放获取全文</a></p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Media framing of seafood in Türkiye: implications for food safety and sustainability policy]]></title>
+      <link>https://doi.org/10.1016/j.foodpol.2026.103257</link>
+      <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103257</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[Food Policy]]></category>
+      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 16.8 ｜ 上线 2026-12-30（3 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Associative Networks in Decision-Making]]></title>
@@ -166,6 +238,14 @@
       <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Management Science]]></category>
       <description><![CDATA[<p><strong>Management Science</strong> ｜ 综合分 38.6 ｜ 上线 2026-12-30（1 天前）</p><p>As machines become more prevalent in financial markets, how is informational efficiency impacted? Using 2003–2016 U.S. Securities and Exchange Commission (SEC) Electronic Data Gathering, Analysis, and Retrieval (EDGAR) 8-K logs, we distinguish cloud-based automated viewership from both human access and noncloud machine facilities. We find that automation’s efficiency gains concentrate in cloud-originated machine access, which significantly reduces the magnitude of delayed price adjustments following informational events. We use unplanned cloud outages to estimate the effect of cloud availability on postdisclosure price efficiency. These outages are best interpreted as bundled disruptions to cloud-based information infrastructure, encompassing direct EDGAR access, as well as downstream dissemination, analytics, and trading-related channels. Complementary mechanism tests link cloud-based access to informed trading and patterns consistent with sophisticated market participants. Finally, these gains are most pronounced for quantitative and negative disclosures but attenuate for narrative filings that require more human interpretation. This paper was accepted by Bo Becker, finance. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.00442 .</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[A general Bayesian two-stage rating system for inferring teams and individuals from paired comparisons]]></title>
+      <link>https://doi.org/10.1016/j.ijforecast.2026.11.008</link>
+      <guid isPermaLink="false">crossref:10.1016/j.ijforecast.2026.11.008</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category><![CDATA[International Journal of Forecasting]]></category>
+      <description><![CDATA[<p><strong>International Journal of Forecasting</strong> ｜ 综合分 21.5 ｜ 上线 2026-12-29（4 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://arxiv.org/pdf/2612.04891">开放获取全文</a></p>]]></description>
     </item>
     <item>
       <title><![CDATA[Unlocking CCUS-ready coal power investments: a spatial real options approach]]></title>
@@ -1128,30 +1208,6 @@
       <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 42.9 ｜ 上线 2026-12-13（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Benchmarking food environment policy implementation and priority actions in Ireland: A Healthy Food Environment Policy Index (Food-EPI) study 2019–2020]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001806</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001806</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-13（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Logistics and product quality in perishable food trade]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S030691922600196X</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S030691922600196X</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-13（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Natural disasters and U.S. food supply chains]]></title>
-      <link>https://www.sciencedirect.com/science/article/pii/S0306919226001788</link>
-      <guid isPermaLink="false">rss:https://www.sciencedirect.com/science/article/pii/S0306919226001788</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Food Policy]]></category>
-      <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 20.0 ｜ 上线 2026-12-13（0 天前） · 在线 2026-12-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[Addressing diet-related chronic disease through national policy: Examining the challenges of implementing a multisectoral healthy eating policy in Bolivia]]></title>
       <link>https://doi.org/10.1016/j.foodpol.2026.103246</link>
       <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103246</guid>
@@ -1160,68 +1216,12 @@
       <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 16.5 ｜ 上线 2026-12-12（4 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://www.sciencedirect.com/science/article/pii/S0306919226002150/pdf">开放获取全文</a></p>]]></description>
     </item>
     <item>
-      <title><![CDATA[Do carbon price forecasts improve compliance procurement? Evidence from European Union Allowances]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109760</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109760</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 71.5 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p><p><a href="https://arxiv.org/pdf/2607.23426">开放获取全文</a></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Higher fuel prices and walking behavior: Evidence from Germany]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103459</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103459</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 47.0 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Carbon taxes vs. Carbon sinks: Optimal forest regulation in general equilibrium]]></title>
-      <link>https://doi.org/10.1016/j.jeem.2026.103460</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jeem.2026.103460</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Environmental Economics and Management]]></category>
-      <description><![CDATA[<p><strong>Journal of Environmental Economics and Management</strong> ｜ 综合分 39.5 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Equilibrium matters for market power: A case study in French gas stations]]></title>
-      <link>https://doi.org/10.1016/j.jcomm.2026.100607</link>
-      <guid isPermaLink="false">crossref:10.1016/j.jcomm.2026.100607</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Journal of Commodity Markets]]></category>
-      <description><![CDATA[<p><strong>Journal of Commodity Markets</strong> ｜ 综合分 31.4 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Decision-making in a new energy vehicle power-battery closed-loop supply chain under channel power and information misestimation]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109759</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109759</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Energy market resilience to uncertainty shocks: An absorption and recovery perspective]]></title>
-      <link>https://doi.org/10.1016/j.eneco.2026.109758</link>
-      <guid isPermaLink="false">crossref:10.1016/j.eneco.2026.109758</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Energy Economics]]></category>
-      <description><![CDATA[<p><strong>Energy Economics</strong> ｜ 综合分 28.9 ｜ 上线 2026-12-12（1 天前）</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
       <title><![CDATA[From students to households: spillover effects of a school nutrition program on household animal-protein consumption in rural China]]></title>
       <link>https://doi.org/10.1016/j.foodpol.2026.103230</link>
       <guid isPermaLink="false">crossref:10.1016/j.foodpol.2026.103230</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <category><![CDATA[Food Policy]]></category>
       <description><![CDATA[<p><strong>Food Policy</strong> ｜ 综合分 13.6 ｜ 上线 2026-12-10（6 天前） · 在线 2027-01-01</p><p><em>该刊未提供摘要，基于标题判相关性。</em></p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War]]></title>
-      <link>https://doi.org/10.1093/qje/qjag064</link>
-      <guid isPermaLink="false">crossref:10.1093/qje/qjag064</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category><![CDATA[Quarterly Journal of Economics]]></category>
-      <description><![CDATA[<p><strong>The Quarterly Journal of Economics</strong> ｜ 综合分 32.8 ｜ 上线 2026-12-10（3 天前） · 在线 2026-12-12</p><p>Abstract We examine how the Thirty Years’ War (1618–48), the largest conflict in pre-modern Europe, contributed to the rise of absolutism. We use planned troop movements from secret military communications to estimate the effect of town-level troop presence on the expansion of ruler-controlled fiscal and military capacity and the dismantling of parliaments. During the war, troop presence increased the value of delegating resource mobilization to rulers. After the war, rulers used this capacity, in collaboration with landed elites, to weaken parliaments. Courts and city leagues limited parliamentary decline by reducing contracting frictions in resource mobilization. With parliaments eliminated, militarized absolutist regimes persisted for centuries. Our findings highlight a dynamic trade-off in the concentration of executive power during states of emergency.</p>]]></description>
     </item>
     <item>
       <title><![CDATA[Unveiling cognitive factor dynamics: How ordering, information, and prior familiarity shape public acceptance for CO2 mitigation strategies]]></title>
